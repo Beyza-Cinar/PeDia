@@ -8,36 +8,30 @@
 
 <https://www.w3id.org/PeDia> rdf:type owl:Ontology ;
                               owl:versionIRI <https://www.w3id.org/PeDia/1.0> ;
-                              <http://purl.org/dc/terms/abstract> "."@en ;
+                              <http://purl.org/dc/terms/abstract> "PeDia is a domain-specific ontology representing clinical trial data of children with Type 1 Diabetes (T1D). The ontology was developed from two clinical trial databases, PEDAP and SENCE, which comprised 61 source tables, harmonized into 33 canonical tables. It incorporates semantic mappings to established biomedical terminologies, including SNOMED CT, the National Cancer Institute Thesaurus (NCIt), and LOINC. The ontology comprises 182 classes, 367 object properties, and 360 datatype properties, organized into a logical structure that represents clinical, demographic, technological, and study-related information."@en ;
                               <http://purl.org/dc/terms/author> <https://orcid.org/0000-0003-3458-4748> ,
                                                                 <https://orcid.org/0009-0004-0088-8633> ,
                                                                 <https://orcid.org/0009-0006-3617-0134> ,
                                                                 <https://orcid.org/0009-0009-8373-6622> ;
-                              <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-3458-4748> ,
-                                                                     <https://orcid.org/0009-0004-0088-8633> ,
-                                                                     <https://orcid.org/0009-0006-3617-0134> ,
-                                                                     <https://orcid.org/0009-0009-8373-6622> ;
-                              <http://purl.org/dc/terms/created> "2026-12-06"^^xsd:date ;
+                              <http://purl.org/dc/terms/created> "2026-12-09"^^xsd:date ;
                               <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-3458-4748> ,
                                                                  <https://orcid.org/0009-0004-0088-8633> ,
                                                                  <https://orcid.org/0009-0006-3617-0134> ,
                                                                  <https://orcid.org/0009-0009-8373-6622> ;
                               <http://purl.org/dc/terms/description> "PeDia is a pediatric ontology of patients with type 1 diabetes designed to support the semantic integration, harmonization, and interoperability of clinical research data."@en ;
                               <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-                              <http://purl.org/dc/terms/modified> "2026-12-06"^^xsd:date ;
+                              <http://purl.org/dc/terms/modified> "2026-12-09"^^xsd:date ;
                               <http://purl.org/dc/terms/references> <https://doi.org/10.5281/zenodo.X> ;
-                              <http://purl.org/dc/terms/source> <http://docs.oasis-open.org/X> ;
-                              <http://purl.org/dc/terms/subject> "Pedia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."@en ;
+                              <http://purl.org/dc/terms/subject> "PeDia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."@en ;
                               <http://purl.org/dc/terms/title> "PeDia Ontology"@en ;
-                              <http://purl.org/ontology/bibo/doi> "bibo:status/draft"@en ,
-                                                                  "10.5281/zenodo.X" ;
+                              <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.X" ;
                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "pedia"@en ;
                               <http://purl.org/vocab/vann/preferredNamespaceUri> "https://www.w3id.org/PeDia" ;
                               <http://schema.org/codeRepository> <https://github.com/Beyza-Cinar/PeDia.git> ;
                               rdfs:comment "The PeDia ontology represents clinical and study-related concepts, relationships, and controlled reference values, enriched with semantic annotations, value-set constraints, and mappings to established biomedical terminologies."@en ;
                               rdfs:isDefinedBy <http://docs.oasis-open.org/PeDia> ;
                               rdfs:label "PeDia Ontology"@en ;
-                              owl:versionInfo "1.0"@en .
+                              owl:versionInfo "1.0" .
 
 #################################################################
 #    Annotation properties
@@ -51,8 +45,8 @@
 <http://purl.org/dc/terms/author> rdf:type owl:AnnotationProperty .
 
 
-###  http://purl.org/dc/terms/contributor
-<http://purl.org/dc/terms/contributor> rdf:type owl:AnnotationProperty .
+###  http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/created
@@ -77,10 +71,6 @@
 
 ###  http://purl.org/dc/terms/references
 <http://purl.org/dc/terms/references> rdf:type owl:AnnotationProperty .
-
-
-###  http://purl.org/dc/terms/source
-<http://purl.org/dc/terms/source> rdf:type owl:AnnotationProperty .
 
 
 ###  http://purl.org/dc/terms/subject
@@ -115,18 +105,26 @@
 <http://www.w3.org/2004/02/skos/core#example> rdf:type owl:AnnotationProperty .
 
 
+###  http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/mbox
+<http://xmlns.com/foaf/0.1/mbox> rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> rdf:type owl:AnnotationProperty .
+
+
 ###  https://www.w3id.org/PeDia#observedValue
 :observedValue rdf:type owl:AnnotationProperty ;
                rdfs:label "Observed Value"@en .
 
 
-###  https://www.w3id.org/PeDia#sourceAttributeName
-:sourceAttributeName rdf:type owl:AnnotationProperty ;
-                     rdfs:label "Source Attribute Name"@en .
-
-
 ###  https://www.w3id.org/PeDia#sourceAttributePath
-:sourceAttributePath rdf:type owl:AnnotationProperty .
+:sourceAttributePath rdf:type owl:AnnotationProperty ;
+                     rdfs:label "Source Attribute Path"@en .
 
 
 ###  https://www.w3id.org/PeDia#sourceEntityName
@@ -134,17 +132,14 @@
                   rdfs:label "Source Entity Name"@en .
 
 
-###  https://www.w3id.org/PeDia#sourceRelationshipName
-:sourceRelationshipName rdf:type owl:AnnotationProperty ;
-                        rdfs:label "Source Relationship Name"@en .
-
-
 ###  https://www.w3id.org/PeDia#sourceRelationshipPath
-:sourceRelationshipPath rdf:type owl:AnnotationProperty .
+:sourceRelationshipPath rdf:type owl:AnnotationProperty ;
+                        rdfs:label "Source Relationship Path"@en .
 
 
 ###  https://www.w3id.org/PeDia#sourceValue
-:sourceValue rdf:type owl:AnnotationProperty .
+:sourceValue rdf:type owl:AnnotationProperty ;
+             rdfs:label "Source Value"@en .
 
 
 #################################################################
@@ -259,7 +254,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM
 :belongsToTreatmentArmForCGM rdf:type owl:ObjectProperty ;
-                             rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                             rdfs:domain :CGMMeasurement ;
                              rdfs:range :TreatmentArm ;
                              rdfs:comment "Indicates the specific treatment group (e.g., bgm or cgm + fbi) to which the participant was assigned when the glucose reading was recorded, as indicated by the trtgroup attribute present in the source entities for cgm readings."@en ;
                              rdfs:label "Belongs To Treatment Arm"@en ;
@@ -349,7 +344,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#contributesToCGMSummaryMetric
 :contributesToCGMSummaryMetric rdf:type owl:ObjectProperty ;
-                               rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                               rdfs:domain :CGMMeasurement ;
                                rdfs:range :CGMSummaryMetric ;
                                rdfs:comment "Individual continuous glucose monitor measurements are aggregated over time to calculate continuous glucose monitor summary metrics, such as mean glucose, time in range, and coefficient of variation."@en ;
                                rdfs:label "Contributes To Continuous Glucose Monitor Summary Metric"@en ;
@@ -368,7 +363,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#coversUsageOfCGMSensor
 :coversUsageOfCGMSensor rdf:type owl:ObjectProperty ;
                         rdfs:domain :CGMTrainingSession ;
-                        rdfs:range :ContinuousGlucoseMonitorSensor ;
+                        rdfs:range :CGMSensor ;
                         rdfs:comment "The training session provides instruction on the operation and use of the continuous glucose monitor sensor device."@en ;
                         rdfs:label "Covers Usage Of Continuous Glucose Monitor Sensor"@en ;
                         :sourceRelationshipPath "CGM Training Session.covers usage of.Continuous Glucose Monitor Sensor" .
@@ -376,7 +371,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric
 :dataAggregatedIntoCGMSummaryMetric rdf:type owl:ObjectProperty ;
-                                    rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                    rdfs:domain :CGMSensor ;
                                     rdfs:range :CGMSummaryMetric ;
                                     rdfs:comment "Data collected from the continuous glucose monitor sensor is aggregated to calculate statistical measures such as time in range and coefficient of variation."@en ;
                                     rdfs:label "Data Aggregated Into Continuous Glucose Monitor Summary Metric"@en ;
@@ -385,11 +380,20 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload
 :dataTransferredViaDeviceDataUpload rdf:type owl:ObjectProperty ;
-                                    rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                    rdfs:domain :CGMSensor ;
                                     rdfs:range :DeviceDataUpload ;
                                     rdfs:comment "Data recorded by the continuous glucose monitor sensor is transferred to study systems through device data uploads."@en ;
                                     rdfs:label "Data Transferred Via Device Data Upload"@en ;
                                     :sourceRelationshipPath "Continuous Glucose Monitor Sensor.data_transferred_via.Device Data Upload" .
+
+
+###  https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement
+:definesAnalysisContextForCGMMeasurement rdf:type owl:ObjectProperty ;
+                                         rdfs:domain :TreatmentArm ;
+                                         rdfs:range :CGMMeasurement ;
+                                         rdfs:comment "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."@en ;
+                                         rdfs:label "Defines Analysis Context For Continuous Glucose Monitor Measurement"@en ;
+                                         :sourceRelationshipPath "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement" .
 
 
 ###  https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric
@@ -399,15 +403,6 @@ xsd:time rdf:type rdfs:Datatype .
                                            rdfs:comment "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which aggregated continuous glucose monitor summary metrics are calculated and interpreted."@en ;
                                            rdfs:label "Defines Analysis Context For Continuous Glucose Monitor Summary Metric"@en ;
                                            :sourceRelationshipPath "Treatment Arm.defines_analysis_context_for.CGM Summary Metric" .
-
-
-###  https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement
-:definesAnalysisContextForContinuousGlucoseMonitorMeasurement rdf:type owl:ObjectProperty ;
-                                                              rdfs:domain :TreatmentArm ;
-                                                              rdfs:range :ContinuousGlucoseMonitorMeasurement ;
-                                                              rdfs:comment "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."@en ;
-                                                              rdfs:label "Defines Analysis Context For Continuous Glucose Monitor Measurement"@en ;
-                                                              :sourceRelationshipPath "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement" .
 
 
 ###  https://www.w3id.org/PeDia#definesParametersForInsulinDelivery
@@ -467,7 +462,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#describesDataFromCGMSensor
 :describesDataFromCGMSensor rdf:type owl:ObjectProperty ;
                             rdfs:domain :FileReceiptMetadata ;
-                            rdfs:range :ContinuousGlucoseMonitorSensor ;
+                            rdfs:range :CGMSensor ;
                             rdfs:comment "The file receipt metadata characterizes the data file generated by and received from a specific continuous glucose monitor sensor, including the duration of data contained within that file."@en ;
                             rdfs:label "Describes Data From Continuous Glucose Monitor Sensor"@en ;
                             :sourceRelationshipPath "File Receipt Metadata.describes_data_from.Continuous Glucose Monitor Sensor" .
@@ -620,9 +615,9 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor
 :determinesDeviceAssignmentForCGMSensor rdf:type owl:ObjectProperty ;
                                         rdfs:domain :TreatmentArm ;
-                                        rdfs:range :ContinuousGlucoseMonitorSensor ;
+                                        rdfs:range :CGMSensor ;
                                         rdfs:comment "The treatment arm assignment dictates whether a participant is assigned to use a continuous glucose monitor sensor or a blood glucose meter, thereby determining the primary monitoring device used by participants in that group."@en ;
-                                        rdfs:label "Determines Device Assignment For CGM Sensor"@en ;
+                                        rdfs:label "Determines Device Assignment For Continuous Glucose Monitor Sensor"@en ;
                                         :sourceRelationshipPath "Treatment Arm.determines_device_assignment_for.Continuous Glucose Monitor Sensor" .
 
 
@@ -836,7 +831,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#generatesDataForCGMSensor
 :generatesDataForCGMSensor rdf:type owl:ObjectProperty ;
                            rdfs:domain :DataSourceSystem ;
-                           rdfs:range :ContinuousGlucoseMonitorSensor ;
+                           rdfs:range :CGMSensor ;
                            rdfs:comment "The data source system is the software platform or device interface that captures and transmits glucose measurement data from a continuous glucose monitor sensor."@en ;
                            rdfs:label "Generates Data For Continuous Glucose Monitor Sensor"@en ;
                            :sourceRelationshipPath "Data Source System.generates_data_for.Continuous Glucose Monitor Sensor" .
@@ -914,6 +909,42 @@ xsd:time rdf:type rdfs:Datatype .
                                  :sourceRelationshipPath "Insulin Pump.has_bolus_configuration_parameters.Insulin Bolus Pump Configuration" .
 
 
+###  https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency
+:hasCGMRetrospectiveReportReviewFrequency rdf:type owl:ObjectProperty ;
+                                          rdfs:domain :CGMDataReviewPractices ;
+                                          rdfs:range :CGMReviewFrequency ;
+                                          rdfs:comment "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."@en ;
+                                          rdfs:label "Has Continuous Glucose Monitor Retrospective Report Review Frequency"@en ;
+                                          <http://www.w3.org/2004/02/skos/core#example> "A participant reports reviewing retrospective CGM data reports two to three times per week."@en ;
+                                          :sourceAttributePath "CGM Data Review Practices.CGMRevFreqRetro" .
+
+
+###  https://www.w3id.org/PeDia#hasCGMReviewFrequency
+:hasCGMReviewFrequency rdf:type owl:ObjectProperty ;
+                       rdfs:domain :CGMDataReviewPractices ;
+                       rdfs:range :CGMReviewFrequency ;
+                       rdfs:comment "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."@en ;
+                       rdfs:label "Has Continuous Glucose Monitor Review Frequency"@en ;
+                       <http://www.w3.org/2004/02/skos/core#example> "A participant downloads CGM data to Clarity once per week."@en ;
+                       :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" .
+
+
+###  https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment
+:hasCGMSummaryTimeSegment rdf:type owl:ObjectProperty ;
+                          rdfs:domain :CGMSummaryMetric ;
+                          rdfs:range :CGMSummaryTimeSegment ,
+                                     [ rdf:type owl:Class ;
+                                       owl:oneOf ( :CGMSummaryTimeSegmentDaytime
+                                                   :CGMSummaryTimeSegmentNighttime
+                                                   :CGMSummaryTimeSegmentOverall
+                                                 )
+                                     ] ;
+                          rdfs:comment "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."@en ;
+                          rdfs:label "Has Continuous Glucose Monitor Summary Time Segment"@en ;
+                          <http://www.w3.org/2004/02/skos/core#example> "A CGM glucose summary for the overnight period is labeled Nighttime."@en ;
+                          :sourceAttributePath "CGM Summary Metric.time" .
+
+
 ###  https://www.w3id.org/PeDia#hasCaregiver
 :hasCaregiver rdf:type owl:ObjectProperty ;
               rdfs:domain :Participant ;
@@ -941,42 +972,6 @@ xsd:time rdf:type rdfs:Datatype .
                            rdfs:label "Has Caregiver Secondary Role"@en ;
                            <http://www.w3.org/2004/02/skos/core#example> "The secondary caregiver role is recorded as 'Father' for a participant."@en ;
                            :sourceAttributePath "Caregiver.NSecCareRole" .
-
-
-###  https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency
-:hasCgmRetrospectiveReportReviewFrequency rdf:type owl:ObjectProperty ;
-                                          rdfs:domain :CGMDataReviewPractices ;
-                                          rdfs:range :CgmReviewFrequency ;
-                                          rdfs:comment "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."@en ;
-                                          rdfs:label "Has CGM Retrospective Report Review Frequency"@en ;
-                                          <http://www.w3.org/2004/02/skos/core#example> "A participant reports reviewing retrospective CGM data reports two to three times per week."@en ;
-                                          :sourceAttributePath "CGM Data Review Practices.CGMRevFreqRetro" .
-
-
-###  https://www.w3id.org/PeDia#hasCgmReviewFrequency
-:hasCgmReviewFrequency rdf:type owl:ObjectProperty ;
-                       rdfs:domain :CGMDataReviewPractices ;
-                       rdfs:range :CgmReviewFrequency ;
-                       rdfs:comment "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."@en ;
-                       rdfs:label "Has CGM Review Frequency"@en ;
-                       <http://www.w3.org/2004/02/skos/core#example> "A participant downloads CGM data to Clarity once per week."@en ;
-                       :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" .
-
-
-###  https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment
-:hasCgmSummaryTimeSegment rdf:type owl:ObjectProperty ;
-                          rdfs:domain :CGMSummaryMetric ;
-                          rdfs:range :CgmSummaryTimeSegment ,
-                                     [ rdf:type owl:Class ;
-                                       owl:oneOf ( :CgmSummaryTimeSegmentDaytime
-                                                   :CgmSummaryTimeSegmentNighttime
-                                                   :CgmSummaryTimeSegmentOverall
-                                                 )
-                                     ] ;
-                          rdfs:comment "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."@en ;
-                          rdfs:label "Has CGM Summary Time Segment"@en ;
-                          <http://www.w3.org/2004/02/skos/core#example> "A CGM glucose summary for the overnight period is labeled Nighttime."@en ;
-                          :sourceAttributePath "CGM Summary Metric.time" .
 
 
 ###  https://www.w3id.org/PeDia#hasClinicalConsequencesForDiabeticKetoacidosis
@@ -1802,7 +1797,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent
 :indicatesDiabeticKetoacidosisEvent rdf:type owl:ObjectProperty ;
-                                    rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                                    rdfs:domain :CGMMeasurement ;
                                     rdfs:range :DiabeticKetoacidosisEvent ;
                                     rdfs:comment "A continuous glucose monitor measurement with a value above a specific threshold indicates the occurrence of a diabetic ketoacidosis event, often recorded alongside the sensor glucose reading at the time of the event."@en ;
                                     rdfs:label "Indicates Diabetic Ketoacidosis Event"@en ;
@@ -1812,7 +1807,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor
 :indicatesDownloadStatusOfCGMSensor rdf:type owl:ObjectProperty ;
                                     rdfs:domain :DeviceDownloadStatus ;
-                                    rdfs:range :ContinuousGlucoseMonitorSensor ;
+                                    rdfs:range :CGMSensor ;
                                     rdfs:comment "Indicates whether data from the continuous glucose monitor receiver was downloaded during a clinical visit."@en ;
                                     rdfs:label "Indicates Download Status Of Continuous Glucose Monitor Sensor"@en ;
                                     :sourceRelationshipPath "Device Download Status.indicates_download_status_of.Continuous Glucose Monitor Sensor" .
@@ -1838,7 +1833,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#indicatesHypoglycemicEvent
 :indicatesHypoglycemicEvent rdf:type owl:ObjectProperty ;
-                            rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                            rdfs:domain :CGMMeasurement ;
                             rdfs:range :HypoglycemicEvent ;
                             rdfs:comment "A continuous glucose monitor measurement with a value below a specific threshold indicates the occurrence of a hypoglycemic event, often recorded alongside the sensor glucose reading at the time of the event."@en ;
                             rdfs:label "Indicates Hypoglycemic Event"@en ;
@@ -1991,7 +1986,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM
 :isAssociatedWithParticipantForCGM rdf:type owl:ObjectProperty ;
-                                   rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                                   rdfs:domain :CGMMeasurement ;
                                    rdfs:range :Participant ;
                                    rdfs:comment "Links the specific glucose reading to the participant who generated the data, as indicated by the ptid attribute present in the source entities for continuous glucose monitor readings."@en ;
                                    rdfs:label "Is Associated With Participant"@en ;
@@ -2081,7 +2076,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement
 :isCalibratedByFingerstickGlucoseMeasurement rdf:type owl:ObjectProperty ;
-                                             rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                                             rdfs:domain :CGMMeasurement ;
                                              rdfs:range :FingerstickGlucoseMeasurement ;
                                              rdfs:comment "A continuous glucose monitor measurement may be adjusted or validated by a fingerstick glucose measurement, which serves as the calibration value announced to the continuous glucose monitor system."@en ;
                                              rdfs:label "Is Calibrated By Fingerstick Glucose Measurement"@en ;
@@ -2199,7 +2194,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement
 :isDerivedFromCGMMeasurement rdf:type owl:ObjectProperty ;
                              rdfs:domain :CGMRunInComplianceAssessment ;
-                             rdfs:range :ContinuousGlucoseMonitorMeasurement ;
+                             rdfs:range :CGMMeasurement ;
                              rdfs:comment "The assessment of continuous glucose monitor run-in compliance is calculated based on the analysis of continuous glucose monitor measurement data to determine usage duration and validity."@en ;
                              rdfs:label "Is Derived From Continuous Glucose Monitor Measurement"@en ;
                              :sourceRelationshipPath "CGM Run-in Compliance Assessment.is derived from.Continuous Glucose Monitor Measurement" .
@@ -2208,7 +2203,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#isDerivedFromCGMSensor
 :isDerivedFromCGMSensor rdf:type owl:ObjectProperty ;
                         rdfs:domain :GlucoseMeasurement ;
-                        rdfs:range :ContinuousGlucoseMonitorSensor ;
+                        rdfs:range :CGMSensor ;
                         rdfs:comment "A glucose measurement, specifically a continuous glucose monitor measurement, is derived from the data output of a continuous glucose monitor sensor."@en ;
                         rdfs:label "Is Derived From Continuous Glucose Monitor Sensor"@en ;
                         :sourceRelationshipPath "Glucose Measurement.is_derived_from.Continuous Glucose Monitor Sensor" .
@@ -2315,7 +2310,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM
 :isPartOfDeviceDataUploadForCGM rdf:type owl:ObjectProperty ;
-                                rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                                rdfs:domain :CGMMeasurement ;
                                 rdfs:range :DeviceDataUpload ;
                                 rdfs:comment "Links the individual glucose reading to the specific data upload event or file transfer session from which it was derived, as indicated by the parentndeviceuploadsid attribute present in the source entities for continuous glucose monitor readings."@en ;
                                 rdfs:label "Is Part Of Device Data Upload"@en ;
@@ -2405,7 +2400,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM
 :isRecordedInStudyPeriodForCGM rdf:type owl:ObjectProperty ;
-                               rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                               rdfs:domain :CGMMeasurement ;
                                rdfs:range :StudyPeriod ;
                                rdfs:comment "Identifies the specific study period (e.g., baseline, follow-up) or phase during which the glucose reading was captured, as indicated by the period and study_phase attributes present in the source entities for continuous glucose monitor readings."@en ;
                                rdfs:label "Is Recorded In Study Period"@en ;
@@ -2495,7 +2490,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#mayCauseCGMSkinReaction
 :mayCauseCGMSkinReaction rdf:type owl:ObjectProperty ;
-                         rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                         rdfs:domain :CGMSensor ;
                          rdfs:range :CGMSkinReactionDetails ;
                          rdfs:comment "The insertion and wear of the continuous glucose monitor sensor may result in skin reactions at the insertion site."@en ;
                          rdfs:label "May Cause Continuous Glucose Monitor Skin Reaction"@en ;
@@ -2567,7 +2562,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#occursDuringVisitForCGM
 :occursDuringVisitForCGM rdf:type owl:ObjectProperty ;
-                         rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                         rdfs:domain :CGMMeasurement ;
                          rdfs:range :StudyVisit ;
                          rdfs:comment "Associates the glucose reading with the specific study visit or time point during which the data was collected or analyzed, as indicated by the visit attribute present in the source entities for continuous glucose monitor readings."@en ;
                          rdfs:label "Occurs During Visit"@en ;
@@ -2603,7 +2598,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM
 :originatesFromDataSourceSystemForCGM rdf:type owl:ObjectProperty ;
-                                      rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                                      rdfs:domain :CGMMeasurement ;
                                       rdfs:range :DataSourceSystem ;
                                       rdfs:comment "Identifies the specific software platform, device interface, or file origin from which the glucose reading data was extracted, as indicated by the data_source_system and sourcedeviceid attributes present in the source entities for continuous glucose monitor readings."@en ;
                                       rdfs:label "Originates From Data Source System"@en ;
@@ -2649,7 +2644,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor
 :pertainsToDataFromCGMSensor rdf:type owl:ObjectProperty ;
                              rdfs:domain :CGMDataReviewPractices ;
-                             rdfs:range :ContinuousGlucoseMonitorSensor ;
+                             rdfs:range :CGMSensor ;
                              rdfs:comment "Indicates that the review practices described are specifically focused on the data generated by the continuous glucose monitor sensor."@en ;
                              rdfs:label "Pertains To Data From Continuous Glucose Monitor Sensor"@en ;
                              :sourceRelationshipPath "CGM Data Review Practices.pertains to data from.Continuous Glucose Monitor Sensor" .
@@ -2658,7 +2653,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus
 :precedesGlucoseMeasurementForInsulinBolus rdf:type owl:ObjectProperty ;
                                            rdfs:domain :InsulinBolusDelivery ;
-                                           rdfs:range :ContinuousGlucoseMonitorMeasurement ;
+                                           rdfs:range :CGMMeasurement ;
                                            rdfs:comment "Indicates that the insulin bolus delivery event occurs temporally before subsequent continuous glucose monitor measurements, allowing for the assessment of glycemic response to the delivered dose."@en ;
                                            rdfs:label "Precedes Glucose Measurement"@en ;
                                            :sourceRelationshipPath "Insulin Bolus Delivery.precedes_glucose_measurement.Continuous Glucose Monitor Measurement" .
@@ -2682,13 +2677,13 @@ xsd:time rdf:type rdfs:Datatype .
                                      :sourceRelationshipPath "Screening Completion Tasks.precedes.Randomization Event" .
 
 
-###  https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement
-:producesContinuousGlucoseMonitorMeasurement rdf:type owl:ObjectProperty ;
-                                             rdfs:domain :ContinuousGlucoseMonitorSensor ;
-                                             rdfs:range :ContinuousGlucoseMonitorMeasurement ;
-                                             rdfs:comment "The continuous glucose monitor sensor generates discrete glucose concentration data points, represented as continuous glucose monitor glucose value readings."@en ;
-                                             rdfs:label "Produces Continuous Glucose Monitor Glucose Value Reading"@en ;
-                                             :sourceRelationshipPath "Continuous Glucose Monitor Sensor.produces.CGM Glucose Value Reading" .
+###  https://www.w3id.org/PeDia#producesCGMMeasurement
+:producesCGMMeasurement rdf:type owl:ObjectProperty ;
+                        rdfs:domain :CGMSensor ;
+                        rdfs:range :CGMMeasurement ;
+                        rdfs:comment "The continuous glucose monitor sensor generates discrete glucose concentration data points, represented as continuous glucose monitor glucose value readings."@en ;
+                        rdfs:label "Produces Continuous Glucose Monitor Glucose Value Reading"@en ;
+                        :sourceRelationshipPath "Continuous Glucose Monitor Sensor.produces.CGM Glucose Value Reading" .
 
 
 ###  https://www.w3id.org/PeDia#producesFingerstickGlucoseMeasurement
@@ -3315,7 +3310,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor
 :reliesOnDataFromCGMSensor rdf:type owl:ObjectProperty ;
                            rdfs:domain :CGMInsulinDosingWithoutFingerstick ;
-                           rdfs:range :ContinuousGlucoseMonitorSensor ;
+                           rdfs:range :CGMSensor ;
                            rdfs:comment "The practice of dosing without fingersticks relies on the glucose data provided by the continuous glucose monitor sensor."@en ;
                            rdfs:label "Relies On Data From Continuous Glucose Monitor Sensor"@en ;
                            :sourceRelationshipPath "CGM Insulin Dosing Without Fingerstick.relies_on_data_from.Continuous Glucose Monitor Sensor" .
@@ -3341,7 +3336,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent
 :requiresCalibrationViaCGMCalibrationEvent rdf:type owl:ObjectProperty ;
-                                           rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                           rdfs:domain :CGMSensor ;
                                            rdfs:range :CGMCalibrationEvent ;
                                            rdfs:comment "The continuous glucose monitor sensor requires calibration events to adjust its readings, often using fingerstick glucose values."@en ;
                                            rdfs:label "Requires Calibration Via Continuous Glucose Monitor Calibration Event"@en ;
@@ -3378,7 +3373,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor
 :specifiesUsageOfCGMSensor rdf:type owl:ObjectProperty ;
                            rdfs:domain :CGMDeviceUsageStatus ;
-                           rdfs:range :ContinuousGlucoseMonitorSensor ;
+                           rdfs:range :CGMSensor ;
                            rdfs:comment "The continuous glucose monitor device usage status entity specifies the specific type or brand of continuous glucose monitor sensor currently utilized by the participant, as indicated by attributes such as 'currentdexcomg6user'."@en ;
                            rdfs:label "Specifies Usage Of Continuous Glucose Monitor Sensor"@en ;
                            :sourceRelationshipPath "CGM Device Usage Status.specifies_usage_of.Continuous Glucose Monitor Sensor" .
@@ -3386,7 +3381,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent
 :statusRecordedDuringDiabeticKetoacidosisEvent rdf:type owl:ObjectProperty ;
-                                               rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                               rdfs:domain :CGMSensor ;
                                                rdfs:range :DiabeticKetoacidosisEvent ;
                                                rdfs:comment "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during diabetic ketoacidosis events."@en ;
                                                rdfs:label "Status Recorded During Diabetic Ketoacidosis Event"@en ;
@@ -3395,7 +3390,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent
 :statusRecordedDuringHypoglycemicEvent rdf:type owl:ObjectProperty ;
-                                       rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                       rdfs:domain :CGMSensor ;
                                        rdfs:range :HypoglycemicEvent ;
                                        rdfs:comment "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during hypoglycemic events."@en ;
                                        rdfs:label "Status Recorded During Hypoglycemic Event"@en ;
@@ -3494,7 +3489,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration
 :usageTrackedByCGMUsageAndConfiguration rdf:type owl:ObjectProperty ;
-                                        rdfs:domain :ContinuousGlucoseMonitorSensor ;
+                                        rdfs:domain :CGMSensor ;
                                         rdfs:range :CGMUsageAndConfiguration ;
                                         rdfs:comment "The usage patterns, duration, and status of the continuous glucose monitor sensor are recorded as usage metrics."@en ;
                                         rdfs:label "Usage Tracked By Continuous Glucose Monitor Usage And Configuration"@en ;
@@ -3531,7 +3526,7 @@ xsd:time rdf:type rdfs:Datatype .
 ###  https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor
 :verifiesSettingsOfCGMSensor rdf:type owl:ObjectProperty ;
                              rdfs:domain :CGMUploadVerification ;
-                             rdfs:range :ContinuousGlucoseMonitorSensor ;
+                             rdfs:range :CGMSensor ;
                              rdfs:comment "The verification process confirms the accuracy of the date and time settings on the specific continuous glucose monitor sensor device prior to data upload."@en ;
                              rdfs:label "Verifies Settings Of Continuous Glucose Monitor Sensor"@en ;
                              :sourceRelationshipPath "CGM Upload Verification.verifies_settings_of.Continuous Glucose Monitor Sensor" .
@@ -4045,7 +4040,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmDateTime
 :cgmDateTime rdf:type owl:DatatypeProperty ;
-             rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+             rdfs:domain :CGMMeasurement ;
              rdfs:range xsd:dateTime ;
              rdfs:comment "Datetime of continuous glucose monitor reading as recorded by the device."@en ;
              rdfs:label "Continuous Glucose Monitor DateTime"@en ;
@@ -4090,7 +4085,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmEventSubType
 :cgmEventSubType rdf:type owl:DatatypeProperty ;
-                 rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                 rdfs:domain :CGMMeasurement ;
                  rdfs:range xsd:string ;
                  rdfs:comment "Flag to indicate if continuous glucose monitor reading is outside of the 40-400 mg/dl range."@en ;
                  rdfs:label "Continuous Glucose Monitor Event Sub Type"@en ;
@@ -4100,7 +4095,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmGlucoseComparator
 :cgmGlucoseComparator rdf:type owl:DatatypeProperty ;
-                      rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                      rdfs:domain :CGMMeasurement ;
                       rdfs:range [ rdf:type rdfs:Datatype ;
                                    owl:oneOf [ rdf:type rdf:List ;
                                                rdf:first "<" ;
@@ -4123,7 +4118,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmGlucoseThreshold
 :cgmGlucoseThreshold rdf:type owl:DatatypeProperty ;
-                     rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                     rdfs:domain :CGMMeasurement ;
                      rdfs:range xsd:decimal ;
                      rdfs:comment "The numeric threshold associated with an out-of-range CGM reading."@en ;
                      rdfs:label "Continuous Glucose Monitor Glucose Threshold"@en ;
@@ -4133,7 +4128,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmGlucoseUnits
 :cgmGlucoseUnits rdf:type owl:DatatypeProperty ;
-                 rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                 rdfs:domain :CGMMeasurement ;
                  rdfs:range xsd:string ;
                  rdfs:comment "Continuous glucose monitor sensor glucose units."@en ;
                  rdfs:label "Continuous Glucose Monitor Glucose Units"@en ;
@@ -4143,7 +4138,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmGlucoseUnknown
 :cgmGlucoseUnknown rdf:type owl:DatatypeProperty ;
-                   rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                   rdfs:domain :CGMMeasurement ;
                    rdfs:range xsd:boolean ;
                    rdfs:comment "Indicates if the continuous glucose monitor sensor glucose reading is unknown."@en ;
                    rdfs:label "Continuous Glucose Monitor Glucose Unknown"@en ;
@@ -4153,7 +4148,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmGlucoseValue
 :cgmGlucoseValue rdf:type owl:DatatypeProperty ;
-                 rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                 rdfs:domain :CGMMeasurement ;
                  rdfs:range xsd:decimal ;
                  rdfs:comment "The numeric glucose concentration measured by the continuous glucose monitor sensor."@en ;
                  rdfs:label "Continuous Glucose Monitor Glucose Value"@en ;
@@ -4163,7 +4158,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmHighLowIndicator
 :cgmHighLowIndicator rdf:type owl:DatatypeProperty ;
-                     rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                     rdfs:domain :CGMMeasurement ;
                      rdfs:range xsd:integer ;
                      rdfs:comment "Flag indicating presence of an in-range, below-range, or above-range reading."@en ;
                      rdfs:label "Continuous Glucose Monitor High/Low Indicator"@en ;
@@ -4173,7 +4168,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmNightFlag
 :cgmNightFlag rdf:type owl:DatatypeProperty ;
-              rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+              rdfs:domain :CGMMeasurement ;
               rdfs:range xsd:boolean ;
               rdfs:comment "Flag for if the device time was between 12 am and 6am."@en ;
               rdfs:label "Continuous Glucose Monitor Night Flag"@en ;
@@ -4374,7 +4369,7 @@ xsd:time rdf:type rdfs:Datatype .
 
 ###  https://www.w3id.org/PeDia#cgmTransmitterTime
 :cgmTransmitterTime rdf:type owl:DatatypeProperty ;
-                    rdfs:domain :ContinuousGlucoseMonitorMeasurement ;
+                    rdfs:domain :CGMMeasurement ;
                     rdfs:range xsd:integer ;
                     rdfs:comment "Timestamp of continuous glucose monitor reading, in seconds, with respect to activation."@en ;
                     rdfs:label "Continuous Glucose Monitor Transmitter Time"@en ;
@@ -7287,6 +7282,10 @@ xsd:time rdf:type rdfs:Datatype .
 #    Classes
 #################################################################
 
+###  http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> rdf:type owl:Class .
+
+
 ###  https://www.w3id.org/PeDia#AdverseEvent
 :AdverseEvent rdf:type owl:Class ;
               <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "NCIT:C41331" ;
@@ -7493,6 +7492,24 @@ xsd:time rdf:type rdfs:Datatype .
                                     :sourceEntityName "CGM Insulin Dosing Without Fingerstick" .
 
 
+###  https://www.w3id.org/PeDia#CGMMeasurement
+:CGMMeasurement rdf:type owl:Class ;
+                rdfs:subClassOf :GlucoseMeasurement ;
+                <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "LOINC:99504-3" ,
+                                                                         "SNOMEDCT:434910001" ;
+                rdfs:comment "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."@en ;
+                rdfs:label "Continuous Glucose Monitor Measurement"@en ;
+                rdfs:seeAlso <http://snomed.info/id/434910001> ;
+                <http://www.w3.org/2004/02/skos/core#example> "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."@en ;
+                :sourceEntityName "CGM Glucose Value Reading" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequency
+:CGMReviewFrequency rdf:type owl:Class ;
+                    rdfs:comment "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."@en ;
+                    rdfs:label "Continuous Glucose Monitor Review Frequency"@en .
+
+
 ###  https://www.w3id.org/PeDia#CGMRunInComplianceAssessment
 :CGMRunInComplianceAssessment rdf:type owl:Class ;
                               rdfs:subClassOf :StudyProtocolAssessment ;
@@ -7500,6 +7517,20 @@ xsd:time rdf:type rdfs:Datatype .
                               rdfs:label "Continuous Glucose Monitor Run-In Compliance Assessment"@en ;
                               <http://www.w3.org/2004/02/skos/core#example> "A clinical evaluation confirming that a participant used their continuous glucose monitor for at least 11 days during the run-in period."@en ;
                               :sourceEntityName "CGM Run-in Compliance Assessment" .
+
+
+###  https://www.w3id.org/PeDia#CGMSensor
+:CGMSensor rdf:type owl:Class ;
+           rdfs:subClassOf :MedicalDevice ;
+           <http://purl.org/dc/terms/references> <http://loinc.org/rdf/LP438464-2> ,
+                                                 <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776> ;
+           <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:701750003" ;
+           rdfs:comment "A wearable device that measures interstitial glucose levels continuously over a period of time."@en ;
+           rdfs:label "Continuous Glucose Monitor Sensor"@en ;
+           rdfs:seeAlso <http://snomed.info/id/701750003> ,
+                        <https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776> ;
+           <http://www.w3.org/2004/02/skos/core#example> "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."@en ;
+           :sourceEntityName "Continuous Glucose Monitor Sensor" .
 
 
 ###  https://www.w3id.org/PeDia#CGMSkinReactionDetails
@@ -7516,6 +7547,12 @@ xsd:time rdf:type rdfs:Datatype .
                   rdfs:label "Continuous Glucose Monitor Summary Metric"@en ;
                   <http://www.w3.org/2004/02/skos/core#example> "A coefficient of variation of 39% calculated from continuous glucose monitoring data."@en ;
                   :sourceEntityName "CGM Summary Metric" .
+
+
+###  https://www.w3id.org/PeDia#CGMSummaryTimeSegment
+:CGMSummaryTimeSegment rdf:type owl:Class ;
+                       rdfs:comment "A category specifying the temporal segment over which CGM summary metrics are aggregated."@en ;
+                       rdfs:label "Continuous Glucose Monitor Summary Time Segment"@en .
 
 
 ###  https://www.w3id.org/PeDia#CGMTrainingSession
@@ -7572,18 +7609,6 @@ xsd:time rdf:type rdfs:Datatype .
                      :sourceEntityName "Causality Assessment" .
 
 
-###  https://www.w3id.org/PeDia#CgmReviewFrequency
-:CgmReviewFrequency rdf:type owl:Class ;
-                    rdfs:comment "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."@en ;
-                    rdfs:label "CGM Review Frequency"@en .
-
-
-###  https://www.w3id.org/PeDia#CgmSummaryTimeSegment
-:CgmSummaryTimeSegment rdf:type owl:Class ;
-                       rdfs:comment "A category specifying the temporal segment over which CGM summary metrics are aggregated."@en ;
-                       rdfs:label "CGM Summary Time Segment"@en .
-
-
 ###  https://www.w3id.org/PeDia#ClinicalCoordinatorNote
 :ClinicalCoordinatorNote rdf:type owl:Class ;
                          rdfs:comment "A narrative description or annotation provided by the clinical coordinator regarding an adverse event or study occurrence."@en ;
@@ -7607,32 +7632,6 @@ xsd:time rdf:type rdfs:Datatype .
                      rdfs:label "Clinical Measurement"@en ;
                      <http://www.w3.org/2004/02/skos/core#example> "A participant's HbA1c measured at 8.2%."@en ;
                      :sourceEntityName "Clinical Measurement" .
-
-
-###  https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement
-:ContinuousGlucoseMonitorMeasurement rdf:type owl:Class ;
-                                     rdfs:subClassOf :GlucoseMeasurement ;
-                                     <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "LOINC:99504-3" ,
-                                                                                              "SNOMEDCT:434910001" ;
-                                     rdfs:comment "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."@en ;
-                                     rdfs:label "Continuous Glucose Monitor Measurement"@en ;
-                                     rdfs:seeAlso <http://snomed.info/id/434910001> ;
-                                     <http://www.w3.org/2004/02/skos/core#example> "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."@en ;
-                                     :sourceEntityName "CGM Glucose Value Reading" .
-
-
-###  https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor
-:ContinuousGlucoseMonitorSensor rdf:type owl:Class ;
-                                rdfs:subClassOf :MedicalDevice ;
-                                <http://purl.org/dc/terms/references> <http://loinc.org/rdf/LP438464-2> ,
-                                                                      <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776> ;
-                                <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:701750003" ;
-                                rdfs:comment "A wearable device that measures interstitial glucose levels continuously over a period of time."@en ;
-                                rdfs:label "Continuous Glucose Monitor Sensor"@en ;
-                                rdfs:seeAlso <http://snomed.info/id/701750003> ,
-                                             <https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776> ;
-                                <http://www.w3.org/2004/02/skos/core#example> "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."@en ;
-                                :sourceEntityName "Continuous Glucose Monitor Sensor" .
 
 
 ###  https://www.w3id.org/PeDia#CostAssessmentInstrumentCompletion
@@ -8806,6 +8805,38 @@ xsd:time rdf:type rdfs:Datatype .
 #    Individuals
 #################################################################
 
+###  https://orcid.org/0000-0003-3458-4748
+<https://orcid.org/0000-0003-3458-4748> rdf:type owl:NamedIndividual ,
+                                                 <http://xmlns.com/foaf/0.1/Person> ;
+                                        <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0000-0003-3458-4748> ;
+                                        <http://xmlns.com/foaf/0.1/mbox> <mailto:maleshkm@hsu-hh.de> ;
+                                        <http://xmlns.com/foaf/0.1/name> "Maria Maleshkova" .
+
+
+###  https://orcid.org/0009-0004-0088-8633
+<https://orcid.org/0009-0004-0088-8633> rdf:type owl:NamedIndividual ,
+                                                 <http://xmlns.com/foaf/0.1/Person> ;
+                                        <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0004-0088-8633> ;
+                                        <http://xmlns.com/foaf/0.1/mbox> <mailto:doernern@hsu-hh.de> ;
+                                        <http://xmlns.com/foaf/0.1/name> "Niklas Doerner" .
+
+
+###  https://orcid.org/0009-0006-3617-0134
+<https://orcid.org/0009-0006-3617-0134> rdf:type owl:NamedIndividual ,
+                                                 <http://xmlns.com/foaf/0.1/Person> ;
+                                        <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0006-3617-0134> ;
+                                        <http://xmlns.com/foaf/0.1/mbox> <mailto:cinarb@hsu-hh.de> ;
+                                        <http://xmlns.com/foaf/0.1/name> "Beyza Cinar" .
+
+
+###  https://orcid.org/0009-0009-8373-6622
+<https://orcid.org/0009-0009-8373-6622> rdf:type owl:NamedIndividual ,
+                                                 <http://xmlns.com/foaf/0.1/Person> ;
+                                        <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0009-8373-6622> ;
+                                        <http://xmlns.com/foaf/0.1/mbox> <mailto:burbachs@hsu-hh.de> ;
+                                        <http://xmlns.com/foaf/0.1/name> "Simon Burbach" .
+
+
 ###  https://www.w3id.org/PeDia#AdverseEventEffectOnTreatmentDiscontinuedPermanently
 :AdverseEventEffectOnTreatmentDiscontinuedPermanently rdf:type owl:NamedIndividual ,
                                                                :AdverseEventEffectOnTreatment ;
@@ -8904,6 +8935,113 @@ xsd:time rdf:type rdfs:Datatype .
                                            :sourceValue "Ongoing, medically stable" .
 
 
+###  https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth
+:CGMReviewFrequency1TimePerMonth rdf:type owl:NamedIndividual ,
+                                          :CGMReviewFrequency ;
+                                 rdfs:comment "An individual representing a review frequency of one time per month for continuous glucose monitor data."@en ;
+                                 rdfs:label "1 Time Per Month"@en ;
+                                 :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                      "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                 :sourceValue "1 time per month" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek
+:CGMReviewFrequency1TimePerWeek rdf:type owl:NamedIndividual ,
+                                         :CGMReviewFrequency ;
+                                rdfs:comment "An individual representing a review frequency of one time per week for continuous glucose monitor data."@en ;
+                                rdfs:label "1 Time Per Week"@en ;
+                                :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                     "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                :sourceValue "1 time per week" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth
+:CGMReviewFrequency23TimesPerMonth rdf:type owl:NamedIndividual ,
+                                            :CGMReviewFrequency ;
+                                   rdfs:comment "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."@en ;
+                                   rdfs:label "2 - 3 Times Per Month"@en ;
+                                   :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                        "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                   :sourceValue "2 - 3 times per month" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek
+:CGMReviewFrequency23TimesPerWeek rdf:type owl:NamedIndividual ,
+                                           :CGMReviewFrequency ;
+                                  rdfs:comment "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."@en ;
+                                  rdfs:label "2 - 3 Times Per Week"@en ;
+                                  :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                       "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                  :sourceValue "2 - 3 times per week" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek
+:CGMReviewFrequency46TimesPerWeek rdf:type owl:NamedIndividual ,
+                                           :CGMReviewFrequency ;
+                                  rdfs:comment "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."@en ;
+                                  rdfs:label "4 - 6 Times Per Week"@en ;
+                                  :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                       "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                  :sourceValue "4 - 6 times per week" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequencyDaily
+:CGMReviewFrequencyDaily rdf:type owl:NamedIndividual ,
+                                  :CGMReviewFrequency ;
+                         rdfs:comment "An individual representing a daily review frequency for continuous glucose monitor data."@en ;
+                         rdfs:label "Daily"@en ;
+                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
+                         :sourceValue "Daily" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth
+:CGMReviewFrequencyLessThan1TimePerMonth rdf:type owl:NamedIndividual ,
+                                                  :CGMReviewFrequency ;
+                                         rdfs:comment "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."@en ;
+                                         rdfs:label "< 1 Time Per Month"@en ;
+                                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
+                                         :sourceValue "< 1 time per month" .
+
+
+###  https://www.w3id.org/PeDia#CGMReviewFrequencyNever
+:CGMReviewFrequencyNever rdf:type owl:NamedIndividual ,
+                                  :CGMReviewFrequency ;
+                         rdfs:comment "An individual representing that continuous glucose monitor data is never reviewed."@en ;
+                         rdfs:label "Never"@en ;
+                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
+                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
+                         :sourceValue "Never" .
+
+
+###  https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime
+:CGMSummaryTimeSegmentDaytime rdf:type owl:NamedIndividual ,
+                                       :CGMSummaryTimeSegment ;
+                              rdfs:comment "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."@en ;
+                              rdfs:label "Daytime"@en ;
+                              :sourceAttributePath "CGM Summary Metric.time" ;
+                              :sourceValue "Daytime" .
+
+
+###  https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime
+:CGMSummaryTimeSegmentNighttime rdf:type owl:NamedIndividual ,
+                                         :CGMSummaryTimeSegment ;
+                                rdfs:comment "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."@en ;
+                                rdfs:label "Nighttime"@en ;
+                                :sourceAttributePath "CGM Summary Metric.time" ;
+                                :sourceValue "Nighttime" .
+
+
+###  https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall
+:CGMSummaryTimeSegmentOverall rdf:type owl:NamedIndividual ,
+                                       :CGMSummaryTimeSegment ;
+                              rdfs:comment "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."@en ;
+                              rdfs:label "Overall"@en ;
+                              :sourceAttributePath "CGM Summary Metric.time" ;
+                              :sourceValue "Overall" .
+
+
 ###  https://www.w3id.org/PeDia#CaregiverRoleFather
 :CaregiverRoleFather rdf:type owl:NamedIndividual ,
                               :CaregiverRole ;
@@ -8951,113 +9089,6 @@ xsd:time rdf:type rdfs:Datatype .
                                     :sourceAttributePath "Caregiver.NPrimCareRole" ,
                                                          "Caregiver.NSecCareRole" ;
                                     :sourceValue "Paternal legal guardian" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth
-:CgmReviewFrequency1TimePerMonth rdf:type owl:NamedIndividual ,
-                                          :CgmReviewFrequency ;
-                                 rdfs:comment "An individual representing a review frequency of one time per month for continuous glucose monitor data."@en ;
-                                 rdfs:label "1 Time Per Month"@en ;
-                                 :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                      "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                 :sourceValue "1 time per month" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek
-:CgmReviewFrequency1TimePerWeek rdf:type owl:NamedIndividual ,
-                                         :CgmReviewFrequency ;
-                                rdfs:comment "An individual representing a review frequency of one time per week for continuous glucose monitor data."@en ;
-                                rdfs:label "1 Time Per Week"@en ;
-                                :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                     "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                :sourceValue "1 time per week" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth
-:CgmReviewFrequency23TimesPerMonth rdf:type owl:NamedIndividual ,
-                                            :CgmReviewFrequency ;
-                                   rdfs:comment "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."@en ;
-                                   rdfs:label "2 - 3 Times Per Month"@en ;
-                                   :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                        "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                   :sourceValue "2 - 3 times per month" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek
-:CgmReviewFrequency23TimesPerWeek rdf:type owl:NamedIndividual ,
-                                           :CgmReviewFrequency ;
-                                  rdfs:comment "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."@en ;
-                                  rdfs:label "2 - 3 Times Per Week"@en ;
-                                  :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                       "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                  :sourceValue "2 - 3 times per week" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek
-:CgmReviewFrequency46TimesPerWeek rdf:type owl:NamedIndividual ,
-                                           :CgmReviewFrequency ;
-                                  rdfs:comment "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."@en ;
-                                  rdfs:label "4 - 6 Times Per Week"@en ;
-                                  :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                       "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                  :sourceValue "4 - 6 times per week" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequencyDaily
-:CgmReviewFrequencyDaily rdf:type owl:NamedIndividual ,
-                                  :CgmReviewFrequency ;
-                         rdfs:comment "An individual representing a daily review frequency for continuous glucose monitor data."@en ;
-                         rdfs:label "Daily"@en ;
-                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
-                         :sourceValue "Daily" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth
-:CgmReviewFrequencyLessThan1TimePerMonth rdf:type owl:NamedIndividual ,
-                                                  :CgmReviewFrequency ;
-                                         rdfs:comment "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."@en ;
-                                         rdfs:label "< 1 Time Per Month"@en ;
-                                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
-                                         :sourceValue "< 1 time per month" .
-
-
-###  https://www.w3id.org/PeDia#CgmReviewFrequencyNever
-:CgmReviewFrequencyNever rdf:type owl:NamedIndividual ,
-                                  :CgmReviewFrequency ;
-                         rdfs:comment "An individual representing that continuous glucose monitor data is never reviewed."@en ;
-                         rdfs:label "Never"@en ;
-                         :sourceAttributePath "CGM Data Review Practices.CGMRevFreq" ,
-                                              "CGM Data Review Practices.CGMRevFreqRetro" ;
-                         :sourceValue "Never" .
-
-
-###  https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime
-:CgmSummaryTimeSegmentDaytime rdf:type owl:NamedIndividual ,
-                                       :CgmSummaryTimeSegment ;
-                              rdfs:comment "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."@en ;
-                              rdfs:label "Daytime"@en ;
-                              :sourceAttributePath "CGM Summary Metric.time" ;
-                              :sourceValue "Daytime" .
-
-
-###  https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime
-:CgmSummaryTimeSegmentNighttime rdf:type owl:NamedIndividual ,
-                                         :CgmSummaryTimeSegment ;
-                                rdfs:comment "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."@en ;
-                                rdfs:label "Nighttime"@en ;
-                                :sourceAttributePath "CGM Summary Metric.time" ;
-                                :sourceValue "Nighttime" .
-
-
-###  https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall
-:CgmSummaryTimeSegmentOverall rdf:type owl:NamedIndividual ,
-                                       :CgmSummaryTimeSegment ;
-                              rdfs:comment "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."@en ;
-                              rdfs:label "Overall"@en ;
-                              :sourceAttributePath "CGM Summary Metric.time" ;
-                              :sourceValue "Overall" .
 
 
 ###  https://www.w3id.org/PeDia#DataEntryProvenanceSourceCRFWorksheet
@@ -9145,7 +9176,7 @@ xsd:time rdf:type rdfs:Datatype .
 :DeviceInvestigatedDexcomG6CGMReceiver rdf:type owl:NamedIndividual ,
                                                 :DeviceInvestigated ;
                                        rdfs:comment "The Dexcom G6 continuous glucose monitoring receiver device for displaying glucose readings."@en ;
-                                       rdfs:label "Dexcom G6 CGM Receiver"@en ;
+                                       rdfs:label "Dexcom G6 Continuous Glucose Monitor Receiver"@en ;
                                        :sourceAttributePath "Device Identification.InvDevice" ;
                                        :sourceValue "Dexcom G6 CGM receiver" .
 
@@ -9154,7 +9185,7 @@ xsd:time rdf:type rdfs:Datatype .
 :DeviceInvestigatedDexcomG6CGMSensor rdf:type owl:NamedIndividual ,
                                               :DeviceInvestigated ;
                                      rdfs:comment "The Dexcom G6 continuous glucose monitoring sensor device used to measure glucose levels."@en ;
-                                     rdfs:label "Dexcom G6 CGM Sensor"@en ;
+                                     rdfs:label "Dexcom G6 Continuous Glucose Monitor Sensor"@en ;
                                      :sourceAttributePath "Device Identification.InvDevice" ;
                                      :sourceValue "Dexcom G6 CGM sensor" .
 
@@ -9163,7 +9194,7 @@ xsd:time rdf:type rdfs:Datatype .
 :DeviceInvestigatedDexcomG6CGMTransmitter rdf:type owl:NamedIndividual ,
                                                    :DeviceInvestigated ;
                                           rdfs:comment "The Dexcom G6 transmitter device integrated with the sensor to send glucose data wirelessly."@en ;
-                                          rdfs:label "Dexcom G6 CGM Transmitter"@en ;
+                                          rdfs:label "Dexcom G6 Continuous Glucose Monitor Transmitter"@en ;
                                           :sourceAttributePath "Device Identification.InvDevice" ;
                                           :sourceValue "Dexcom G6 CGM transmitter" .
 
@@ -10484,7 +10515,7 @@ xsd:time rdf:type rdfs:Datatype .
 :TreatmentArmCategoryStandardCGM rdf:type owl:NamedIndividual ,
                                           :TreatmentArmCategory ;
                                  rdfs:comment "The treatment arm category corresponding to the Standard Continuous Glucose Monitoring (CGM) intervention group."@en ;
-                                 rdfs:label "Standard CGM"@en ;
+                                 rdfs:label "Standard Continuous Glucose Monitor"@en ;
                                  :sourceAttributePath "Treatment Arm.TrtGroup" ;
                                  :sourceValue "Standard CGM" .
 

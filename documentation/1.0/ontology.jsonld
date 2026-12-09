@@ -93,11 +93,11 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
-      "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime"
     }, {
-      "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime"
     }, {
-      "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall"
     } ]
   } ]
 }, {
@@ -119,7 +119,7 @@
   "@id" : "http://purl.org/dc/terms/author",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
-  "@id" : "http://purl.org/dc/terms/contributor",
+  "@id" : "http://purl.org/dc/terms/bibliographicCitation",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/created",
@@ -138,9 +138,6 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/references",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
-}, {
-  "@id" : "http://purl.org/dc/terms/source",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "http://purl.org/dc/terms/subject",
@@ -176,11 +173,83 @@
   "@id" : "http://www.w3.org/2004/02/skos/core#example",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
+  "@id" : "http://xmlns.com/foaf/0.1/Person",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/homepage",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/mbox",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "http://xmlns.com/foaf/0.1/name",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+}, {
+  "@id" : "https://orcid.org/0000-0003-3458-4748",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "http://xmlns.com/foaf/0.1/homepage" : [ {
+    "@id" : "https://orcid.org/0000-0003-3458-4748"
+  } ],
+  "http://xmlns.com/foaf/0.1/mbox" : [ {
+    "@id" : "mailto:maleshkm@hsu-hh.de"
+  } ],
+  "http://xmlns.com/foaf/0.1/name" : [ {
+    "@value" : "Maria Maleshkova"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0009-0004-0088-8633",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "http://xmlns.com/foaf/0.1/homepage" : [ {
+    "@id" : "https://orcid.org/0009-0004-0088-8633"
+  } ],
+  "http://xmlns.com/foaf/0.1/mbox" : [ {
+    "@id" : "mailto:doernern@hsu-hh.de"
+  } ],
+  "http://xmlns.com/foaf/0.1/name" : [ {
+    "@value" : "Niklas Doerner"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0009-0006-3617-0134",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "http://xmlns.com/foaf/0.1/homepage" : [ {
+    "@id" : "https://orcid.org/0009-0006-3617-0134"
+  } ],
+  "http://xmlns.com/foaf/0.1/mbox" : [ {
+    "@id" : "mailto:cinarb@hsu-hh.de"
+  } ],
+  "http://xmlns.com/foaf/0.1/name" : [ {
+    "@value" : "Beyza Cinar"
+  } ]
+}, {
+  "@id" : "https://orcid.org/0009-0009-8373-6622",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "http://xmlns.com/foaf/0.1/Person"
+  } ],
+  "http://xmlns.com/foaf/0.1/homepage" : [ {
+    "@id" : "https://orcid.org/0009-0009-8373-6622"
+  } ],
+  "http://xmlns.com/foaf/0.1/mbox" : [ {
+    "@id" : "mailto:burbachs@hsu-hh.de"
+  } ],
+  "http://xmlns.com/foaf/0.1/name" : [ {
+    "@value" : "Simon Burbach"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology" ],
   "http://purl.org/dc/terms/abstract" : [ {
     "@language" : "en",
-    "@value" : "."
+    "@value" : "PeDia is a domain-specific ontology representing clinical trial data of children with Type 1 Diabetes (T1D). The ontology was developed from two clinical trial databases, PEDAP and SENCE, which comprised 61 source tables, harmonized into 33 canonical tables. It incorporates semantic mappings to established biomedical terminologies, including SNOMED CT, the National Cancer Institute Thesaurus (NCIt), and LOINC. The ontology comprises 182 classes, 367 object properties, and 360 datatype properties, organized into a logical structure that represents clinical, demographic, technological, and study-related information."
   } ],
   "http://purl.org/dc/terms/author" : [ {
     "@id" : "https://orcid.org/0000-0003-3458-4748"
@@ -191,18 +260,9 @@
   }, {
     "@id" : "https://orcid.org/0009-0009-8373-6622"
   } ],
-  "http://purl.org/dc/terms/contributor" : [ {
-    "@id" : "https://orcid.org/0000-0003-3458-4748"
-  }, {
-    "@id" : "https://orcid.org/0009-0004-0088-8633"
-  }, {
-    "@id" : "https://orcid.org/0009-0006-3617-0134"
-  }, {
-    "@id" : "https://orcid.org/0009-0009-8373-6622"
-  } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-12-06"
+    "@value" : "2026-12-09"
   } ],
   "http://purl.org/dc/terms/creator" : [ {
     "@id" : "https://orcid.org/0000-0003-3458-4748"
@@ -222,26 +282,20 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-12-06"
+    "@value" : "2026-12-09"
   } ],
   "http://purl.org/dc/terms/references" : [ {
     "@id" : "https://doi.org/10.5281/zenodo.X"
   } ],
-  "http://purl.org/dc/terms/source" : [ {
-    "@id" : "http://docs.oasis-open.org/X"
-  } ],
   "http://purl.org/dc/terms/subject" : [ {
     "@language" : "en",
-    "@value" : "Pedia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."
+    "@value" : "PeDia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
     "@value" : "PeDia Ontology"
   } ],
   "http://purl.org/ontology/bibo/doi" : [ {
-    "@language" : "en",
-    "@value" : "bibo:status/draft"
-  }, {
     "@value" : "10.5281/zenodo.X"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
@@ -269,7 +323,6 @@
     "@id" : "https://www.w3id.org/PeDia/1.0"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@language" : "en",
     "@value" : "1.0"
   } ]
 }, {
@@ -971,6 +1024,222 @@
     "@value" : "CGM Insulin Dosing Without Fingerstick"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#CGMMeasurement",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.geneontology.org/formats/oboInOwl#hasDbXref" : [ {
+    "@value" : "LOINC:99504-3"
+  }, {
+    "@value" : "SNOMEDCT:434910001"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Continuous Glucose Monitor Measurement"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://snomed.info/id/434910001"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://www.w3id.org/PeDia#GlucoseMeasurement"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "CGM Glucose Value Reading"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Continuous Glucose Monitor Review Frequency"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of one time per month for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "1 Time Per Month"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "1 time per month"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of one time per week for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "1 Time Per Week"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "1 time per week"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "2 - 3 Times Per Month"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "2 - 3 times per month"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "2 - 3 Times Per Week"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "2 - 3 times per week"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "4 - 6 Times Per Week"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "4 - 6 times per week"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequencyDaily",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a daily review frequency for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Daily"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Daily"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "< 1 Time Per Month"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "< 1 time per month"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequencyNever",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing that continuous glucose monitor data is never reviewed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Never"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  }, {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Never"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#CGMRunInComplianceAssessment",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -990,6 +1259,40 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "CGM Run-in Compliance Assessment"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMSensor",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.org/dc/terms/references" : [ {
+    "@id" : "http://loinc.org/rdf/LP438464-2"
+  }, {
+    "@id" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776"
+  } ],
+  "http://www.geneontology.org/formats/oboInOwl#hasDbXref" : [ {
+    "@value" : "SNOMEDCT:701750003"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A wearable device that measures interstitial glucose levels continuously over a period of time."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Continuous Glucose Monitor Sensor"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "http://snomed.info/id/701750003"
+  }, {
+    "@id" : "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://www.w3id.org/PeDia#MedicalDevice"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Continuous Glucose Monitor Sensor"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#CGMSkinReactionDetails",
@@ -1026,6 +1329,77 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "CGM Summary Metric"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A category specifying the temporal segment over which CGM summary metrics are aggregated."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Continuous Glucose Monitor Summary Time Segment"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Daytime"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Summary Metric.time"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Daytime"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Nighttime"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Summary Metric.time"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Nighttime"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Overall"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Summary Metric.time"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Overall"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#CGMTrainingSession",
@@ -1259,264 +1633,6 @@
     "@value" : "Causality Assessment"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "CGM Review Frequency"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of one time per month for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "1 Time Per Month"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "1 time per month"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of one time per week for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "1 Time Per Week"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "1 time per week"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "2 - 3 Times Per Month"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "2 - 3 times per month"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "2 - 3 Times Per Week"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "2 - 3 times per week"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "4 - 6 Times Per Week"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "4 - 6 times per week"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequencyDaily",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a daily review frequency for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Daily"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "Daily"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "< 1 Time Per Month"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "< 1 time per month"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequencyNever",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing that continuous glucose monitor data is never reviewed."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Never"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  }, {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "Never"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegment",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A category specifying the temporal segment over which CGM summary metrics are aggregated."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "CGM Summary Time Segment"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegment"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Daytime"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Summary Metric.time"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "Daytime"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegment"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Nighttime"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Summary Metric.time"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "Nighttime"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall",
-  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
-  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegment"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Overall"
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Summary Metric.time"
-  } ],
-  "https://www.w3id.org/PeDia#sourceValue" : [ {
-    "@value" : "Overall"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#ClinicalCoordinatorNote",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -1572,69 +1688,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Clinical Measurement"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.geneontology.org/formats/oboInOwl#hasDbXref" : [ {
-    "@value" : "LOINC:99504-3"
-  }, {
-    "@value" : "SNOMEDCT:434910001"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Continuous Glucose Monitor Measurement"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
-    "@id" : "http://snomed.info/id/434910001"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#GlucoseMeasurement"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "CGM Glucose Value Reading"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://purl.org/dc/terms/references" : [ {
-    "@id" : "http://loinc.org/rdf/LP438464-2"
-  }, {
-    "@id" : "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776"
-  } ],
-  "http://www.geneontology.org/formats/oboInOwl#hasDbXref" : [ {
-    "@value" : "SNOMEDCT:701750003"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A wearable device that measures interstitial glucose levels continuously over a period of time."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Continuous Glucose Monitor Sensor"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
-    "@id" : "http://snomed.info/id/701750003"
-  }, {
-    "@id" : "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#MedicalDevice"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Continuous Glucose Monitor Sensor"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#CostAssessmentInstrumentCompletion",
@@ -2000,7 +2053,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Dexcom G6 CGM Receiver"
+    "@value" : "Dexcom G6 Continuous Glucose Monitor Receiver"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Device Identification.InvDevice"
@@ -2020,7 +2073,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Dexcom G6 CGM Sensor"
+    "@value" : "Dexcom G6 Continuous Glucose Monitor Sensor"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Device Identification.InvDevice"
@@ -2040,7 +2093,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Dexcom G6 CGM Transmitter"
+    "@value" : "Dexcom G6 Continuous Glucose Monitor Transmitter"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Device Identification.InvDevice"
@@ -7310,7 +7363,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Standard CGM"
+    "@value" : "Standard Continuous Glucose Monitor"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Treatment Arm.TrtGroup"
@@ -8268,7 +8321,7 @@
     "@value" : "Indicates the specific treatment group (e.g., bgm or cgm + fbi) to which the participant was assigned when the glucose reading was recorded, as indicated by the trtgroup attribute present in the source entities for cgm readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -8942,7 +8995,7 @@
     "@value" : "Datetime of continuous glucose monitor reading as recorded by the device."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9049,7 +9102,7 @@
     "@value" : "Flag to indicate if continuous glucose monitor reading is outside of the 40-400 mg/dl range."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9073,7 +9126,7 @@
     "@value" : "Comparator indicating how the reported glucose value relates to the threshold."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9093,7 +9146,7 @@
     "@value" : "The numeric threshold associated with an out-of-range CGM reading."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9117,7 +9170,7 @@
     "@value" : "Continuous glucose monitor sensor glucose units."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9141,7 +9194,7 @@
     "@value" : "Indicates if the continuous glucose monitor sensor glucose reading is unknown."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9165,7 +9218,7 @@
     "@value" : "The numeric glucose concentration measured by the continuous glucose monitor sensor."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9189,7 +9242,7 @@
     "@value" : "Flag indicating presence of an in-range, below-range, or above-range reading."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9213,7 +9266,7 @@
     "@value" : "Flag for if the device time was between 12 am and 6am."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9696,7 +9749,7 @@
     "@value" : "Timestamp of continuous glucose monitor reading, in seconds, with respect to activation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10118,7 +10171,7 @@
     "@value" : "Individual continuous glucose monitor measurements are aggregated over time to calculate continuous glucose monitor summary metrics, such as mean glucose, time in range, and coefficient of variation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10213,7 +10266,7 @@
     "@value" : "Covers Usage Of Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Training Session.covers usage of.Continuous Glucose Monitor Sensor"
@@ -10226,7 +10279,7 @@
     "@value" : "Data collected from the continuous glucose monitor sensor is aggregated to calculate statistical measures such as time in range and coefficient of variation."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10294,7 +10347,7 @@
     "@value" : "Data recorded by the continuous glucose monitor sensor is transferred to study systems through device data uploads."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10305,6 +10358,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Continuous Glucose Monitor Sensor.data_transferred_via.Device Data Upload"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Defines Analysis Context For Continuous Glucose Monitor Measurement"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric",
@@ -10325,26 +10398,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Treatment Arm.defines_analysis_context_for.CGM Summary Metric"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Defines Analysis Context For Continuous Glucose Monitor Measurement"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#definesParametersForInsulinDelivery",
@@ -10481,7 +10534,7 @@
     "@value" : "Describes Data From Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "File Receipt Metadata.describes_data_from.Continuous Glucose Monitor Sensor"
@@ -10818,10 +10871,10 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Determines Device Assignment For CGM Sensor"
+    "@value" : "Determines Device Assignment For Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Treatment Arm.determines_device_assignment_for.Continuous Glucose Monitor Sensor"
@@ -12456,7 +12509,7 @@
     "@value" : "Generates Data For Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Data Source System.generates_data_for.Continuous Glucose Monitor Sensor"
@@ -12616,6 +12669,80 @@
     "@value" : "Insulin Pump.has_bolus_configuration_parameters.Insulin Bolus Pump Configuration"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMDataReviewPractices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Continuous Glucose Monitor Retrospective Report Review Frequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A participant reports reviewing retrospective CGM data reports two to three times per week."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#hasCGMReviewFrequency",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMDataReviewPractices"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Continuous Glucose Monitor Review Frequency"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMReviewFrequency"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A participant downloads CGM data to Clarity once per week."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Data Review Practices.CGMRevFreq"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMSummaryMetric"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Continuous Glucose Monitor Summary Time Segment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment"
+  }, {
+    "@id" : "_:genid5"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A CGM glucose summary for the overnight period is labeled Nighttime."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Summary Metric.time"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#hasCaregiver",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -12682,80 +12809,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Caregiver.NSecCareRole"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CGMDataReviewPractices"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has CGM Retrospective Report Review Frequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A participant reports reviewing retrospective CGM data reports two to three times per week."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreqRetro"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hasCgmReviewFrequency",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CGMDataReviewPractices"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has CGM Review Frequency"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmReviewFrequency"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A participant downloads CGM data to Clarity once per week."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Data Review Practices.CGMRevFreq"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CGMSummaryMetric"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has CGM Summary Time Segment"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#CgmSummaryTimeSegment"
-  }, {
-    "@id" : "_:genid5"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A CGM glucose summary for the overnight period is labeled Nighttime."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "CGM Summary Metric.time"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasClinicalConsequencesForDiabeticKetoacidosis",
@@ -15450,7 +15503,7 @@
     "@value" : "A continuous glucose monitor measurement with a value above a specific threshold indicates the occurrence of a diabetic ketoacidosis event, often recorded alongside the sensor glucose reading at the time of the event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -15477,7 +15530,7 @@
     "@value" : "Indicates Download Status Of Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Device Download Status.indicates_download_status_of.Continuous Glucose Monitor Sensor"
@@ -15530,7 +15583,7 @@
     "@value" : "A continuous glucose monitor measurement with a value below a specific threshold indicates the occurrence of a hypoglycemic event, often recorded alongside the sensor glucose reading at the time of the event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -17026,7 +17079,7 @@
     "@value" : "Links the specific glucose reading to the participant who generated the data, as indicated by the ptid attribute present in the source entities for continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -17226,7 +17279,7 @@
     "@value" : "A continuous glucose monitor measurement may be adjusted or validated by a fingerstick glucose measurement, which serves as the calibration value announced to the continuous glucose monitor system."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -17493,7 +17546,7 @@
     "@value" : "Is Derived From Continuous Glucose Monitor Measurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Run-in Compliance Assessment.is derived from.Continuous Glucose Monitor Measurement"
@@ -17513,7 +17566,7 @@
     "@value" : "Is Derived From Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Glucose Measurement.is_derived_from.Continuous Glucose Monitor Sensor"
@@ -17746,7 +17799,7 @@
     "@value" : "Links the individual glucose reading to the specific data upload event or file transfer session from which it was derived, as indicated by the parentndeviceuploadsid attribute present in the source entities for continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -17946,7 +17999,7 @@
     "@value" : "Identifies the specific study period (e.g., baseline, follow-up) or phase during which the glucose reading was captured, as indicated by the period and study_phase attributes present in the source entities for continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -18570,7 +18623,7 @@
     "@value" : "The insertion and wear of the continuous glucose monitor sensor may result in skin reactions at the insertion site."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -19939,7 +19992,7 @@
     "@value" : "Associates the glucose reading with the specific study visit or time point during which the data was collected or analyzed, as indicated by the visit attribute present in the source entities for continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -20019,7 +20072,7 @@
     "@value" : "Identifies the specific software platform, device interface, or file origin from which the glucose reading data was extracted, as indicated by the data_source_system and sourcedeviceid attributes present in the source entities for continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -20473,7 +20526,7 @@
     "@value" : "Pertains To Data From Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Data Review Practices.pertains to data from.Continuous Glucose Monitor Sensor"
@@ -20565,7 +20618,7 @@
     "@value" : "Precedes Glucose Measurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Insulin Bolus Delivery.precedes_glucose_measurement.Continuous Glucose Monitor Measurement"
@@ -20659,21 +20712,21 @@
     "@value" : "Primary Caregiver REDCap Instrument Completion.ConfPrimcareRedCap"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement",
+  "@id" : "https://www.w3id.org/PeDia#producesCGMMeasurement",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
     "@value" : "The continuous glucose monitor sensor generates discrete glucose concentration data points, represented as continuous glucose monitor glucose value readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Produces Continuous Glucose Monitor Glucose Value Reading"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#CGMMeasurement"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Continuous Glucose Monitor Sensor.produces.CGM Glucose Value Reading"
@@ -22169,7 +22222,7 @@
     "@value" : "Relies On Data From Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Insulin Dosing Without Fingerstick.relies_on_data_from.Continuous Glucose Monitor Sensor"
@@ -22222,7 +22275,7 @@
     "@value" : "The continuous glucose monitor sensor requires calibration events to adjust its readings, often using fingerstick glucose values."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -22764,15 +22817,12 @@
     "@value" : "Socioeconomic Status.EducationLevel"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#sourceAttributeName",
+  "@id" : "https://www.w3id.org/PeDia#sourceAttributePath",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Source Attribute Name"
+    "@value" : "Source Attribute Path"
   } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#sourceAttributePath",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#sourceEntityName",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
@@ -22801,18 +22851,19 @@
     "@value" : "Blood Glucose Meter.source_of_metrics.Meter-Downloaded Blood Glucose Testing Metrics"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#sourceRelationshipName",
+  "@id" : "https://www.w3id.org/PeDia#sourceRelationshipPath",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Source Relationship Name"
+    "@value" : "Source Relationship Path"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#sourceRelationshipPath",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#sourceValue",
-  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ]
+  "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Source Value"
+  } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#specifiesDetailsForMedication",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
@@ -22848,7 +22899,7 @@
     "@value" : "Specifies Usage Of Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Device Usage Status.specifies_usage_of.Continuous Glucose Monitor Sensor"
@@ -22861,7 +22912,7 @@
     "@value" : "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during diabetic ketoacidosis events."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -22881,7 +22932,7 @@
     "@value" : "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during hypoglycemic events."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -23592,7 +23643,7 @@
     "@value" : "The usage patterns, duration, and status of the continuous glucose monitor sensor are recorded as usage metrics."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -23679,7 +23730,7 @@
     "@value" : "Verifies Settings Of Continuous Glucose Monitor Sensor"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor"
+    "@id" : "https://www.w3id.org/PeDia#CGMSensor"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Upload Verification.verifies_settings_of.Continuous Glucose Monitor Sensor"

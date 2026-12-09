@@ -1,27 +1,21 @@
 <https://www.w3id.org/PeDia> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
 <https://www.w3id.org/PeDia> <http://www.w3.org/2002/07/owl#versionIRI> <https://www.w3id.org/PeDia/1.0> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/abstract> "."@en .
+<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/abstract> "PeDia is a domain-specific ontology representing clinical trial data of children with Type 1 Diabetes (T1D). The ontology was developed from two clinical trial databases, PEDAP and SENCE, which comprised 61 source tables, harmonized into 33 canonical tables. It incorporates semantic mappings to established biomedical terminologies, including SNOMED CT, the National Cancer Institute Thesaurus (NCIt), and LOINC. The ontology comprises 182 classes, 367 object properties, and 360 datatype properties, organized into a logical structure that represents clinical, demographic, technological, and study-related information."@en .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/author> <https://orcid.org/0000-0003-3458-4748> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/author> <https://orcid.org/0009-0004-0088-8633> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/author> <https://orcid.org/0009-0006-3617-0134> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/author> <https://orcid.org/0009-0009-8373-6622> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/contributor> <https://orcid.org/0000-0003-3458-4748> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0004-0088-8633> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0006-3617-0134> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/contributor> <https://orcid.org/0009-0009-8373-6622> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/created> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/created> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/creator> <https://orcid.org/0000-0003-3458-4748> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0004-0088-8633> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0006-3617-0134> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/creator> <https://orcid.org/0009-0009-8373-6622> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/description> "PeDia is a pediatric ontology of patients with type 1 diabetes designed to support the semantic integration, harmonization, and interoperability of clinical research data."@en .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-nc-sa/4.0/> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/modified> "2026-12-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/modified> "2026-12-09"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/references> <https://doi.org/10.5281/zenodo.X> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/source> <http://docs.oasis-open.org/X> .
-<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/subject> "Pedia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."@en .
+<https://www.w3id.org/PeDia> <http://purl.org/dc/terms/subject> "PeDia, Ontology Engineering, Diabetes Ontology, Clinical Trial Ontology, Pediatric, Sensor Data, Medical Internet of Things."@en .
 <https://www.w3id.org/PeDia> <http://purl.org/dc/terms/title> "PeDia Ontology"@en .
-<https://www.w3id.org/PeDia> <http://purl.org/ontology/bibo/doi> "bibo:status/draft"@en .
 <https://www.w3id.org/PeDia> <http://purl.org/ontology/bibo/doi> "10.5281/zenodo.X" .
 <https://www.w3id.org/PeDia> <http://purl.org/vocab/vann/preferredNamespacePrefix> "pedia"@en .
 <https://www.w3id.org/PeDia> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://www.w3id.org/PeDia" .
@@ -29,7 +23,7 @@
 <https://www.w3id.org/PeDia> <http://www.w3.org/2000/01/rdf-schema#comment> "The PeDia ontology represents clinical and study-related concepts, relationships, and controlled reference values, enriched with semantic annotations, value-set constraints, and mappings to established biomedical terminologies."@en .
 <https://www.w3id.org/PeDia> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://docs.oasis-open.org/PeDia> .
 <https://www.w3id.org/PeDia> <http://www.w3.org/2000/01/rdf-schema#label> "PeDia Ontology"@en .
-<https://www.w3id.org/PeDia> <http://www.w3.org/2002/07/owl#versionInfo> "1.0"@en .
+<https://www.w3id.org/PeDia> <http://www.w3.org/2002/07/owl#versionInfo> "1.0" .
 # 
 # 
 # #################################################################
@@ -45,8 +39,8 @@
 # http://purl.org/dc/terms/author
 <http://purl.org/dc/terms/author> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
-# http://purl.org/dc/terms/contributor
-<http://purl.org/dc/terms/contributor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# http://purl.org/dc/terms/bibliographicCitation
+<http://purl.org/dc/terms/bibliographicCitation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/created
 <http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -65,9 +59,6 @@
 # 
 # http://purl.org/dc/terms/references
 <http://purl.org/dc/terms/references> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-# 
-# http://purl.org/dc/terms/source
-<http://purl.org/dc/terms/source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
 # http://purl.org/dc/terms/subject
 <http://purl.org/dc/terms/subject> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
@@ -93,30 +84,34 @@
 # http://www.w3.org/2004/02/skos/core#example
 <http://www.w3.org/2004/02/skos/core#example> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 # 
+# http://xmlns.com/foaf/0.1/homepage
+<http://xmlns.com/foaf/0.1/homepage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/mbox
+<http://xmlns.com/foaf/0.1/mbox> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://xmlns.com/foaf/0.1/name
+<http://xmlns.com/foaf/0.1/name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
 # https://www.w3id.org/PeDia#observedValue
 <https://www.w3id.org/PeDia#observedValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <https://www.w3id.org/PeDia#observedValue> <http://www.w3.org/2000/01/rdf-schema#label> "Observed Value"@en .
 # 
-# https://www.w3id.org/PeDia#sourceAttributeName
-<https://www.w3id.org/PeDia#sourceAttributeName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<https://www.w3id.org/PeDia#sourceAttributeName> <http://www.w3.org/2000/01/rdf-schema#label> "Source Attribute Name"@en .
-# 
 # https://www.w3id.org/PeDia#sourceAttributePath
 <https://www.w3id.org/PeDia#sourceAttributePath> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://www.w3id.org/PeDia#sourceAttributePath> <http://www.w3.org/2000/01/rdf-schema#label> "Source Attribute Path"@en .
 # 
 # https://www.w3id.org/PeDia#sourceEntityName
 <https://www.w3id.org/PeDia#sourceEntityName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <https://www.w3id.org/PeDia#sourceEntityName> <http://www.w3.org/2000/01/rdf-schema#label> "Source Entity Name"@en .
 # 
-# https://www.w3id.org/PeDia#sourceRelationshipName
-<https://www.w3id.org/PeDia#sourceRelationshipName> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
-<https://www.w3id.org/PeDia#sourceRelationshipName> <http://www.w3.org/2000/01/rdf-schema#label> "Source Relationship Name"@en .
-# 
 # https://www.w3id.org/PeDia#sourceRelationshipPath
 <https://www.w3id.org/PeDia#sourceRelationshipPath> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://www.w3id.org/PeDia#sourceRelationshipPath> <http://www.w3.org/2000/01/rdf-schema#label> "Source Relationship Path"@en .
 # 
 # https://www.w3id.org/PeDia#sourceValue
 <https://www.w3id.org/PeDia#sourceValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<https://www.w3id.org/PeDia#sourceValue> <http://www.w3.org/2000/01/rdf-schema#label> "Source Value"@en .
 # 
 # 
 # 
@@ -227,7 +222,7 @@
 # 
 # https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM
 <https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#TreatmentArm> .
 <https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the specific treatment group (e.g., bgm or cgm + fbi) to which the participant was assigned when the glucose reading was recorded, as indicated by the trtgroup attribute present in the source entities for cgm readings."@en .
 <https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Belongs To Treatment Arm"@en .
@@ -307,7 +302,7 @@
 # 
 # https://www.w3id.org/PeDia#contributesToCGMSummaryMetric
 <https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSummaryMetric> .
 <https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#comment> "Individual continuous glucose monitor measurements are aggregated over time to calculate continuous glucose monitor summary metrics, such as mean glucose, time in range, and coefficient of variation."@en .
 <https://www.w3id.org/PeDia#contributesToCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#label> "Contributes To Continuous Glucose Monitor Summary Metric"@en .
@@ -324,14 +319,14 @@
 # https://www.w3id.org/PeDia#coversUsageOfCGMSensor
 <https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMTrainingSession> .
-<https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The training session provides instruction on the operation and use of the continuous glucose monitor sensor device."@en .
 <https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Covers Usage Of Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#coversUsageOfCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Training Session.covers usage of.Continuous Glucose Monitor Sensor" .
 # 
 # https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric
 <https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSummaryMetric> .
 <https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#comment> "Data collected from the continuous glucose monitor sensor is aggregated to calculate statistical measures such as time in range and coefficient of variation."@en .
 <https://www.w3id.org/PeDia#dataAggregatedIntoCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#label> "Data Aggregated Into Continuous Glucose Monitor Summary Metric"@en .
@@ -339,11 +334,19 @@
 # 
 # https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload
 <https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#DeviceDataUpload> .
 <https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/2000/01/rdf-schema#comment> "Data recorded by the continuous glucose monitor sensor is transferred to study systems through device data uploads."@en .
 <https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <http://www.w3.org/2000/01/rdf-schema#label> "Data Transferred Via Device Data Upload"@en .
 <https://www.w3id.org/PeDia#dataTransferredViaDeviceDataUpload> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Continuous Glucose Monitor Sensor.data_transferred_via.Device Data Upload" .
+# 
+# https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#TreatmentArm> .
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMMeasurement> .
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."@en .
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Defines Analysis Context For Continuous Glucose Monitor Measurement"@en .
+<https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement" .
 # 
 # https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric
 <https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -352,14 +355,6 @@
 <https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#comment> "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which aggregated continuous glucose monitor summary metrics are calculated and interpreted."@en .
 <https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#label> "Defines Analysis Context For Continuous Glucose Monitor Summary Metric"@en .
 <https://www.w3id.org/PeDia#definesAnalysisContextForCGMSummaryMetric> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Treatment Arm.defines_analysis_context_for.CGM Summary Metric" .
-# 
-# https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#TreatmentArm> .
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The treatment arm provides the experimental context (e.g., cgm vs bgm group) within which individual continuous glucose monitor measurements are recorded and analyzed."@en .
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Defines Analysis Context For Continuous Glucose Monitor Measurement"@en .
-<https://www.w3id.org/PeDia#definesAnalysisContextForContinuousGlucoseMonitorMeasurement> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Treatment Arm.defines_analysis_context_for.Continuous Glucose Monitor Measurement" .
 # 
 # https://www.w3id.org/PeDia#definesParametersForInsulinDelivery
 <https://www.w3id.org/PeDia#definesParametersForInsulinDelivery> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -412,7 +407,7 @@
 # https://www.w3id.org/PeDia#describesDataFromCGMSensor
 <https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#FileReceiptMetadata> .
-<https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The file receipt metadata characterizes the data file generated by and received from a specific continuous glucose monitor sensor, including the duration of data contained within that file."@en .
 <https://www.w3id.org/PeDia#describesDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Describes Data From Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#describesDataFromCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "File Receipt Metadata.describes_data_from.Continuous Glucose Monitor Sensor" .
@@ -548,9 +543,9 @@
 # https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor
 <https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#TreatmentArm> .
-<https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The treatment arm assignment dictates whether a participant is assigned to use a continuous glucose monitor sensor or a blood glucose meter, thereby determining the primary monitoring device used by participants in that group."@en .
-<https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Determines Device Assignment For CGM Sensor"@en .
+<https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Determines Device Assignment For Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#determinesDeviceAssignmentForCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Treatment Arm.determines_device_assignment_for.Continuous Glucose Monitor Sensor" .
 # 
 # https://www.w3id.org/PeDia#determinesParticipantFinalStatus
@@ -740,7 +735,7 @@
 # https://www.w3id.org/PeDia#generatesDataForCGMSensor
 <https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#DataSourceSystem> .
-<https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The data source system is the software platform or device interface that captures and transmits glucose measurement data from a continuous glucose monitor sensor."@en .
 <https://www.w3id.org/PeDia#generatesDataForCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Generates Data For Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#generatesDataForCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Data Source System.generates_data_for.Continuous Glucose Monitor Sensor" .
@@ -816,6 +811,45 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://www.w3id.org/PeDia#hasBolusConfigurationParameters> <http://www.w3.org/2000/01/rdf-schema#label> "Has Bolus Configuration Parameters"@en .
 <https://www.w3id.org/PeDia#hasBolusConfigurationParameters> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Insulin Pump.has_bolus_configuration_parameters.Insulin Bolus Pump Configuration" .
 # 
+# https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDataReviewPractices> .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."@en .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "Has Continuous Glucose Monitor Retrospective Report Review Frequency"@en .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <http://www.w3.org/2004/02/skos/core#example> "A participant reports reviewing retrospective CGM data reports two to three times per week."@en .
+<https://www.w3id.org/PeDia#hasCGMRetrospectiveReportReviewFrequency> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+# 
+# https://www.w3id.org/PeDia#hasCGMReviewFrequency
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDataReviewPractices> .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."@en .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "Has Continuous Glucose Monitor Review Frequency"@en .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <http://www.w3.org/2004/02/skos/core#example> "A participant downloads CGM data to Clarity once per week."@en .
+<https://www.w3id.org/PeDia#hasCGMReviewFrequency> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+# 
+# https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSummaryMetric> .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSummaryTimeSegment> .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#range> _:genid5 .
+_:genid5 <http://www.w3.org/2002/07/owl#oneOf> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."@en .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#label> "Has Continuous Glucose Monitor Summary Time Segment"@en .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <http://www.w3.org/2004/02/skos/core#example> "A CGM glucose summary for the overnight period is labeled Nighttime."@en .
+<https://www.w3id.org/PeDia#hasCGMSummaryTimeSegment> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
+# 
 # https://www.w3id.org/PeDia#hasCaregiver
 <https://www.w3id.org/PeDia#hasCaregiver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#hasCaregiver> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#Participant> .
@@ -841,45 +875,6 @@ _:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/20
 <https://www.w3id.org/PeDia#hasCaregiverSecondaryRole> <http://www.w3.org/2000/01/rdf-schema#label> "Has Caregiver Secondary Role"@en .
 <https://www.w3id.org/PeDia#hasCaregiverSecondaryRole> <http://www.w3.org/2004/02/skos/core#example> "The secondary caregiver role is recorded as 'Father' for a participant."@en .
 <https://www.w3id.org/PeDia#hasCaregiverSecondaryRole> <https://www.w3id.org/PeDia#sourceAttributePath> "Caregiver.NSecCareRole" .
-# 
-# https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDataReviewPractices> .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking CGM data review practices to the frequency with which retrospective continuous glucose monitor data reports are reviewed."@en .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "Has CGM Retrospective Report Review Frequency"@en .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <http://www.w3.org/2004/02/skos/core#example> "A participant reports reviewing retrospective CGM data reports two to three times per week."@en .
-<https://www.w3id.org/PeDia#hasCgmRetrospectiveReportReviewFrequency> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-# 
-# https://www.w3id.org/PeDia#hasCgmReviewFrequency
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDataReviewPractices> .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking CGM data review practices to the frequency with which continuous glucose monitor data is reviewed."@en .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "Has CGM Review Frequency"@en .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <http://www.w3.org/2004/02/skos/core#example> "A participant downloads CGM data to Clarity once per week."@en .
-<https://www.w3id.org/PeDia#hasCgmReviewFrequency> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-# 
-# https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSummaryMetric> .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CgmSummaryTimeSegment> .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#range> _:genid5 .
-_:genid5 <http://www.w3.org/2002/07/owl#oneOf> _:genid8 .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> .
-_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> .
-_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> .
-_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
-_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#comment> "A property linking a CGM Summary Metric to the specific time segment of the day during which the metric was aggregated."@en .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#label> "Has CGM Summary Time Segment"@en .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <http://www.w3.org/2004/02/skos/core#example> "A CGM glucose summary for the overnight period is labeled Nighttime."@en .
-<https://www.w3id.org/PeDia#hasCgmSummaryTimeSegment> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
 # 
 # https://www.w3id.org/PeDia#hasClinicalConsequencesForDiabeticKetoacidosis
 <https://www.w3id.org/PeDia#hasClinicalConsequencesForDiabeticKetoacidosis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -1632,7 +1627,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent
 <https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent> .
 <https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "A continuous glucose monitor measurement with a value above a specific threshold indicates the occurrence of a diabetic ketoacidosis event, often recorded alongside the sensor glucose reading at the time of the event."@en .
 <https://www.w3id.org/PeDia#indicatesDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Indicates Diabetic Ketoacidosis Event"@en .
@@ -1641,7 +1636,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor
 <https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#DeviceDownloadStatus> .
-<https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether data from the continuous glucose monitor receiver was downloaded during a clinical visit."@en .
 <https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Indicates Download Status Of Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#indicatesDownloadStatusOfCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Device Download Status.indicates_download_status_of.Continuous Glucose Monitor Sensor" .
@@ -1664,7 +1659,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#indicatesHypoglycemicEvent
 <https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#HypoglycemicEvent> .
 <https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "A continuous glucose monitor measurement with a value below a specific threshold indicates the occurrence of a hypoglycemic event, often recorded alongside the sensor glucose reading at the time of the event."@en .
 <https://www.w3id.org/PeDia#indicatesHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Indicates Hypoglycemic Event"@en .
@@ -1800,7 +1795,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM
 <https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#Participant> .
 <https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Links the specific glucose reading to the participant who generated the data, as indicated by the ptid attribute present in the source entities for continuous glucose monitor readings."@en .
 <https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Is Associated With Participant"@en .
@@ -1880,7 +1875,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement
 <https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#FingerstickGlucoseMeasurement> .
 <https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "A continuous glucose monitor measurement may be adjusted or validated by a fingerstick glucose measurement, which serves as the calibration value announced to the continuous glucose monitor system."@en .
 <https://www.w3id.org/PeDia#isCalibratedByFingerstickGlucoseMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Is Calibrated By Fingerstick Glucose Measurement"@en .
@@ -1985,7 +1980,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement
 <https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> .
-<https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The assessment of continuous glucose monitor run-in compliance is calculated based on the analysis of continuous glucose monitor measurement data to determine usage duration and validity."@en .
 <https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Is Derived From Continuous Glucose Monitor Measurement"@en .
 <https://www.w3id.org/PeDia#isDerivedFromCGMMeasurement> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Run-in Compliance Assessment.is derived from.Continuous Glucose Monitor Measurement" .
@@ -1993,7 +1988,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#isDerivedFromCGMSensor
 <https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#GlucoseMeasurement> .
-<https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A glucose measurement, specifically a continuous glucose monitor measurement, is derived from the data output of a continuous glucose monitor sensor."@en .
 <https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Is Derived From Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#isDerivedFromCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Glucose Measurement.is_derived_from.Continuous Glucose Monitor Sensor" .
@@ -2088,7 +2083,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM
 <https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#DeviceDataUpload> .
 <https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Links the individual glucose reading to the specific data upload event or file transfer session from which it was derived, as indicated by the parentndeviceuploadsid attribute present in the source entities for continuous glucose monitor readings."@en .
 <https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Is Part Of Device Data Upload"@en .
@@ -2168,7 +2163,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM
 <https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#StudyPeriod> .
 <https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the specific study period (e.g., baseline, follow-up) or phase during which the glucose reading was captured, as indicated by the period and study_phase attributes present in the source entities for continuous glucose monitor readings."@en .
 <https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Is Recorded In Study Period"@en .
@@ -2248,7 +2243,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#mayCauseCGMSkinReaction
 <https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSkinReactionDetails> .
 <https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/2000/01/rdf-schema#comment> "The insertion and wear of the continuous glucose monitor sensor may result in skin reactions at the insertion site."@en .
 <https://www.w3id.org/PeDia#mayCauseCGMSkinReaction> <http://www.w3.org/2000/01/rdf-schema#label> "May Cause Continuous Glucose Monitor Skin Reaction"@en .
@@ -2312,7 +2307,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#occursDuringVisitForCGM
 <https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#StudyVisit> .
 <https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Associates the glucose reading with the specific study visit or time point during which the data was collected or analyzed, as indicated by the visit attribute present in the source entities for continuous glucose monitor readings."@en .
 <https://www.w3id.org/PeDia#occursDuringVisitForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Occurs During Visit"@en .
@@ -2344,7 +2339,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM
 <https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#DataSourceSystem> .
 <https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "Identifies the specific software platform, device interface, or file origin from which the glucose reading data was extracted, as indicated by the data_source_system and sourcedeviceid attributes present in the source entities for continuous glucose monitor readings."@en .
 <https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Originates From Data Source System"@en .
@@ -2385,7 +2380,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor
 <https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDataReviewPractices> .
-<https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates that the review practices described are specifically focused on the data generated by the continuous glucose monitor sensor."@en .
 <https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Pertains To Data From Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#pertainsToDataFromCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Data Review Practices.pertains to data from.Continuous Glucose Monitor Sensor" .
@@ -2393,7 +2388,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus
 <https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#InsulinBolusDelivery> .
-<https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates that the insulin bolus delivery event occurs temporally before subsequent continuous glucose monitor measurements, allowing for the assessment of glycemic response to the delivered dose."@en .
 <https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <http://www.w3.org/2000/01/rdf-schema#label> "Precedes Glucose Measurement"@en .
 <https://www.w3id.org/PeDia#precedesGlucoseMeasurementForInsulinBolus> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Insulin Bolus Delivery.precedes_glucose_measurement.Continuous Glucose Monitor Measurement" .
@@ -2414,13 +2409,13 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#precedesRandomizationEventFromTasks> <http://www.w3.org/2000/01/rdf-schema#label> "Precedes Randomization Event From Tasks"@en .
 <https://www.w3id.org/PeDia#precedesRandomizationEventFromTasks> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Screening Completion Tasks.precedes.Randomization Event" .
 # 
-# https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The continuous glucose monitor sensor generates discrete glucose concentration data points, represented as continuous glucose monitor glucose value readings."@en .
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Produces Continuous Glucose Monitor Glucose Value Reading"@en .
-<https://www.w3id.org/PeDia#producesContinuousGlucoseMonitorMeasurement> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Continuous Glucose Monitor Sensor.produces.CGM Glucose Value Reading" .
+# https://www.w3id.org/PeDia#producesCGMMeasurement
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMMeasurement> .
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The continuous glucose monitor sensor generates discrete glucose concentration data points, represented as continuous glucose monitor glucose value readings."@en .
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Produces Continuous Glucose Monitor Glucose Value Reading"@en .
+<https://www.w3id.org/PeDia#producesCGMMeasurement> <https://www.w3id.org/PeDia#sourceRelationshipPath> "Continuous Glucose Monitor Sensor.produces.CGM Glucose Value Reading" .
 # 
 # https://www.w3id.org/PeDia#producesFingerstickGlucoseMeasurement
 <https://www.w3id.org/PeDia#producesFingerstickGlucoseMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
@@ -2977,7 +2972,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor
 <https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMInsulinDosingWithoutFingerstick> .
-<https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The practice of dosing without fingersticks relies on the glucose data provided by the continuous glucose monitor sensor."@en .
 <https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Relies On Data From Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#reliesOnDataFromCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Insulin Dosing Without Fingerstick.relies_on_data_from.Continuous Glucose Monitor Sensor" .
@@ -3000,7 +2995,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent
 <https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMCalibrationEvent> .
 <https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "The continuous glucose monitor sensor requires calibration events to adjust its readings, often using fingerstick glucose values."@en .
 <https://www.w3id.org/PeDia#requiresCalibrationViaCGMCalibrationEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Requires Calibration Via Continuous Glucose Monitor Calibration Event"@en .
@@ -3033,14 +3028,14 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor
 <https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMDeviceUsageStatus> .
-<https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The continuous glucose monitor device usage status entity specifies the specific type or brand of continuous glucose monitor sensor currently utilized by the participant, as indicated by attributes such as 'currentdexcomg6user'."@en .
 <https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Specifies Usage Of Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#specifiesUsageOfCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Device Usage Status.specifies_usage_of.Continuous Glucose Monitor Sensor" .
 # 
 # https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent
 <https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent> .
 <https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during diabetic ketoacidosis events."@en .
 <https://www.w3id.org/PeDia#statusRecordedDuringDiabeticKetoacidosisEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Status Recorded During Diabetic Ketoacidosis Event"@en .
@@ -3048,7 +3043,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent
 <https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#HypoglycemicEvent> .
 <https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#comment> "The status of whether the participant was wearing a continuous glucose monitor sensor is recorded during hypoglycemic events."@en .
 <https://www.w3id.org/PeDia#statusRecordedDuringHypoglycemicEvent> <http://www.w3.org/2000/01/rdf-schema#label> "Status Recorded During Hypoglycemic Event"@en .
@@ -3136,7 +3131,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration
 <https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMUsageAndConfiguration> .
 <https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/2000/01/rdf-schema#comment> "The usage patterns, duration, and status of the continuous glucose monitor sensor are recorded as usage metrics."@en .
 <https://www.w3id.org/PeDia#usageTrackedByCGMUsageAndConfiguration> <http://www.w3.org/2000/01/rdf-schema#label> "Usage Tracked By Continuous Glucose Monitor Usage And Configuration"@en .
@@ -3169,7 +3164,7 @@ _:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor
 <https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
 <https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMUploadVerification> .
-<https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> .
+<https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#range> <https://www.w3id.org/PeDia#CGMSensor> .
 <https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The verification process confirms the accuracy of the date and time settings on the specific continuous glucose monitor sensor device prior to data upload."@en .
 <https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Verifies Settings Of Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#verifiesSettingsOfCGMSensor> <https://www.w3id.org/PeDia#sourceRelationshipPath> "CGM Upload Verification.verifies_settings_of.Continuous Glucose Monitor Sensor" .
@@ -3639,7 +3634,7 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmDateTime
 <https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Datetime of continuous glucose monitor reading as recorded by the device."@en .
 <https://www.w3id.org/PeDia#cgmDateTime> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor DateTime"@en .
@@ -3680,7 +3675,7 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmEventSubType
 <https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/2000/01/rdf-schema#comment> "Flag to indicate if continuous glucose monitor reading is outside of the 40-400 mg/dl range."@en .
 <https://www.w3id.org/PeDia#cgmEventSubType> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Event Sub Type"@en .
@@ -3689,7 +3684,7 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmGlucoseComparator
 <https://www.w3id.org/PeDia#cgmGlucoseComparator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmGlucoseComparator> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmGlucoseComparator> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmGlucoseComparator> <http://www.w3.org/2000/01/rdf-schema#range> _:genid21 .
 _:genid21 <http://www.w3.org/2002/07/owl#oneOf> _:genid25 .
 _:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
@@ -3711,7 +3706,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmGlucoseThreshold
 <https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/2000/01/rdf-schema#comment> "The numeric threshold associated with an out-of-range CGM reading."@en .
 <https://www.w3id.org/PeDia#cgmGlucoseThreshold> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Glucose Threshold"@en .
@@ -3720,7 +3715,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmGlucoseUnits
 <https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
 <https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/2000/01/rdf-schema#comment> "Continuous glucose monitor sensor glucose units."@en .
 <https://www.w3id.org/PeDia#cgmGlucoseUnits> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Glucose Units"@en .
@@ -3729,7 +3724,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmGlucoseUnknown
 <https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates if the continuous glucose monitor sensor glucose reading is unknown."@en .
 <https://www.w3id.org/PeDia#cgmGlucoseUnknown> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Glucose Unknown"@en .
@@ -3738,7 +3733,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmGlucoseValue
 <https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#decimal> .
 <https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/2000/01/rdf-schema#comment> "The numeric glucose concentration measured by the continuous glucose monitor sensor."@en .
 <https://www.w3id.org/PeDia#cgmGlucoseValue> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Glucose Value"@en .
@@ -3747,7 +3742,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmHighLowIndicator
 <https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/2000/01/rdf-schema#comment> "Flag indicating presence of an in-range, below-range, or above-range reading."@en .
 <https://www.w3id.org/PeDia#cgmHighLowIndicator> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor High/Low Indicator"@en .
@@ -3756,7 +3751,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmNightFlag
 <https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
 <https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/2000/01/rdf-schema#comment> "Flag for if the device time was between 12 am and 6am."@en .
 <https://www.w3id.org/PeDia#cgmNightFlag> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Night Flag"@en .
@@ -3937,7 +3932,7 @@ _:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # 
 # https://www.w3id.org/PeDia#cgmTransmitterTime
 <https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
-<https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> .
+<https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/2000/01/rdf-schema#domain> <https://www.w3id.org/PeDia#CGMMeasurement> .
 <https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
 <https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/2000/01/rdf-schema#comment> "Timestamp of continuous glucose monitor reading, in seconds, with respect to activation."@en .
 <https://www.w3id.org/PeDia#cgmTransmitterTime> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Transmitter Time"@en .
@@ -6574,6 +6569,9 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #################################################################
 # 
 # 
+# http://xmlns.com/foaf/0.1/Person
+<http://xmlns.com/foaf/0.1/Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+# 
 # https://www.w3id.org/PeDia#AdverseEvent
 <https://www.w3id.org/PeDia#AdverseEvent> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://www.w3id.org/PeDia#AdverseEvent> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "NCIT:C41331" .
@@ -6758,6 +6756,22 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#CGMInsulinDosingWithoutFingerstick> <http://www.w3.org/2004/02/skos/core#example> "A caregiver administers insulin based solely on continuous glucose monitor readings without confirming blood sugar levels using a fingerstick meter."@en .
 <https://www.w3id.org/PeDia#CGMInsulinDosingWithoutFingerstick> <https://www.w3id.org/PeDia#sourceEntityName> "CGM Insulin Dosing Without Fingerstick" .
 # 
+# https://www.w3id.org/PeDia#CGMMeasurement
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/PeDia#GlucoseMeasurement> .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "LOINC:99504-3" .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:434910001" .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."@en .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Measurement"@en .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://snomed.info/id/434910001> .
+<https://www.w3id.org/PeDia#CGMMeasurement> <http://www.w3.org/2004/02/skos/core#example> "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."@en .
+<https://www.w3id.org/PeDia#CGMMeasurement> <https://www.w3id.org/PeDia#sourceEntityName> "CGM Glucose Value Reading" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequency
+<https://www.w3id.org/PeDia#CGMReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Review Frequency"@en .
+# 
 # https://www.w3id.org/PeDia#CGMRunInComplianceAssessment
 <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/PeDia#StudyProtocolAssessment> .
@@ -6765,6 +6779,19 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Run-In Compliance Assessment"@en .
 <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> <http://www.w3.org/2004/02/skos/core#example> "A clinical evaluation confirming that a participant used their continuous glucose monitor for at least 11 days during the run-in period."@en .
 <https://www.w3id.org/PeDia#CGMRunInComplianceAssessment> <https://www.w3id.org/PeDia#sourceEntityName> "CGM Run-in Compliance Assessment" .
+# 
+# https://www.w3id.org/PeDia#CGMSensor
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/PeDia#MedicalDevice> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://purl.org/dc/terms/references> <http://loinc.org/rdf/LP438464-2> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://purl.org/dc/terms/references> <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:701750003" .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A wearable device that measures interstitial glucose levels continuously over a period of time."@en .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Sensor"@en .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://snomed.info/id/701750003> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776> .
+<https://www.w3id.org/PeDia#CGMSensor> <http://www.w3.org/2004/02/skos/core#example> "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."@en .
+<https://www.w3id.org/PeDia#CGMSensor> <https://www.w3id.org/PeDia#sourceEntityName> "Continuous Glucose Monitor Sensor" .
 # 
 # https://www.w3id.org/PeDia#CGMSkinReactionDetails
 <https://www.w3id.org/PeDia#CGMSkinReactionDetails> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -6779,6 +6806,11 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#CGMSummaryMetric> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Summary Metric"@en .
 <https://www.w3id.org/PeDia#CGMSummaryMetric> <http://www.w3.org/2004/02/skos/core#example> "A coefficient of variation of 39% calculated from continuous glucose monitoring data."@en .
 <https://www.w3id.org/PeDia#CGMSummaryMetric> <https://www.w3id.org/PeDia#sourceEntityName> "CGM Summary Metric" .
+# 
+# https://www.w3id.org/PeDia#CGMSummaryTimeSegment
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#comment> "A category specifying the temporal segment over which CGM summary metrics are aggregated."@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Summary Time Segment"@en .
 # 
 # https://www.w3id.org/PeDia#CGMTrainingSession
 <https://www.w3id.org/PeDia#CGMTrainingSession> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -6828,16 +6860,6 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#CausalityAssessment> <http://www.w3.org/2004/02/skos/core#example> "A clinical evaluation determining whether a patient's adverse event was caused by the study drug, device, or procedure."@en .
 <https://www.w3id.org/PeDia#CausalityAssessment> <https://www.w3id.org/PeDia#sourceEntityName> "Causality Assessment" .
 # 
-# https://www.w3id.org/PeDia#CgmReviewFrequency
-<https://www.w3id.org/PeDia#CgmReviewFrequency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#comment> "A class representing the frequency with which continuous glucose monitor data is downloaded or reviewed."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency> <http://www.w3.org/2000/01/rdf-schema#label> "CGM Review Frequency"@en .
-# 
-# https://www.w3id.org/PeDia#CgmSummaryTimeSegment
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#comment> "A category specifying the temporal segment over which CGM summary metrics are aggregated."@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegment> <http://www.w3.org/2000/01/rdf-schema#label> "CGM Summary Time Segment"@en .
-# 
 # https://www.w3id.org/PeDia#ClinicalCoordinatorNote
 <https://www.w3id.org/PeDia#ClinicalCoordinatorNote> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://www.w3id.org/PeDia#ClinicalCoordinatorNote> <http://www.w3.org/2000/01/rdf-schema#comment> "A narrative description or annotation provided by the clinical coordinator regarding an adverse event or study occurrence."@en .
@@ -6859,30 +6881,6 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#ClinicalMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Clinical Measurement"@en .
 <https://www.w3id.org/PeDia#ClinicalMeasurement> <http://www.w3.org/2004/02/skos/core#example> "A participant's HbA1c measured at 8.2%."@en .
 <https://www.w3id.org/PeDia#ClinicalMeasurement> <https://www.w3id.org/PeDia#sourceEntityName> "Clinical Measurement" .
-# 
-# https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/PeDia#GlucoseMeasurement> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "LOINC:99504-3" .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:434910001" .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#comment> "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states."@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Measurement"@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://snomed.info/id/434910001> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <http://www.w3.org/2004/02/skos/core#example> "A continuous glucose monitor recording a blood sugar level of 138 mg/dL at a specific timestamp."@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorMeasurement> <https://www.w3id.org/PeDia#sourceEntityName> "CGM Glucose Value Reading" .
-# 
-# https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://www.w3id.org/PeDia#MedicalDevice> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://purl.org/dc/terms/references> <http://loinc.org/rdf/LP438464-2> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://purl.org/dc/terms/references> <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C159776> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "SNOMEDCT:701750003" .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "A wearable device that measures interstitial glucose levels continuously over a period of time."@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Continuous Glucose Monitor Sensor"@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <http://snomed.info/id/701750003> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C159776> .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <http://www.w3.org/2004/02/skos/core#example> "A participant wears a CGM sensor that monitors interstitial glucose levels throughout the day."@en .
-<https://www.w3id.org/PeDia#ContinuousGlucoseMonitorSensor> <https://www.w3id.org/PeDia#sourceEntityName> "Continuous Glucose Monitor Sensor" .
 # 
 # https://www.w3id.org/PeDia#CostAssessmentInstrumentCompletion
 <https://www.w3id.org/PeDia#CostAssessmentInstrumentCompletion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -7924,6 +7922,34 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 # #################################################################
 # 
 # 
+# https://orcid.org/0000-0003-3458-4748
+<https://orcid.org/0000-0003-3458-4748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0000-0003-3458-4748> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0000-0003-3458-4748> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/mbox> <mailto:maleshkm@hsu-hh.de> .
+<https://orcid.org/0000-0003-3458-4748> <http://xmlns.com/foaf/0.1/name> "Maria Maleshkova" .
+# 
+# https://orcid.org/0009-0004-0088-8633
+<https://orcid.org/0009-0004-0088-8633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0004-0088-8633> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0004-0088-8633> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/mbox> <mailto:doernern@hsu-hh.de> .
+<https://orcid.org/0009-0004-0088-8633> <http://xmlns.com/foaf/0.1/name> "Niklas Doerner" .
+# 
+# https://orcid.org/0009-0006-3617-0134
+<https://orcid.org/0009-0006-3617-0134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0006-3617-0134> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0006-3617-0134> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0006-3617-0134> .
+<https://orcid.org/0009-0006-3617-0134> <http://xmlns.com/foaf/0.1/mbox> <mailto:cinarb@hsu-hh.de> .
+<https://orcid.org/0009-0006-3617-0134> <http://xmlns.com/foaf/0.1/name> "Beyza Cinar" .
+# 
+# https://orcid.org/0009-0009-8373-6622
+<https://orcid.org/0009-0009-8373-6622> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://orcid.org/0009-0009-8373-6622> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+<https://orcid.org/0009-0009-8373-6622> <http://xmlns.com/foaf/0.1/homepage> <https://orcid.org/0009-0009-8373-6622> .
+<https://orcid.org/0009-0009-8373-6622> <http://xmlns.com/foaf/0.1/mbox> <mailto:burbachs@hsu-hh.de> .
+<https://orcid.org/0009-0009-8373-6622> <http://xmlns.com/foaf/0.1/name> "Simon Burbach" .
+# 
 # https://www.w3id.org/PeDia#AdverseEventEffectOnTreatmentDiscontinuedPermanently
 <https://www.w3id.org/PeDia#AdverseEventEffectOnTreatmentDiscontinuedPermanently> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#AdverseEventEffectOnTreatmentDiscontinuedPermanently> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#AdverseEventEffectOnTreatment> .
@@ -8012,6 +8038,102 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#AdverseEventOutcomeOngoingMedicallyStable> <https://www.w3id.org/PeDia#sourceAttributePath> "Adverse Event.AEOutcome" .
 <https://www.w3id.org/PeDia#AdverseEventOutcomeOngoingMedicallyStable> <https://www.w3id.org/PeDia#sourceValue> "Ongoing, medically stable" .
 # 
+# https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of one time per month for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "1 Time Per Month"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceValue> "1 time per month" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of one time per week for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "1 Time Per Week"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceValue> "1 time per week" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "2 - 3 Times Per Month"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceValue> "2 - 3 times per month" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "2 - 3 Times Per Week"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceValue> "2 - 3 times per week" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "4 - 6 Times Per Week"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceValue> "4 - 6 times per week" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequencyDaily
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a daily review frequency for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <http://www.w3.org/2000/01/rdf-schema#label> "Daily"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceValue> "Daily" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "< 1 Time Per Month"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceValue> "< 1 time per month" .
+# 
+# https://www.w3id.org/PeDia#CGMReviewFrequencyNever
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMReviewFrequency> .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing that continuous glucose monitor data is never reviewed."@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <http://www.w3.org/2000/01/rdf-schema#label> "Never"@en .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
+<https://www.w3id.org/PeDia#CGMReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceValue> "Never" .
+# 
+# https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMSummaryTimeSegment> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <http://www.w3.org/2000/01/rdf-schema#label> "Daytime"@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime> <https://www.w3id.org/PeDia#sourceValue> "Daytime" .
+# 
+# https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMSummaryTimeSegment> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <http://www.w3.org/2000/01/rdf-schema#label> "Nighttime"@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime> <https://www.w3id.org/PeDia#sourceValue> "Nighttime" .
+# 
+# https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CGMSummaryTimeSegment> .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <http://www.w3.org/2000/01/rdf-schema#label> "Overall"@en .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
+<https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall> <https://www.w3id.org/PeDia#sourceValue> "Overall" .
+# 
 # https://www.w3id.org/PeDia#CaregiverRoleFather
 <https://www.w3id.org/PeDia#CaregiverRoleFather> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#CaregiverRoleFather> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CaregiverRole> .
@@ -8055,102 +8177,6 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#CaregiverRolePaternalLegalGuardian> <https://www.w3id.org/PeDia#sourceAttributePath> "Caregiver.NPrimCareRole" .
 <https://www.w3id.org/PeDia#CaregiverRolePaternalLegalGuardian> <https://www.w3id.org/PeDia#sourceAttributePath> "Caregiver.NSecCareRole" .
 <https://www.w3id.org/PeDia#CaregiverRolePaternalLegalGuardian> <https://www.w3id.org/PeDia#sourceValue> "Paternal legal guardian" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of one time per month for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "1 Time Per Month"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerMonth> <https://www.w3id.org/PeDia#sourceValue> "1 time per month" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of one time per week for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "1 Time Per Week"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency1TimePerWeek> <https://www.w3id.org/PeDia#sourceValue> "1 time per week" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of two to three times per month for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "2 - 3 Times Per Month"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerMonth> <https://www.w3id.org/PeDia#sourceValue> "2 - 3 times per month" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of two to three times per week for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "2 - 3 Times Per Week"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency23TimesPerWeek> <https://www.w3id.org/PeDia#sourceValue> "2 - 3 times per week" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of four to six times per week for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <http://www.w3.org/2000/01/rdf-schema#label> "4 - 6 Times Per Week"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequency46TimesPerWeek> <https://www.w3id.org/PeDia#sourceValue> "4 - 6 times per week" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequencyDaily
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a daily review frequency for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <http://www.w3.org/2000/01/rdf-schema#label> "Daily"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyDaily> <https://www.w3id.org/PeDia#sourceValue> "Daily" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing a review frequency of less than one time per month for continuous glucose monitor data."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <http://www.w3.org/2000/01/rdf-schema#label> "< 1 Time Per Month"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyLessThan1TimePerMonth> <https://www.w3id.org/PeDia#sourceValue> "< 1 time per month" .
-# 
-# https://www.w3id.org/PeDia#CgmReviewFrequencyNever
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmReviewFrequency> .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing that continuous glucose monitor data is never reviewed."@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <http://www.w3.org/2000/01/rdf-schema#label> "Never"@en .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreq" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Data Review Practices.CGMRevFreqRetro" .
-<https://www.w3id.org/PeDia#CgmReviewFrequencyNever> <https://www.w3id.org/PeDia#sourceValue> "Never" .
-# 
-# https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmSummaryTimeSegment> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the daytime period for aggregating continuous glucose monitoring summary metrics."@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <http://www.w3.org/2000/01/rdf-schema#label> "Daytime"@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentDaytime> <https://www.w3id.org/PeDia#sourceValue> "Daytime" .
-# 
-# https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmSummaryTimeSegment> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the nighttime period for aggregating continuous glucose monitoring summary metrics."@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <http://www.w3.org/2000/01/rdf-schema#label> "Nighttime"@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentNighttime> <https://www.w3id.org/PeDia#sourceValue> "Nighttime" .
-# 
-# https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#CgmSummaryTimeSegment> .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <http://www.w3.org/2000/01/rdf-schema#comment> "An individual representing the overall or total time period for aggregating continuous glucose monitoring summary metrics."@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <http://www.w3.org/2000/01/rdf-schema#label> "Overall"@en .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <https://www.w3id.org/PeDia#sourceAttributePath> "CGM Summary Metric.time" .
-<https://www.w3id.org/PeDia#CgmSummaryTimeSegmentOverall> <https://www.w3id.org/PeDia#sourceValue> "Overall" .
 # 
 # https://www.w3id.org/PeDia#DataEntryProvenanceSourceCRFWorksheet
 <https://www.w3id.org/PeDia#DataEntryProvenanceSourceCRFWorksheet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
@@ -8228,7 +8254,7 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#DeviceInvestigated> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <http://www.w3.org/2000/01/rdf-schema#comment> "The Dexcom G6 continuous glucose monitoring receiver device for displaying glucose readings."@en .
-<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 CGM Receiver"@en .
+<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 Continuous Glucose Monitor Receiver"@en .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <https://www.w3id.org/PeDia#sourceAttributePath> "Device Identification.InvDevice" .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMReceiver> <https://www.w3id.org/PeDia#sourceValue> "Dexcom G6 CGM receiver" .
 # 
@@ -8236,7 +8262,7 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#DeviceInvestigated> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <http://www.w3.org/2000/01/rdf-schema#comment> "The Dexcom G6 continuous glucose monitoring sensor device used to measure glucose levels."@en .
-<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 CGM Sensor"@en .
+<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 Continuous Glucose Monitor Sensor"@en .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <https://www.w3id.org/PeDia#sourceAttributePath> "Device Identification.InvDevice" .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMSensor> <https://www.w3id.org/PeDia#sourceValue> "Dexcom G6 CGM sensor" .
 # 
@@ -8244,7 +8270,7 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#DeviceInvestigated> .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <http://www.w3.org/2000/01/rdf-schema#comment> "The Dexcom G6 transmitter device integrated with the sensor to send glucose data wirelessly."@en .
-<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 CGM Transmitter"@en .
+<https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <http://www.w3.org/2000/01/rdf-schema#label> "Dexcom G6 Continuous Glucose Monitor Transmitter"@en .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <https://www.w3id.org/PeDia#sourceAttributePath> "Device Identification.InvDevice" .
 <https://www.w3id.org/PeDia#DeviceInvestigatedDexcomG6CGMTransmitter> <https://www.w3id.org/PeDia#sourceValue> "Dexcom G6 CGM transmitter" .
 # 
@@ -9423,7 +9449,7 @@ _:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2
 <https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
 <https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://www.w3id.org/PeDia#TreatmentArmCategory> .
 <https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <http://www.w3.org/2000/01/rdf-schema#comment> "The treatment arm category corresponding to the Standard Continuous Glucose Monitoring (CGM) intervention group."@en .
-<https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Standard CGM"@en .
+<https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <http://www.w3.org/2000/01/rdf-schema#label> "Standard Continuous Glucose Monitor"@en .
 <https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <https://www.w3id.org/PeDia#sourceAttributePath> "Treatment Arm.TrtGroup" .
 <https://www.w3id.org/PeDia#TreatmentArmCategoryStandardCGM> <https://www.w3id.org/PeDia#sourceValue> "Standard CGM" .
 # 

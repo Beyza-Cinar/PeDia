@@ -12,15 +12,7 @@
 	 dc:creator <https://orcid.org/0009-0006-3617-0134>;
 	 prov:wasAttributedTo <https://orcid.org/0009-0009-8373-6622>;
 	 dc:creator <https://orcid.org/0009-0009-8373-6622>;
-	 prov:wasAttributedTo <https://orcid.org/0000-0003-3458-4748>;
-	 dc:contributor <https://orcid.org/0000-0003-3458-4748>;
-	 prov:wasAttributedTo <https://orcid.org/0009-0004-0088-8633>;
-	 dc:contributor <https://orcid.org/0009-0004-0088-8633>;
-	 prov:wasAttributedTo <https://orcid.org/0009-0006-3617-0134>;
-	 dc:contributor <https://orcid.org/0009-0006-3617-0134>;
-	 prov:wasAttributedTo <https://orcid.org/0009-0009-8373-6622>;
-	 dc:contributor <https://orcid.org/0009-0009-8373-6622>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
 	 prov:specializationOf <https://www.w3id.org/PeDia>;
-	 prov:wasGeneratedAt "2026-12-06";
+	 prov:wasGeneratedAt "2026-12-09";
 .

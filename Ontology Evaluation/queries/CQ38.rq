@@ -1,0 +1,25 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?event ?observationProperty ?measurement ?value ?unit
+WHERE {
+?event a pedia:DiabeticKetoacidosisEvent .
+{ ?participant pedia:experiencesAdverseEvent ?event . }
+UNION { ?participant pedia:hasDiagnosisOfMedicalCondition/pedia:canPresentWithDiabeticKetoacidosisEvent ?event . }
+OPTIONAL {
+  { ?event pedia:isAssessedBySerumKetoneMeasurement ?measurement .
+    VALUES ?observationProperty { pedia:serumKetoneValue }
+    ?measurement ?observationProperty ?value .
+    OPTIONAL { ?measurement pedia:serumKetoneUnits ?unit . }
+  } UNION {
+    ?event pedia:isAssessedByUrineKetoneMeasurement ?measurement .
+    VALUES ?observationProperty { pedia:urineKetoneResult }
+    ?measurement ?observationProperty ?value .
+  } UNION {
+    ?event pedia:isCharacterizedByBloodGasAndElectrolytePanel ?measurement .
+    VALUES ?observationProperty { pedia:bloodGasLabResultValue }
+    ?measurement pedia:bloodGasLabResultType "pH" ; ?observationProperty ?value .
+  }
+}
+}

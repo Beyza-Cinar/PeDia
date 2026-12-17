@@ -1,0 +1,30 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?visit ?visitName ?visitDate ?measurement ?value
+WHERE {
+{
+  ?measurement a pedia:HbA1cMeasurement ;
+    pedia:isPerformedOnParticipantForHbA1c ?participant ;
+    pedia:isConductedDuringStudyVisitForHbA1c ?visit ;
+    pedia:hba1cResult ?value .
+} UNION {
+  ?measurement a pedia:LaboratoryMeasurement ;
+    pedia:isPerformedOnParticipantForLaboratory ?participant ;
+    pedia:isCollectedDuringStudyVisitForLaboratory ?visit ;
+    pedia:laboratoryResultName "GLYHB" ; pedia:laboratoryResultValue ?value .
+}
+?participant pedia:isRandomizedInRandomizationEvent ?randomization .
+OPTIONAL { ?visit pedia:studyVisitName ?visitName . }
+OPTIONAL { ?visit pedia:studyVisitDate ?visitDate . }
+OPTIONAL { ?randomization pedia:randomizationDate ?randomizationDate . }
+OPTIONAL {
+  ?participant pedia:attendsStudyVisit ?randomizationVisit .
+  ?randomizationVisit pedia:includesRandomizationEvent ?randomization ; pedia:studyVisitDate ?linkedRandomizationDate .
+}
+BIND(COALESCE(?randomizationDate, ?linkedRandomizationDate) AS ?referenceDate)
+BIND(EXISTS { ?visit pedia:includesRandomizationEvent ?randomization . } ||
+  COALESCE(LCASE(STR(?visitName)) = "randomization", false) AS ?atRandomization)
+FILTER(?atRandomization || COALESCE(?visitDate > ?referenceDate, false))
+}

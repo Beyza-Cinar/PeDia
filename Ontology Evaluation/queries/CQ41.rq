@@ -1,0 +1,19 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?age
+WHERE {
+?participant pedia:participantAgeAtEnrollment ?age .
+{
+  ?event a pedia:HypoglycemicEvent ; pedia:hasAdverseEventIntensity pedia:AdverseEventIntensitySevere .
+  { ?event pedia:experiencedByParticipantForHypoglycemia ?participant . }
+  UNION { ?participant pedia:experiencesAdverseEvent ?event . }
+} UNION {
+  ?history pedia:describesHistoryOfParticipantForHypoglycemia ?participant .
+  OPTIONAL { ?history pedia:hypoglycemiaSevereEventCountEver ?severeEver . }
+  OPTIONAL { ?history pedia:hypoglycemiaSevereEventCountLast12Months ?severeLast12Months . }
+  FILTER(COALESCE(xsd:decimal(?severeEver) > 0, false) ||
+         COALESCE(xsd:decimal(?severeLast12Months) > 0, false))
+}
+}

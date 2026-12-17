@@ -1,0 +1,25 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?recordedStatus
+WHERE {
+?participant a pedia:Participant .
+OPTIONAL {
+  ?participant pedia:undergoesScreening ?screening .
+  ?screening pedia:hasScreeningParticipantStatus ?recordedStatus .
+  OPTIONAL {
+    ?participant pedia:attendsStudyVisit ?statusVisit .
+    ?statusVisit pedia:includesScreeningAssessment ?screening ;
+                 pedia:studyVisitDate ?statusDate .
+  }
+  FILTER(!BOUND(?statusDate) || NOT EXISTS {
+    ?participant pedia:undergoesScreening ?laterScreening ;
+                 pedia:attendsStudyVisit ?laterVisit .
+    ?laterScreening pedia:hasScreeningParticipantStatus ?laterStatus .
+    ?laterVisit pedia:includesScreeningAssessment ?laterScreening ;
+                pedia:studyVisitDate ?laterDate .
+    FILTER(?laterDate > ?statusDate)
+  })
+}
+}

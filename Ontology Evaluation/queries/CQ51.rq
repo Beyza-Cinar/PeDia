@@ -1,0 +1,16 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?visit ?config ?startHour ?startMinute ?endHour ?endMinute ?choRatio ?correctionFactor
+WHERE {
+?participant pedia:attendsStudyVisit ?visit .
+?visit pedia:recordsInsulinBolusPumpConfiguration ?config .
+?config pedia:insulinBolusLineIndex ?line .
+OPTIONAL { ?config pedia:insulinBolusTimeRangeStartHour ?startHour . }
+OPTIONAL { ?config pedia:insulinBolusTimeRangeStartMinute ?startMinute . }
+OPTIONAL { ?config pedia:insulinBolusTimeRangeEndHour ?endHour . }
+OPTIONAL { ?config pedia:insulinBolusTimeRangeEndMinute ?endMinute . }
+OPTIONAL { ?visit pedia:recordsInsulinBolusPumpCHORatio ?choRecord . ?choRecord pedia:insulinBolusCHOIndex ?line ; pedia:insulinBolusCHOValue ?choRatio . }
+OPTIONAL { ?visit pedia:recordsInsulinBolusPumpCorrectionFactor ?correctionRecord . ?correctionRecord pedia:insulinCorrectionFactorIndex ?line ; pedia:insulinCorrectionFactorValue ?correctionFactor . }
+}

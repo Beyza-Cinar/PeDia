@@ -1,0 +1,23 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?visit ?daysPerWeek
+WHERE {
+?screeningUsage pedia:describesUsageOfParticipantForCGM ?participant ;
+    pedia:cgmUsageMetricType "Usage status" ;
+    pedia:cgmUsageMetric ?screeningStatus .
+?screeningVisit pedia:recordsCGMUsageAndConfiguration ?screeningUsage .
+{
+    ?participant pedia:undergoesScreening ?screening .
+    ?screeningVisit pedia:includesScreeningAssessment ?screening .
+} UNION {
+    ?screeningVisit pedia:studyVisitName ?screeningVisitName .
+    FILTER(LCASE(STR(?screeningVisitName)) = "screening")
+}
+FILTER(STR(?screeningStatus) IN ("Never", "In past, but not current"))
+?usage pedia:describesUsageOfParticipantForCGM ?participant ;
+    pedia:cgmUsageMetricType "Average weekly days of use" ;
+    pedia:cgmUsageMetric ?daysPerWeek .
+?visit pedia:recordsCGMUsageAndConfiguration ?usage .
+}

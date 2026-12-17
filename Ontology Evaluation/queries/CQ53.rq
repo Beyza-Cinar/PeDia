@@ -1,0 +1,10 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?change ?timestamp ?basalRate
+WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+?change a pedia:BasalRateChange ; pedia:isAdministeredToParticipant ?participant ; pedia:basalRateChangeDateTime ?timestamp ; pedia:basalRateValue ?basalRate .
+}

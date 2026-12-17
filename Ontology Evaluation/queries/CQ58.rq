@@ -1,0 +1,38 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?visit ?localMeasurement ?localValue ?centralMeasurement ?centralValue
+WHERE {
+{
+?localMeasurement pedia:hasHba1cTestSourceContext pedia:Hba1cTestSourceContextLocalLab .
+{
+    ?localMeasurement a pedia:HbA1cMeasurement ;
+        pedia:isPerformedOnParticipantForHbA1c ?participant ;
+        pedia:isConductedDuringStudyVisitForHbA1c ?visit ;
+        pedia:hba1cResult ?localValue .
+} UNION {
+    ?localMeasurement a pedia:LaboratoryMeasurement ;
+        pedia:isPerformedOnParticipantForLaboratory ?participant ;
+        pedia:isCollectedDuringStudyVisitForLaboratory ?visit ;
+        pedia:laboratoryResultName "GLYHB" ;
+        pedia:laboratoryResultValue ?localValue .
+}
+}
+{
+?centralMeasurement pedia:hasHba1cTestSourceContext pedia:Hba1cTestSourceContextCentralLab .
+{
+    ?centralMeasurement a pedia:HbA1cMeasurement ;
+        pedia:isPerformedOnParticipantForHbA1c ?participant ;
+        pedia:isConductedDuringStudyVisitForHbA1c ?visit ;
+        pedia:hba1cResult ?centralValue .
+} UNION {
+    ?centralMeasurement a pedia:LaboratoryMeasurement ;
+        pedia:isPerformedOnParticipantForLaboratory ?participant ;
+        pedia:isCollectedDuringStudyVisitForLaboratory ?visit ;
+        pedia:laboratoryResultName "GLYHB" ;
+        pedia:laboratoryResultValue ?centralValue .
+}
+}
+FILTER(?localMeasurement != ?centralMeasurement)
+}

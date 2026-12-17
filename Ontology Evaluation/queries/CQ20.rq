@@ -1,0 +1,54 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT ?participant ?extensionStart ?extensionEnd
+       (SUM(?dailyTotal) AS ?totalReadings)
+       (SUM(?dailyInRange) AS ?inRangeReadings)
+       ((100.0 * SUM(?dailyInRange)) / SUM(?dailyTotal) AS ?percentageInRange)
+WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+{
+    SELECT DISTINCT ?participant ?extensionStart ?extensionEnd
+    WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+        ?participant pedia:attendsStudyVisit ?startVisit, ?endVisit .
+        ?startVisit pedia:studyVisitName ?startName ;
+                    pedia:studyVisitDate ?extensionStart .
+        ?endVisit pedia:studyVisitName ?endName ;
+                  pedia:studyVisitDate ?extensionEnd .
+        FILTER(LCASE(STR(?startName)) = "26 week")
+        FILTER(LCASE(STR(?endName)) = "52 week")
+    }
+}
+SERVICE <http://localhost:7200/repositories/PeDia_dynamic> {
+    SELECT ?participant ?day
+           (COUNT(?measurement) AS ?dailyTotal)
+           (SUM(IF(?glucose >= 70 && ?glucose <= 180, 1, 0))
+            AS ?dailyInRange)
+    WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+        {
+            SELECT DISTINCT ?participant ?measurement ?day ?glucose
+            WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+                ?measurement pedia:isAssociatedWithParticipantForCGM ?participant ;
+                    pedia:isRecordedInStudyPeriodForCGM ?period ;
+                    pedia:cgmDateTime ?timestamp ;
+                    pedia:cgmGlucoseValue ?glucose .
+                ?period pedia:studyPhase ?phase .
+                FILTER(LCASE(STR(?phase)) = "extension")
+                BIND(SUBSTR(STR(?timestamp), 1, 10) AS ?day)
+            }
+        }
+    }
+    GROUP BY ?participant ?day
+}
+FILTER(?day > SUBSTR(STR(?extensionStart), 1, 10) &&
+       ?day <= SUBSTR(STR(?extensionEnd), 1, 10))
+}
+GROUP BY ?participant ?extensionStart ?extensionEnd

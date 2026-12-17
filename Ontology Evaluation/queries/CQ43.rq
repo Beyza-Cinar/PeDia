@@ -1,0 +1,33 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?medication ?medicationName ?dose ?unit ?route ?frequencyType ?frequencyNumber ?frequencyPeriod
+WHERE {
+?timeline pedia:describesAdministrationPeriodOfMedication ?medication .
+{ ?timeline pedia:isAssociatedWithParticipantForMedication ?participant . }
+UNION { ?participant pedia:takesMedication ?medication . }
+{
+  ?timeline pedia:medicationStartTimingCategory "Treatment started after enrollment" .
+} UNION {
+  FILTER NOT EXISTS { ?timeline pedia:medicationStartTimingCategory ?recordedTiming . }
+  ?participant pedia:undergoesScreening/pedia:screeningEnrollmentDate ?enrollmentDate .
+  {
+    ?timeline pedia:medicationStartDateTime ?startDate .
+  } UNION {
+    ?timeline pedia:medicationStartYearMonth ?startMonth .
+  }
+  FILTER(COALESCE(?startDate > ?enrollmentDate, false) ||
+         COALESCE(SUBSTR(STR(?startMonth), 1, 7) > SUBSTR(STR(?enrollmentDate), 1, 7), false))
+}
+OPTIONAL { ?medication pedia:medicationName ?medicationName . }
+OPTIONAL {
+  ?regimen pedia:describesAdministrationOfMedication ?medication .
+  OPTIONAL { ?regimen pedia:medicationDose ?dose . }
+  OPTIONAL { ?regimen pedia:medicationUnit ?unit . }
+  OPTIONAL { ?regimen pedia:hasMedicationRoute ?route . }
+  OPTIONAL { ?regimen pedia:hasMedicationFrequencyType ?frequencyType . }
+  OPTIONAL { ?regimen pedia:medicationFrequencyNum ?frequencyNumber . }
+  OPTIONAL { ?regimen pedia:medicationFrequencyPeriod ?frequencyPeriod . }
+}
+}

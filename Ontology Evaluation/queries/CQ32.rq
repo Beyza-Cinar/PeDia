@@ -1,0 +1,36 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?meal ?mealDate ?carbs ?measurement ?glucose
+WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+{ SELECT ?participant (MAX(?candidateDate) AS ?mealDate)
+  WHERE {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+    ?participant pedia:maintainsLifestyleLog ?candidateMeal .
+    ?candidateMeal a pedia:MealLogEntry ;
+      pedia:lifestyleLogSessionDate ?candidateDate .
+  }
+  GROUP BY ?participant
+  ORDER BY STR(?participant)
+  LIMIT 1
+}
+?participant pedia:maintainsLifestyleLog ?meal .
+?meal a pedia:MealLogEntry ;
+  pedia:lifestyleLogSessionDate ?mealDate .
+OPTIONAL { ?meal pedia:mealLogCarbs ?carbs . }
+OPTIONAL {
+  SERVICE <http://localhost:7200/repositories/PeDia_dynamic> {
+VALUES ?participant { <https://www.w3id.org/PeDia/resource/Participant/100_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/101_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/102_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/103_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/104_PEDAP> <https://www.w3id.org/PeDia/resource/Participant/100_SENCE> <https://www.w3id.org/PeDia/resource/Participant/101_SENCE> <https://www.w3id.org/PeDia/resource/Participant/102_SENCE> <https://www.w3id.org/PeDia/resource/Participant/103_SENCE> <https://www.w3id.org/PeDia/resource/Participant/104_SENCE> }
+
+    ?measurement a pedia:CGMMeasurement ;
+      pedia:isAssociatedWithParticipantForCGM ?participant ;
+      pedia:cgmDateTime ?timestamp ;
+      pedia:cgmGlucoseValue ?glucose .
+  }
+  FILTER(SUBSTR(STR(?timestamp), 1, 10) = SUBSTR(STR(?mealDate), 1, 10))
+}
+}

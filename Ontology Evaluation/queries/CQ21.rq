@@ -1,0 +1,15 @@
+PREFIX pedia: <https://www.w3id.org/PeDia#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+SELECT DISTINCT ?participant ?hours
+WHERE {
+?metric a pedia:CGMSummaryMetric ;
+    pedia:characterizesGlycemicControlOfParticipant ?participant ;
+    pedia:isCalculatedForStudyPeriod ?period ;
+    pedia:hasCGMSummaryTimeSegment pedia:CGMSummaryTimeSegmentOverall ;
+    pedia:cgmSummaryHours ?hours .
+?period pedia:studyPhase ?phase ;
+    pedia:hasStudyPeriodCategory pedia:StudyPeriodCategoryFollowUp026Week .
+FILTER(LCASE(STR(?phase)) = "rct")
+}

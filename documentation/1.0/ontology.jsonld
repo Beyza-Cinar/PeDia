@@ -1,5 +1,43 @@
 [ {
   "@id" : "_:genid1",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@value" : "Calibration"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid11",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@value" : "Completed"
+    }, {
+      "@value" : "None to enter"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid14",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@value" : "Later"
+    }, {
+      "@value" : "Now"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid17",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@value" : "On treatment at time of enrollment"
+    }, {
+      "@value" : "Treatment started after enrollment"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid20",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
@@ -11,31 +49,31 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid13",
+  "@id" : "_:genid24",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
-      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderDiverse"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime"
     }, {
-      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderF"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentNighttime"
     }, {
-      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderM"
-    }, {
-      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderOther"
+      "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentOverall"
     } ]
   } ]
 }, {
-  "@id" : "_:genid18",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "@id" : "_:genid28",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
-      "@value" : "CGM"
+      "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencyContinuous"
     }, {
-      "@value" : "Calibration"
+      "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencyIntermittent"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencySingleEvent"
     } ]
   } ]
 }, {
-  "@id" : "_:genid21",
+  "@id" : "_:genid3",
   "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
     "@list" : [ {
@@ -49,49 +87,105 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid26",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
-    "@list" : [ {
-      "@value" : "Completed"
-    }, {
-      "@value" : "None to enter"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid29",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
-    "@list" : [ {
-      "@value" : "Completed"
-    }, {
-      "@value" : "None to enter"
-    } ]
-  } ]
-}, {
   "@id" : "_:genid32",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
-    "@list" : [ {
-      "@value" : "Later"
-    }, {
-      "@value" : "Now"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid35",
-  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
-    "@list" : [ {
-      "@value" : "On treatment at time of enrollment"
-    }, {
-      "@value" : "Treatment started after enrollment"
-    } ]
-  } ]
-}, {
-  "@id" : "_:genid5",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderDiverse"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderFemale"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderMale"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderOther"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid37",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#AnthropometricMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#GlucoseMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#KetoneMeasurement"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid41",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#BloodPressureMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#BodyTemperatureMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#HeartRateMeasurement"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid45",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#ClinicalMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#MedicalCondition"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#MedicalDevice"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#Medication"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#Participant"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#StudyPeriod"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid54",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#HeightMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#WaistCircumferenceMeasurement"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#WeightMeasurement"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid58",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDisjointClasses" ],
+  "http://www.w3.org/2002/07/owl#members" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantEthnicity"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGender"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantRace"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid62",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#AdverseEventIntensityMild"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#AdverseEventIntensityModerate"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#AdverseEventIntensitySevere"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid66",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
     "@list" : [ {
       "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime"
     }, {
@@ -101,15 +195,39 @@
     } ]
   } ]
 }, {
-  "@id" : "_:genid9",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+  "@id" : "_:genid70",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
     "@list" : [ {
       "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencyContinuous"
     }, {
       "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencyIntermittent"
     }, {
       "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencySingleEvent"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid74",
+  "@type" : [ "http://www.w3.org/2002/07/owl#AllDifferent" ],
+  "http://www.w3.org/2002/07/owl#distinctMembers" : [ {
+    "@list" : [ {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderDiverse"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderFemale"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderMale"
+    }, {
+      "@id" : "https://www.w3id.org/PeDia#ParticipantGenderOther"
+    } ]
+  } ]
+}, {
+  "@id" : "_:genid8",
+  "@type" : [ "http://www.w3.org/2000/01/rdf-schema#Datatype" ],
+  "http://www.w3.org/2002/07/owl#oneOf" : [ {
+    "@list" : [ {
+      "@value" : "Completed"
+    }, {
+      "@value" : "None to enter"
     } ]
   } ]
 }, {
@@ -282,7 +400,7 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-12-09"
+    "@value" : "2026-12-18"
   } ],
   "http://purl.org/dc/terms/references" : [ {
     "@id" : "https://doi.org/10.5281/zenodo.X"
@@ -348,6 +466,27 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Adverse Event"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Information regarding device-related and non-device-related contributing factors and automated insulin delivery system status at the time of an adverse event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Device Context"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A clinical record documents the operating mode of an automated insulin delivery system at the time of an adverse event."
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Adverse Event Device Context"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#AdverseEventEffectOnTreatment",
@@ -474,6 +613,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
     "@id" : "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C53253"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid20"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#AdverseEventIntensityMild",
@@ -570,6 +712,20 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Adverse Event Management"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#AdverseEventOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A record indicating whether another reportable adverse event or adverse device effect occurred since the last contact."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Occurrence Assessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Adverse Event Occurrence Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#AdverseEventOutcome",
@@ -721,6 +877,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.w3id.org/PeDia#InsulinDeliveryEvent"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://www.w3id.org/PeDia#InsulinBolusDelivery"
+  } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
     "@value" : "An insulin pump changes its basal delivery rate to 0.2 units per hour."
@@ -856,6 +1015,9 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.w3id.org/PeDia#KetoneMeasurement"
   } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://www.w3id.org/PeDia#UrineKetoneMeasurement"
+  } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
     "@value" : "A participant has a blood ketone concentration of 0.6 mmol/L measured during monitoring."
@@ -935,7 +1097,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A specific type of continuous glucose monitor record that represents a calibration event rather than a standard glucose measurement, identified by flags and record types indicating its nature as a calibration."
+    "@value" : "A documented continuous glucose monitor calibration event identified by an affirmative calibration indicator or an explicitly identified calibration source record."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -1044,6 +1206,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.w3id.org/PeDia#GlucoseMeasurement"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://www.w3id.org/PeDia#FingerstickGlucoseMeasurement"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -1340,6 +1505,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Continuous Glucose Monitor Summary Time Segment"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid24"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegmentDaytime",
@@ -1481,6 +1649,21 @@
     "@id" : "http://snomed.info/id/133932002"
   }, {
     "@id" : "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C17445"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://www.w3id.org/PeDia#ClinicalMeasurement"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#MedicalCondition"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#MedicalDevice"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#Medication"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#StudyPeriod"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  }, {
+    "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -1890,6 +2073,20 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Device Data Upload"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A record describing device data transmission, upload or download status, the last reported upload date, or related transmission metrics."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device Data Upload Assessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Device Data Upload Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#DeviceDownloadStatus",
@@ -2675,6 +2872,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "Device Issue Frequency"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid28"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequencyContinuous",
@@ -2806,6 +3006,20 @@
   } ],
   "https://www.w3id.org/PeDia#sourceValue" : [ {
     "@value" : "Other"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#DeviceIssueOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A record indicating whether reportable problems associated with study devices occurred since the last contact."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Device Issue Occurrence Assessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Device Issue Occurrence Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#DeviceIssueType",
@@ -3086,22 +3300,22 @@
     "@value" : "DKA Event Clinical Consequences"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventDeviceContext",
+  "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Information regarding the potential causes of the event, specifically relating to study devices, non-study factors, and the status of automated insulin delivery systems at the time of the event."
+    "@value" : "A record describing the historical occurrence, frequency and recency of diabetic ketoacidosis events over specified time periods."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Event Device Context"
+    "@value" : "Diabetic Ketoacidosis Event History"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "A clinical assessment determining whether a diabetic ketoacidosis event was caused by a malfunctioning study device or by non-study factors."
+    "@value" : "A participant's history records two diabetic ketoacidosis events within the last 12 months."
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Diabetic Ketoacidosis Event Device Context"
+    "@value" : "Diabetic Ketoacidosis Event History"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventMetCriteria",
@@ -3129,7 +3343,7 @@
     "@value" : "Cant Deter"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAMetCriteria"
+    "@value" : "Diabetic Ketoacidosis Event.DKAMetCriteria"
   } ],
   "https://www.w3id.org/PeDia#sourceValue" : [ {
     "@value" : "Cant deter"
@@ -3149,7 +3363,7 @@
     "@value" : "Definitely"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAMetCriteria"
+    "@value" : "Diabetic Ketoacidosis Event.DKAMetCriteria"
   } ],
   "https://www.w3id.org/PeDia#sourceValue" : [ {
     "@value" : "Definitely"
@@ -3169,7 +3383,7 @@
     "@value" : "No"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAMetCriteria"
+    "@value" : "Diabetic Ketoacidosis Event.DKAMetCriteria"
   } ],
   "https://www.w3id.org/PeDia#sourceValue" : [ {
     "@value" : "No"
@@ -3189,55 +3403,10 @@
     "@value" : "Probably"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAMetCriteria"
+    "@value" : "Diabetic Ketoacidosis Event.DKAMetCriteria"
   } ],
   "https://www.w3id.org/PeDia#sourceValue" : [ {
     "@value" : "Probably"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Attributes describing the specific timing, certainty of date, and clinical assessment criteria for a single instance of a diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Event Occurrence Details"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A clinical record documenting that a patient met the study criteria for diabetic ketoacidosis on an exact date."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "DKA Event Occurrence Details"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisMostRecentEventDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The estimated date when the most recent diabetic ketoacidosis event occurred."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Most Recent Event Date"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The property value '6-<12 months ago' indicates that the patient's most recent diabetic ketoacidosis event occurred within the last year but more than six months prior to the assessment."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.DKAMostRecentEventDate"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#ExerciseLogEntry",
@@ -3516,6 +3685,57 @@
     "@value" : "HbA1c Test Source"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContext",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A category representing the laboratory context associated with an HbA1c test."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "HbA1c Test Source Context"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContextCentralLab",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContext"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An HbA1c test associated with a central laboratory."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Central Lab"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "HbA1c Measurement.TestSourceContext"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Central Lab"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContextLocalLab",
+  "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContext"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "An HbA1c test associated with a local laboratory."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Local Lab"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "HbA1c Measurement.TestSourceContext"
+  } ],
+  "https://www.w3id.org/PeDia#sourceValue" : [ {
+    "@value" : "Local Lab"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceMedicalRecords",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
@@ -3623,48 +3843,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Hypoglycemia Event Clinical Management"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Information regarding the potential causes of the event, specifically relating to study devices, non-study factors, and the status of automated insulin delivery systems at the time of the event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Event Device Context"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A record documenting that a participant was wearing an automated insulin delivery system at the time of a hypoglycemic event."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Hypoglycemia Event Device Context"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The specific date and approximate time of day when the hypoglycemic event occurred, including flags for uncertainty or approximation."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Event Temporal Occurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A record indicating that a hypoglycemic event occurred between 12:01 and 15:00."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Hypogylcemia Event Temporal Occurrence"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#HypoglycemiaSeverityAndFrequencyHistory",
@@ -4468,46 +4646,25 @@
     "@value" : "Insurance Coverage"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis",
+  "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessment",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The investigator's professional judgment regarding the safety of continuing the assigned therapy following the diabetic ketoacidosis event."
+    "@value" : "A record of the investigator's judgment as to whether an adverse event is unlikely to recur and whether it is safe for the participant to continue the assigned therapy."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Investigator Safety Assessment Diabetic Ketoacidosis"
+    "@value" : "Investigator Safety Assessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "The investigator determines that it is safe for the participant to continue using the assigned therapy following a diabetic ketoacidosis event."
+    "@value" : "An investigator assesses whether a reported hypoglycemic event is unlikely to recur and whether the participant can safely continue the assigned therapy."
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Investigator Safety Assessment Diabetic Ketoacidosis"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The investigator's professional judgment regarding the safety of continuing the assigned therapy following the hypoglycemic event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Investigator Safety Assessment Hypoglycemia"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The investigator determines that it is safe for the participant to continue using the assigned therapy after a hypoglycemic event."
-  } ],
-  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
-    "@value" : "Investigator Safety Assessment Hypoglycemia"
+    "@value" : "Investigator Safety Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#KetoneMeasurement",
@@ -4755,6 +4912,20 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Medical Condition"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#MedicalConditionOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A record indicating whether a previously unreported medical condition not meeting the definition of a reportable adverse event was reported since the last contact."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medical Condition Occurrence Assessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Medical Condition Occurrence Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#MedicalConditionPreStartCategory",
@@ -5199,6 +5370,20 @@
   } ],
   "https://www.w3id.org/PeDia#sourceEntityName" : [ {
     "@value" : "Medication Administration Regimen"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#MedicationChangeAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "A record indicating whether new medications or changes to existing medications were reported within the relevant reporting period."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medication Change Assessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceEntityName" : [ {
+    "@value" : "Medication Change Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#MedicationFrequencyType",
@@ -5962,6 +6147,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
     "@id" : "https://ncithesaurus.nci.nih.gov/ncitbrowser/ConceptReport.jsp?dictionary=NCI_Thesaurus&ns=ncit&code=C17357"
+  } ],
+  "http://www.w3.org/2002/07/owl#equivalentClass" : [ {
+    "@id" : "_:genid32"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#ParticipantGenderDiverse",
@@ -5984,7 +6172,7 @@
     "@value" : "Diverse"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#ParticipantGenderF",
+  "@id" : "https://www.w3id.org/PeDia#ParticipantGenderFemale",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://www.w3id.org/PeDia#ParticipantGender"
@@ -6004,7 +6192,7 @@
     "@value" : "F"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#ParticipantGenderM",
+  "@id" : "https://www.w3id.org/PeDia#ParticipantGenderMale",
   "@type" : [ "http://www.w3.org/2002/07/owl#NamedIndividual" ],
   "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" : [ {
     "@id" : "https://www.w3id.org/PeDia#ParticipantGender"
@@ -6656,6 +6844,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://www.w3id.org/PeDia#KetoneMeasurement"
+  } ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://www.w3id.org/PeDia#UrineKetoneMeasurement"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -7542,6 +7733,102 @@
     "@value" : "Weight Measurement"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventApproximateTimeOfDay",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The reported approximate time of day or time interval during which the adverse event occurred."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventTimeline"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Approximate Time of Day"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The approximate time of day of an adverse event is recorded as 06:01 - 09:00."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Timeline.ApproximateTimeOfDay"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventAutoInsulinDeliveryMode",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The operating mode of the automated insulin delivery system at the time of the adverse event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Auto Insulin Delivery Mode"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The automated insulin delivery system was operating in Auto Mode at the time of the event."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Device Context.AutoInsDelivMode"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventAutoInsulinDeliveryWear",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the participant was wearing an automated insulin delivery system at the time of the adverse event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Auto Insulin Delivery Wear"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A value of true indicates that the participant was wearing an automated insulin delivery system at the time of the event."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Device Context.AutoInsDelivWear"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventCauseFactorType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The category of the factor contributing to the adverse event, distinguishing between study device-related and non-study-device-related factors."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Cause Factor Type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A contributing factor is categorized as Study device."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Device Context.EventCauseFactorType"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#adverseEventId",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -7648,7 +7935,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The adverse event reported for the subject visit."
+    "@value" : "The name of the medical condition reported as an adverse event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
@@ -7662,7 +7949,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "The adverse event name is recorded as 'Urinary tract infection' for a participant's visit."
+    "@value" : "The adverse event is reported as 'Gastroenteritis'."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Adverse Event.AdvEvent"
@@ -7714,6 +8001,78 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Adverse Event Timeline.AENotifiedDt"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventOccurrenceDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The recorded date on which the adverse event occurred."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventTimeline"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Occurrence Date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#date"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The date 2023-10-27 can indicate when an adverse event occurred."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Timeline.OccurrenceDate"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventOccurrenceDateApproximate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the recorded occurrence date is approximate."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventTimeline"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Occurrence Date Approximate"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The property is set to true when the occurrence date is recorded as approximate."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Timeline.OccurrenceDateApproximate"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#adverseEventOccurrenceDateUnknown",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the occurrence date is recorded as unknown."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventTimeline"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Adverse Event Occurrence Date Unknown"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The property is set to true when the occurrence date is recorded as unknown."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Adverse Event Timeline.OccurrenceDateUnknown"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#adverseEventOnsetDate",
@@ -7771,7 +8130,7 @@
     "@value" : "Indicates whether any other reportable adverse event occurred since last contact."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventOccurrenceAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7785,7 +8144,7 @@
     "@value" : "A participant reports another adverse event since the previous contact, and the indicator is marked true."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Adverse Event.OthAESinceLastVis"
+    "@value" : "Adverse Event Occurrence Assessment.OthAESinceLastVis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#adverseEventOtherTreatment",
@@ -7891,7 +8250,7 @@
     "@value" : "Indicates if the participant was wearing a continuous glucose monitor sensor at the time of the event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -7905,7 +8264,7 @@
     "@value" : "The property indicates that the participant was wearing a CGM sensor at the time of the adverse event."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Adverse Event.SensorWear"
+    "@value" : "Adverse Event Device Context.SensorWear"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#adverseEventSurgery",
@@ -8064,24 +8423,24 @@
     "@value" : "Device Issue Adverse Event Assessment.assesses relationship with.Adverse Event"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#assessesSafetyForHypoglycemicEvent",
+  "@id" : "https://www.w3id.org/PeDia#assessesSafetyForAdverseEvent",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The investigator's professional judgment regarding the safety of continuing therapy is specifically associated with a particular instance of a hypoglycemic event."
+    "@value" : "Links an investigator safety assessment to the adverse event to which the assessment pertains."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentHypoglycemia"
+    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Assesses Safety For Hypoglycemic Event"
+    "@value" : "Assesses Safety for Adverse Event"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemicEvent"
+    "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Investigator Safety Assessment Hypoglycemia.assesses safety for.Hypoglycemic Event"
+    "@value" : "Investigator Safety Assessment.assesses safety for.Adverse Event"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#assignsToTreatmentArm",
@@ -8329,6 +8688,9 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
+  } ],
+  "http://www.w3.org/2002/07/owl#inverseOf" : [ {
+    "@id" : "https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Glucose Value Reading.belongs_to.Treatment Arm"
@@ -8885,6 +9247,26 @@
     "@value" : "CGM Usage and Configuration.BlindSensIns"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#cgmCalibrationDateTime",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The date and time recorded for a confirmed CGM calibration event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMCalibrationEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CGM Calibration Date Time"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#dateTime"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Calibration Event.DeviceDtTm"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#cgmCalibrationIsCalibration",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -8903,7 +9285,7 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "A routine CGM glucose-reading record is flagged as not being a calibration event."
+    "@value" : "A CGM calibration record is explicitly flagged as a calibration event."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "CGM Calibration Event.IsCalibration"
@@ -8913,7 +9295,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Type of data record, distinguishing between continuous glucose monitor readings and calibration events."
+    "@value" : "Identifies a source record as a CGM calibration event."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#CGMCalibrationEvent"
@@ -8923,21 +9305,37 @@
     "@value" : "Continuous Glucose Monitor Calibration Record Type"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  }, {
-    "@id" : "_:genid18"
+    "@id" : "_:genid1"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
     "@value" : "The value 'Calibration' indicates that the record represents a calibration event rather than a standard glucose measurement."
   } ],
   "https://www.w3id.org/PeDia#observedValue" : [ {
-    "@value" : "CGM"
-  }, {
     "@value" : "Calibration"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "CGM Calibration Event.RecordType"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#cgmCalibrationValue",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The glucose value, in mg/dL, announced to the CGM for calibration, without asserting an unsupported measurement provenance."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMCalibrationEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "CGM Calibration Value"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#integer"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "CGM Calibration Event.CalibrationValue"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#cgmDataHours",
@@ -9133,7 +9531,7 @@
     "@value" : "Continuous Glucose Monitor Glucose Comparator"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "_:genid21"
+    "@id" : "_:genid3"
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "CGM Glucose Value Reading.GlucoseComparator"
@@ -9359,7 +9757,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Indicator for insufficient study continuous glucose monitor use."
+    "@value" : "Indicates whether additional continuous glucose monitoring during the run-in period is required due to insufficient sensor use."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#CGMRunInComplianceAssessment"
@@ -9698,7 +10096,7 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Mean glucose concentration in mg/dl."
+    "@value" : "The mean glucose concentration in mg/dL calculated from continuous glucose monitoring data over a specified reporting period."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#CGMSummaryMetric"
@@ -9821,7 +10219,7 @@
     "@value" : "Indicates if the participant’s continuous glucose monitor data was uploaded by the participant."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9835,7 +10233,7 @@
     "@value" : "A participant’s CGM data upload is recorded as completed in the study system."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.CGMUploaded"
+    "@value" : "Device Data Upload Assessment.CGMUploaded"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#cgmUploadedDate",
@@ -9845,7 +10243,7 @@
     "@value" : "The date the participant last uploaded data."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -9859,7 +10257,7 @@
     "@value" : "The date a participant last uploaded continuous glucose monitor data to the study system is recorded for instance as 2023-10-27."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.CGMUploadedDt"
+    "@value" : "Device Data Upload Assessment.CGMUploadedDt"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#cgmUsageLastMonthUnknown",
@@ -10096,9 +10494,7 @@
     "@value" : "Clinical Data Entry Medical Conditions"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  }, {
-    "@id" : "_:genid26"
+    "@id" : "_:genid8"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -10127,9 +10523,7 @@
     "@value" : "Clinical Data Entry Medications"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  }, {
-    "@id" : "_:genid29"
+    "@id" : "_:genid11"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -10520,6 +10914,26 @@
     "@value" : "Clinical Coordinator Note.describes.Adverse Event"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#describesAdverseEventOccurrenceForParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant to whom the adverse event occurrence assessment pertains."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventOccurrenceAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Adverse Event Occurrence for Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Adverse Event Occurrence Assessment.describes_occurrence_for.Participant"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#describesDataFromCGMSensor",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -10538,6 +10952,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "File Receipt Metadata.describes_data_from.Continuous Glucose Monitor Sensor"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#describesDeviceDataUploadStatusOfParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant whose device data transmission, upload or download status was assessed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Device Data Upload Status of Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Device Data Upload Assessment.describes_upload_status_of.Participant"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#describesDeviceIssue",
@@ -10560,6 +10994,26 @@
     "@value" : "Device Issue Clinical Narrative.describes.Device Issue"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#describesDeviceIssueOccurrenceForParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant to whom the device issue occurrence assessment pertains."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DeviceIssueOccurrenceAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Device Issue Occurrence for Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Device Issue Occurrence Assessment.describes_occurrence_for.Participant"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#describesDosingPracticeOfRegimen",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -10578,6 +11032,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "CGM Insulin Dosing Without Fingerstick.describes_dosing_practice_of.Insulin Therapy Regimen"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#describesHistoryOfParticipantForDiabeticKetoacidosis",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a diabetic ketoacidosis history record to the participant whose history is documented."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes History Of Participant For Diabetic Ketoacidosis"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Diabetic Ketoacidosis Event History.describes history of.Participant"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#describesHistoryOfParticipantForHypoglycemia",
@@ -10658,6 +11132,46 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Adverse Event Management.describes management of.Adverse Event"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#describesMedicalConditionOccurrenceForParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant to whom the medical condition occurrence assessment pertains."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#MedicalConditionOccurrenceAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Medical Condition Occurrence for Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Medical Condition Occurrence Assessment.describes_occurrence_for.Participant"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#describesMedicationChangeStatusOfParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant whose medication change status was assessed."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#MedicationChangeAssessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Medication Change Status of Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Medication Change Assessment.describes_change_status_of.Participant"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#describesQualityOfDeviceDataTransfer",
@@ -10758,6 +11272,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Participant-Reported Blood Glucose Testing Metrics.describes_testing_behavior_of.Participant"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#describesTimelineOfAdverseEvent",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links an adverse event timeline to the specific adverse event whose onset, notification, resolution or other recorded temporal information it describes."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventTimeline"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Describes Timeline of Adverse Event"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Adverse Event Timeline.describes_timeline_of.Adverse Event"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#describesTransferOfDataFromMedicalDevice",
@@ -10931,7 +11465,7 @@
     "@value" : "Indicates whether data transmission from devices occurred."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10945,7 +11479,7 @@
     "@value" : "A device data upload record indicates that transmission occurred by setting the value to Yes."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.DataTrans"
+    "@value" : "Device Data Upload Assessment.DataTrans"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#deviceDataTransmissionMetric",
@@ -10955,7 +11489,7 @@
     "@value" : "A numeric measurement related to data transmission."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10969,7 +11503,7 @@
     "@value" : "The data transmission metric for a device upload is recorded as 1."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.data_transmission_metric"
+    "@value" : "Device Data Upload Assessment.data_transmission_metric"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#deviceDataTransmissionMetricType",
@@ -10979,7 +11513,7 @@
     "@value" : "The specific type or context of the data transmission metric."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -10993,7 +11527,7 @@
     "@value" : "A device data upload has 'discrete summary' as its transmission metric type."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.data_transmission_metric_type"
+    "@value" : "Device Data Upload Assessment.data_transmission_metric_type"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#deviceDataUploadId",
@@ -11075,7 +11609,7 @@
     "@value" : "Details provided if an expected download was not obtained."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceDataUpload"
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -11089,7 +11623,7 @@
     "@value" : "An expected CGM data download could not be obtained during the scheduled visit."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Data Upload.DLExpectedNotObtained"
+    "@value" : "Device Data Upload Assessment.DLExpectedNotObtained"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#deviceDownloadKetoneMeter",
@@ -11363,7 +11897,7 @@
     "@value" : "Indicates whether the participant reported having any reportable device problems since last contact."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DeviceIssue"
+    "@id" : "https://www.w3id.org/PeDia#DeviceIssueOccurrenceAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -11377,7 +11911,7 @@
     "@value" : "A participant reports that they have experienced a reportable device problem since their last contact with the study team."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Device Issue.DevProbSinceLastVis"
+    "@value" : "Device Issue Occurrence Assessment.DevProbSinceLastVis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#deviceIssueUADE",
@@ -11596,30 +12130,6 @@
     "@value" : "Diabetes Diagnosis Event.DiagnosisDateQualifier"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisDeviceContextContributorType",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The type of contributor associated with the event cause."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Device Context Contributor Type"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The property value 'Yes' indicates that the study device was a contributing factor to the diabetic ketoacidosis event."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event Device Context.EventCauseContributorType"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisEventCerebralEdema",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://purl.org/dc/terms/references" : [ {
@@ -11664,7 +12174,7 @@
     "@value" : "The estimated number of diabetic metoacidosis events within a specified time period."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -11678,55 +12188,7 @@
     "@value" : "A participant's diabetes history records a count of two diabetic ketoacidosis events."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.DKAEventCount"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisEventDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Date of the diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Event Date"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A participant’s episode of diabetic ketoacidosis is documented with the date it occurred such as 2023-10-15."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAOccurDt"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisEventDateQualifier",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A qualifier indicating the certainty or precision of the date of the diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Diabetic Ketoacidosis Event Date Qualifier"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The qualifier is set to 'approximate' when the exact date of the diabetic ketoacidosis event is unknown but estimated within a specific timeframe."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAEventDateQualifier"
+    "@value" : "Diabetic Ketoacidosis Event History.DKAEventCount"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisEventOutcome",
@@ -11760,7 +12222,7 @@
     "@value" : "Indicates whether a diabetic ketoacidosis event occurred since the last contact."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -11774,7 +12236,7 @@
     "@value" : "A participant reports a diabetic ketoacidosis event since the previous study contact."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.DKASinceLastVis"
+    "@value" : "Diabetic Ketoacidosis Event History.DKASinceLastVis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisEventTimeframe",
@@ -11784,7 +12246,7 @@
     "@value" : "The specific time period associated with the diabetic ketoacidosis event count."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -11798,7 +12260,31 @@
     "@value" : "The property specifies that the recorded count of diabetic ketoacidosis events occurred within the last 12 months."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.DKAEventTimeframe"
+    "@value" : "Diabetic Ketoacidosis Event History.DKAEventTimeframe"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#diabeticKetoacidosisMostRecentEventDate",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The estimated time elapsed since the most recent diabetic ketoacidosis event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Diabetic Ketoacidosis Most Recent Event Date"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The property value '6-<12 months ago' indicates that the patient's most recent diabetic ketoacidosis event occurred within the last year but more than six months prior to the assessment."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Diabetic Ketoacidosis Event History.DKAMostRecentEventDate"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#diastolicBloodPressureValue",
@@ -12113,24 +12599,24 @@
     "@value" : "Device Issue Adverse Event Assessment.evaluates.Device Issue"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#evaluatesSafetyForDiabeticKetoacidosis",
+  "@id" : "https://www.w3id.org/PeDia#evaluatesSafetyOfTreatmentArm",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "The investigator's safety assessment evaluates whether it is safe for the participant to continue using the specific therapy assigned within their treatment arm following a diabetic ketoacidosis event."
+    "@value" : "Links an investigator safety assessment to the treatment arm whose assigned therapy is being assessed for safe continuation by the participant."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
+    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Evaluates Safety Of Treatment Arm"
+    "@value" : "Evaluates Safety of Continuing Assigned Therapy"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#TreatmentArm"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Investigator Safety Assessment Diabetic Ketoacidosis.evaluates_safety_of.Treatment Arm"
+    "@value" : "Investigator Safety Assessment.evaluates_safety_of.Treatment Arm"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#evaluatesSeriousAdverseEventCriteria",
@@ -12575,6 +13061,28 @@
     "@value" : "HbA1c Test Execution Status.governs_procedural_status_of.HbA1c Measurement"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#hasAdverseEventDeviceContext",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links an adverse event to its associated device context."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Adverse Event Device Context"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Diabetic Ketoacidosis Event.has_device_context.Adverse Event Device Context"
+  }, {
+    "@value" : "Hypoglycemic Event.has_device_context.Adverse Event Device Context"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#hasAdverseEventEffectOnTreatment",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -12614,8 +13122,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#AdverseEventIntensity"
-  }, {
-    "@id" : "_:genid1"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -12732,8 +13238,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#CGMSummaryTimeSegment"
-  }, {
-    "@id" : "_:genid5"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -12811,26 +13315,6 @@
     "@value" : "Caregiver.NSecCareRole"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#hasClinicalConsequencesForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Links the specific occurrence details of a diabetic ketoacidosis event to its clinical outcomes and complications, such as cerebral edema."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has Clinical Consequences"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventClinicalConsequences"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "DKA Event Occurrence Details.has_clinical_consequences.DKA Event Clinical Consequences"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#hasClinicalDataEntryStatus",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -12849,6 +13333,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.has.Clinical Data Entry Status"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#hasClinicalManagementForHypoglycemia",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a reported hypoglycemic episode to the clinical management documented for that episode."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#HypoglycemicEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Clinical Management For Hypoglycemia"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventClinicalManagement"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Hypoglycemic Event.has_clinical_management.Hypoglycemia Event Clinical Management"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasDataEntryProvenance",
@@ -12913,26 +13417,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.has.Data Quality Indicator"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hasDeviceContextForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A diabetic ketoacidosis event has an associated device context, identifying potential causes related to study devices or non-study factors."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has Device Context"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventDeviceContext"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.has_device_context.Diabetic Ketoacidosis Event Device Context"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasDeviceInvestigated",
@@ -13046,8 +13530,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#DeviceIssueFrequency"
-  }, {
-    "@id" : "_:genid9"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -13176,7 +13658,7 @@
     "@value" : "Relates a diabetic ketoacidosis event occurrence details record to its specific assessment of whether the event met the study criteria."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -13190,7 +13672,7 @@
     "@value" : "The clinical assessment determined that the patient's presentation definitely met the study criteria for diabetic ketoacidosis."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "DKA Event Occurrence Details.DKAMetCriteria"
+    "@value" : "Diabetic Ketoacidosis Event.DKAMetCriteria"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasDiagnosisOfMedicalCondition",
@@ -13259,6 +13741,30 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "HbA1c Measurement.HbA1cTestSource"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#hasHba1cTestSourceContext",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Relates an HbA1c measurement to its associated laboratory context."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#HbA1cMeasurement"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has HbA1c Test Source Context"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Hba1cTestSourceContext"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The laboratory context of an HbA1c test is recorded as Central Lab."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "HbA1c Measurement.TestSourceContext"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasInsulinBolusType",
@@ -13379,6 +13885,34 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Insulin Delivery Modality Profile.InsRoute"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#hasLifestyleLogDataEntryProvenance",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a lifestyle log or one of its meal or exercise entries to the provenance metadata of the source record."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#LifestyleLog"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Has Lifestyle Log Data Entry Provenance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DataEntryProvenance"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A lifestyle log entry specifies 'Case Report Form' as the source of the record."
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Exercise Log Entry.has_record_provenance.Data Entry Provenance"
+  }, {
+    "@value" : "Lifestyle Log.has_record_provenance.Data Entry Provenance"
+  }, {
+    "@value" : "Meal Log Entry.has_record_provenance.Data Entry Provenance"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hasLifestyleLogSessionType",
@@ -13549,26 +14083,6 @@
     "@value" : "Medication Treatment Timeline.MedStartPreEnrRange"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#hasOccurrenceDetailsForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A diabetic ketoacidosis event has specific occurrence details, including the date of the event and whether it met study criteria."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Has Occurrence Details"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.has_occurrence_details.DKA Event Occurrence Details"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#hasParticipantEthnicity",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -13608,8 +14122,6 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://www.w3id.org/PeDia#ParticipantGender"
-  }, {
-    "@id" : "_:genid13"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -14235,30 +14747,6 @@
     "@value" : "Height Measurement.Height"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaApproximateTime",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicate the approximate time of day of the event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Approximate Time"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The approximate time of day for the hypoglycemic event is recorded as 06:01 - 09:00."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypogylcemia Event Temporal Occurrence.HypoApproxTm"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#hypoglycemiaAssistanceType",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -14283,54 +14771,6 @@
     "@value" : "Hypoglycemia Event Clinical Management.AssistanceType"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaAutoInsulinDeliveryMode",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicates if the system was in auto mode or manual mode."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Auto Insulin Delivery Mode"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The hypoglycemia event device context specifies that the automated insulin delivery system was operating in auto mode during the incident."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypoglycemia Event Device Context.AutoInsDelivMode"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaAutoInsulinDeliveryWear",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicates if the participant was wearing an automated insulin delivery system."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Auto Insulin Delivery Wear"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "At the time of a hypoglycemic episode, the automated-insulin-delivery wear field is marked Yes."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypoglycemia Event Device Context.AutoInsDelivWear"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#hypoglycemiaClinicalActionType",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -14353,30 +14793,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Hypoglycemia Event Clinical Management.ClinicalActionType"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaEventCauseFactorType",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The category of the factor contributing to the event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Event Cause Factor Type"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A hypoglycemia assessment records a study-device-related contributing factor as present."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypoglycemia Event Device Context.EventCauseFactorType"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hypoglycemiaHospitalizationDays",
@@ -14500,78 +14916,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
     "@value" : "Hypoglycemia Severity and Frequency History.SHMostRecentB"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaOccurrenceDate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Date of the hypoglycemic event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Occurrence Date"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#date"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The date 2023-10-27 can indicate when the hypoglycemic event occurred."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypogylcemia Event Temporal Occurrence.HypoOccurDt"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaOccurrenceDateApproximate",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicates if the date of event is approximate."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Occurrence Date Approximate"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The property is set to true when the exact date of the hypoglycemic event is unknown and only an estimated timeframe is recorded."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypogylcemia Event Temporal Occurrence.HypoOccurDtApprox"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#hypoglycemiaOccurrenceDateUnknown",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicates if the date of event is unknown."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Hypoglycemia Occurrence Date Unknown"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "A hypoglycemia event temporal occurrence is marked with a true value for this property when the exact date of the event cannot be determined."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Hypogylcemia Event Temporal Occurrence.HypoOccurDtUnk"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#hypoglycemiaSeizureComaCountEver",
@@ -14856,26 +15200,6 @@
     "@value" : "Causality Assessment.identifies related study device.Medical Device"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#identifiesUsageStatusOfMedicalDevice",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Indicates whether the participant was wearing an automated insulin delivery system (a type of medical device) at the time of the hypoglycemic event, based on the autoinsdelivwear attribute."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Identifies Usage Status Of Medical Device"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#MedicalDevice"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Hypoglycemia Event Device Context.identifies usage status of.Medical Device"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#includesAdverseEventInstanceRecord",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -14996,26 +15320,6 @@
     "@value" : "Study Visit.includes.Causality Assessment"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#includesClinicalConsequencesOfDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes attributes describing the clinical outcome and specific complications associated with a diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Clinical Consequences Of"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventClinicalConsequences"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_clinical_consequences_of.DKA Event Clinical Consequences"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#includesClinicalCoordinatorNote",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -15054,26 +15358,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.includes.Cost Assessment Instrument Completion"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#includesDeviceContextForHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes information regarding the potential causes of a hypoglycemic event, specifically relating to study devices and automated insulin delivery systems."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Device Context Of"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_device_context_of.Hypoglycemia Event Device Context"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#includesDeviceDataTransferDetail",
@@ -15196,26 +15480,6 @@
     "@value" : "Socioeconomic Status.includes.Insurance Coverage"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#includesManagementDetailsForHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes details regarding the clinical response to a specific hypoglycemic event, such as treatment location and interventions."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Management Details Of"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventClinicalManagement"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_management_details_of.Hypoglycemia Event Clinical Management"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#includesMedicalMonitorClinicalAssessment",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -15256,26 +15520,6 @@
     "@value" : "Study Visit.includes.Medical Monitor Review"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#includesOccurrenceDetailsForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes specific attributes describing the timing, certainty of date, and clinical assessment criteria for a diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Occurrence Details Of"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_occurrence_details_of.DKA Event Occurrence Details"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#includesPrimaryCaregiverREDCapInstrumentCompletionFromVisit",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -15314,46 +15558,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.includes.Randomization Event"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#includesSafetyAssessmentForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes the investigator's professional judgment regarding the safety of continuing therapy following a diabetic ketoacidosis event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Safety Assessment For Diabetic Ketoacidosis"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_safety_assessment_for.Investigator Safety Assessment Diabetic Ketoacidosis"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#includesSafetyAssessmentForHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes the investigator's professional judgment regarding the safety of continuing therapy following a hypoglycemic event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Safety Assessment For Hypoglycemia"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentHypoglycemia"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_safety_assessment_for.Investigator Safety Assessment Hypoglycemia"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#includesScreeningAssessment",
@@ -15434,26 +15638,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.includes.Study Protocol Assessment"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#includesTemporalOccurrenceForHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The adverse event instance record includes the specific date and approximate time of day when a hypoglycemic event occurred."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#AdverseEventInstanceRecord"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Includes Temporal Occurrence Of"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Adverse Event Instance Record.includes_temporal_occurrence_of.Hypogylcemia Event Temporal Occurrence"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#includesVitalSign",
@@ -15807,9 +15991,7 @@
     "@value" : "Insulin Bolus Extended Portion"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  }, {
-    "@id" : "_:genid32"
+    "@id" : "_:genid14"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -16724,52 +16906,28 @@
     "@value" : "Insurance Coverage.insurance_coverage_type"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#investigatorSafetyAssessmentDiabeticKetoacidosisContinue",
+  "@id" : "https://www.w3id.org/PeDia#investigatorSafetyAssessmentContinue",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Does the investigator believe it is safe to continue therapy after diabetic ketoacidosis."
+    "@value" : "Indicates whether the investigator believes that the adverse event is unlikely to recur and that it is safe for the participant to continue the assigned therapy."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
+    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Investigator Safety Assessment Diabetic Ketoacidosis Continue"
+    "@value" : "Investigator Safety Assessment Continue"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "The investigator determines that it is safe for the participant to continue the assigned therapy after a diabetic ketoacidosis event."
+    "@value" : "The investigator records a positive assessment of both the unlikelihood of event recurrence and the safety of continuing the assigned therapy."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Investigator Safety Assessment Diabetic Ketoacidosis.InvFeelSafeToContinue"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#investigatorSafetyAssessmentHypoContinue",
-  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Does the investigator believe it is safe to continue therapy after hypoglycemia."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentHypoglycemia"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Investigator Safety Assessment Hypo Continue"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
-  } ],
-  "http://www.w3.org/2004/02/skos/core#example" : [ {
-    "@language" : "en",
-    "@value" : "The investigator determines that it is safe for the participant to continue therapy after a hypoglycemic event."
-  } ],
-  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Investigator Safety Assessment Hypoglycemia.InvFeelSafeToContinue"
+    "@value" : "Investigator Safety Assessment.InvFeelSafeToContinue"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#involvesDeviceDataUpload",
@@ -17032,26 +17190,6 @@
     "@value" : "Participant.is_assigned_to.Treatment Arm"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#isAssociatedWithDeviceContextForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Links the specific occurrence details of a diabetic ketoacidosis event to the contextual information regarding study device factors and non-study factors contributing to the event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Is Associated With Device Context"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventDeviceContext"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "DKA Event Occurrence Details.is_associated_with_device_context.Diabetic Ketoacidosis Event Device Context"
-  } ]
-}, {
   "@id" : "https://www.w3id.org/PeDia#isAssociatedWithDeviceIssue",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -17290,6 +17428,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Continuous Glucose Monitor Measurement.is_calibrated_by.Fingerstick Glucose Measurement"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#isCalibrationRecordedForParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Identifies the participant for whom a continuous glucose monitor calibration event was recorded."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#CGMCalibrationEvent"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Is Calibration Recorded for Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "CGM Calibration Event.is_recorded_for.Participant"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#isCharacterizedByBloodGasAndElectrolytePanel",
@@ -17650,6 +17808,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Device Issue.is documented by.Clinical Coordinator Note"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#isFileReceiptMetadataRecordedForParticipant",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links file receipt metadata to the participant whose data are documented in the corresponding file record."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#FileReceiptMetadata"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Is File Receipt Metadata Recorded For Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "File Receipt Metadata.is_recorded_for.Participant"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#isGeneratedByMedicalDevice",
@@ -18059,7 +18237,7 @@
     "@value" : "A fingerstick glucose measurement is used to calibrate the continuous glucose monitor sensor, establishing a reference point for subsequent continuous glucose monitor readings."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#GlucoseMeasurement"
+    "@id" : "https://www.w3id.org/PeDia#FingerstickGlucoseMeasurement"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -18069,7 +18247,7 @@
     "@id" : "https://www.w3id.org/PeDia#CGMCalibrationEvent"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Glucose Measurement.is_used_to_calibrate.CGM Calibration Event"
+    "@value" : "Fingerstick Glucose Measurement.is_used_to_calibrate.CGM Calibration Event"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#ketoneMeterDeviceType",
@@ -19044,7 +19222,7 @@
     "@value" : "Indicates whether the participant reported a new medical condition since last visit."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#MedicalCondition"
+    "@id" : "https://www.w3id.org/PeDia#MedicalConditionOccurrenceAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -19058,7 +19236,7 @@
     "@value" : "A newly reported medical condition is marked Yes in the participant's since-last-visit assessment."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Medical Condition.MedCondSinceLastVis"
+    "@value" : "Medical Condition Occurrence Assessment.MedCondSinceLastVis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#medicalConditionStatus",
@@ -19188,7 +19366,7 @@
     "@value" : "Indication of whether there have been changes in medications."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#Medication"
+    "@id" : "https://www.w3id.org/PeDia#MedicationChangeAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -19202,7 +19380,7 @@
     "@value" : "A patient reports that their medication regimen has been modified since the last visit, resulting in a value of true for this property."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Medication.MedChanges"
+    "@value" : "Medication Change Assessment.MedChanges"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#medicationDose",
@@ -19402,6 +19580,50 @@
     "@value" : "Medication Treatment Timeline.MedOngoing"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#medicationReportedAdverseEventName",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "The name of an adverse event referenced in a medication record; a textual reference does not independently establish the identity of the corresponding event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Medication"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medication Reported Adverse Event Name"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Medication.ReportedAdverseEventName"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#medicationReportingNotRequiredType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Type of clinical reporting form on which the condition associated with a medication is not required to be reported, as indicated by an affirmative source flag."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Medication"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Medication Reporting Not Required Type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The condition associated with a medication is not required to be reported on the medical condition form."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Medication.ReportingNotRequiredType"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#medicationSinceLastVisit",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -19409,7 +19631,7 @@
     "@value" : "Indicates whether the participant reported any changes or new medications since last contact."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#Medication"
+    "@id" : "https://www.w3id.org/PeDia#MedicationChangeAssessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
@@ -19423,7 +19645,7 @@
     "@value" : "A participant reports starting a new medication since the previous study contact."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Medication.MedSinceLastVis"
+    "@value" : "Medication Change Assessment.MedSinceLastVis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#medicationStartDateApproximate",
@@ -19512,9 +19734,7 @@
     "@value" : "Medication Start Timing Category"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "http://www.w3.org/2001/XMLSchema#string"
-  }, {
-    "@id" : "_:genid35"
+    "@id" : "_:genid17"
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -20135,6 +20355,30 @@
     "@value" : "Participant.AgeAsOfEnrollDt"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#participantCGMContinueOutsideStudy",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Indicates whether the family plans to continue continuous glucose monitoring use outside of the study."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#ParticipantEngagementAndContinuity"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Participant CGM Continuation Outside Study"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#boolean"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The family reports that it plans to continue continuous glucose monitoring use outside of the study."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Participant Engagement and Continuity.CGMContinue"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#participantContinuingToExtension",
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -20211,7 +20455,7 @@
   "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "Unique identifier for the participant."
+    "@value" : "Unique identifier for a participant across the integrated study datasets."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#Participant"
@@ -20225,10 +20469,10 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
-    "@value" : "A participant’s study screening record uses an assigned identifier rather than their name such as 15_PEDAP."
+    "@value" : "A participant is identified as 15_PEDAP within the integrated datasets."
   } ],
   "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
-    "@value" : "Participant.PtID"
+    "@value" : "Participant.IntegratedParticipantId"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#participantPreExistingCondition",
@@ -21000,6 +21244,30 @@
     "@value" : "Participant.receives.Behavioral Intervention"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#recordDataSourceType",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Type of source record from which the data originated, as specified by source-table context."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DataEntryProvenance"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Record Data Source Type"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "The lifestyle log data originate from a Case Report Form."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Data Entry Provenance.DataSourceType"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#recordedDuringStudyVisitForHypoglycemia",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -21018,6 +21286,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Hypoglycemic Event.recorded_during.Study Visit"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#recordsAdverseEventDeviceContext",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a study visit to the device context documented for an adverse event."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Adverse Event Device Context"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventDeviceContext"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.captures.Adverse Event Device Context"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsAdverseEventInstanceRecord",
@@ -21058,6 +21346,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.captures.Adverse Event Management"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#recordsAdverseEventOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links the reporting study visit to the assessment of whether another reportable adverse event occurred."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Adverse Event Occurrence Assessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#AdverseEventOccurrenceAssessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.records.Adverse Event Occurrence Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsAdverseEventTimeline",
@@ -21380,6 +21688,26 @@
     "@value" : "Study Visit.captures.Data Source System"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#recordsDeviceDataUploadAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links a reporting study visit to the device data upload assessment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Device Data Upload Assessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DeviceDataUploadAssessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.records.Device Data Upload Assessment"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#recordsDeviceIdentification",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -21418,6 +21746,26 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.records.Device Issue"
+  } ]
+}, {
+  "@id" : "https://www.w3id.org/PeDia#recordsDeviceIssueOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links the reporting study visit to the device issue occurrence assessment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Device Issue Occurrence Assessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#DeviceIssueOccurrenceAssessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.records.Device Issue Occurrence Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsDeviceSpecification",
@@ -21460,44 +21808,24 @@
     "@value" : "Study Visit.captures.DKA Event Clinical Consequences"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#recordsDiabeticKetoacidosisEventDeviceContext",
+  "@id" : "https://www.w3id.org/PeDia#recordsDiabeticKetoacidosisEventHistory",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A study visit captures diabetic ketoacidosis event device context, including study device factors."
+    "@value" : "Links a study visit to the diabetic ketoacidosis history documented during that visit."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#StudyVisit"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Captures Diabetic Ketoacidosis Event Device Context"
+    "@value" : "Records Diabetic Ketoacidosis Event History"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventDeviceContext"
+    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventHistory"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.Diabetic Ketoacidosis Event Device Context"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#recordsDiabeticKetoacidosisEventOccurrenceDetails",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A study visit captures diabetic ketoacidosis event occurrence details, including timing and criteria assessment."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Captures Diabetic Ketoacidosis Event Occurrence Details"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.DKA Event Occurrence Details"
+    "@value" : "Study Visit.captures.Diabetic Ketoacidosis Event History"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsFileReceiptMetadata",
@@ -21558,46 +21886,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.captures.Hypoglycemia Event Clinical Management"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#recordsHypoglycemiaEventDeviceContext",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A study visit captures hypoglycemia event device context, including automated insulin delivery status."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Captures Hypoglycemia Event Device Context"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.Hypoglycemia Event Device Context"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#recordsHypoglycemiaEventTemporalOccurrence",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A study visit captures hypoglycemia event temporal occurrence data, including date and time of events."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Captures Hypoglycemia Event Temporal Occurrence"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventTemporalOccurrence"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.Hypogylcemia Event Temporal Occurrence"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsHypoglycemiaSeverityAndFrequencyHistory",
@@ -21800,44 +22088,24 @@
     "@value" : "Study Visit.captures.Insurance Coverage"
   } ]
 }, {
-  "@id" : "https://www.w3id.org/PeDia#recordsInvestigatorSafetyAssessmentDiabeticKetoacidosis",
+  "@id" : "https://www.w3id.org/PeDia#recordsInvestigatorSafetyAssessment",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@language" : "en",
-    "@value" : "A study visit captures investigator safety assessments for diabetic ketoacidosis, regarding continuation of therapy."
+    "@value" : "Links a study visit to an investigator safety assessment recorded during that visit."
   } ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
     "@id" : "https://www.w3id.org/PeDia#StudyVisit"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
-    "@value" : "Captures Investigator Safety Assessment Diabetic Ketoacidosis"
+    "@value" : "Captures Investigator Safety Assessment"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
+    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessment"
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.Investigator Safety Assessment Diabetic Ketoacidosis"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#recordsInvestigatorSafetyAssessmentHypoglycemia",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "A study visit captures investigator safety assessments for hypoglycemia, regarding continuation of therapy."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Captures Investigator Safety Assessment Hypoglycemia"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentHypoglycemia"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Study Visit.captures.Investigator Safety Assessment Hypoglycemia"
+    "@value" : "Study Visit.captures.Investigator Safety Assessment"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsLongActingInsulinDosageMetrics",
@@ -21860,6 +22128,26 @@
     "@value" : "Study Visit.generates.Long-Acting Insulin Dosage Metrics"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#recordsMedicalConditionOccurrenceAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links the reporting study visit to the medical condition occurrence assessment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Medical Condition Occurrence Assessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#MedicalConditionOccurrenceAssessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.records.Medical Condition Occurrence Assessment"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#recordsMedicalEvent",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -21880,6 +22168,26 @@
     "@value" : "Study Visit.records.Medical Event"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#recordsMedicationChangeAssessment",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Links the reporting study visit to the medication change assessment."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#StudyVisit"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Records Medication Change Assessment"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://www.w3id.org/PeDia#MedicationChangeAssessment"
+  } ],
+  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
+    "@value" : "Study Visit.records.Medication Change Assessment"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#recordsMeterDownloadedBloodGlucoseTestingMetrics",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
@@ -21898,26 +22206,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Study Visit.captures.Meter-Downloaded Blood Glucose Testing Metrics"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#recordsOperationalModeStatusAtTimeOfPumpModeChange",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Links the device context of a hypoglycemic event to the specific operational mode (e.g., auto vs. Manual) of the automated insulin delivery system active during the event, as captured by the autoinsdelivmode attribute."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#HypoglycemiaEventDeviceContext"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Records Operational Mode Status At Time Of Pump Mode Change"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#PumpModeChange"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Hypoglycemia Event Device Context.records operational mode status at time of.Pump Mode Change"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#recordsParticipantReportedBloodGlucoseTestingMetrics",
@@ -22851,6 +23139,30 @@
     "@value" : "Blood Glucose Meter.source_of_metrics.Meter-Downloaded Blood Glucose Testing Metrics"
   } ]
 }, {
+  "@id" : "https://www.w3id.org/PeDia#sourceParticipantId",
+  "@type" : [ "http://www.w3.org/2002/07/owl#DatatypeProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@language" : "en",
+    "@value" : "Original participant identifier assigned within the source study."
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://www.w3id.org/PeDia#Participant"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "Source Participant ID"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "http://www.w3.org/2001/XMLSchema#string"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "A participant is identified as 15 in the original study database."
+  } ],
+  "https://www.w3id.org/PeDia#sourceAttributePath" : [ {
+    "@value" : "Participant.PtID"
+  } ]
+}, {
   "@id" : "https://www.w3id.org/PeDia#sourceRelationshipPath",
   "@type" : [ "http://www.w3.org/2002/07/owl#AnnotationProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
@@ -23527,46 +23839,6 @@
   } ],
   "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
     "@value" : "Medication.treats.Medical Condition"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#triggersInvestigatorSafetyAssessmentDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "The occurrence of a diabetic ketoacidosis event triggers an investigator safety assessment to determine if it is safe for the participant to continue therapy."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEvent"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Triggers Investigator Safety Assessment Diabetic Ketoacidosis"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "Diabetic Ketoacidosis Event.triggers.Investigator Safety Assessment Diabetic Ketoacidosis"
-  } ]
-}, {
-  "@id" : "https://www.w3id.org/PeDia#triggersSafetyAssessmentForDiabeticKetoacidosis",
-  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
-  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
-    "@language" : "en",
-    "@value" : "Links the specific occurrence details of a diabetic ketoacidosis event to the investigator's professional judgment regarding the safety of continuing therapy following that event."
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://www.w3id.org/PeDia#DiabeticKetoacidosisEventOccurrenceDetails"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
-    "@language" : "en",
-    "@value" : "Triggers Safety Assessment"
-  } ],
-  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
-    "@id" : "https://www.w3id.org/PeDia#InvestigatorSafetyAssessmentDiabeticKetoacidosis"
-  } ],
-  "https://www.w3id.org/PeDia#sourceRelationshipPath" : [ {
-    "@value" : "DKA Event Occurrence Details.triggers_safety_assessment.Investigator Safety Assessment Diabetic Ketoacidosis"
   } ]
 }, {
   "@id" : "https://www.w3id.org/PeDia#undergoesClinicalMeasurement",

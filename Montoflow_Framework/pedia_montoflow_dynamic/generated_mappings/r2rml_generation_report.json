@@ -1,0 +1,2179 @@
+{
+  "mapping_counts": {
+    "PEDAP": 25,
+    "SENCE": 21
+  },
+  "combined_mapping_count": 46,
+  "distinct_views": 36,
+  "sql_bindings_checked": 46,
+  "mappings": [
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/Participant_metadata",
+      "view": "participants",
+      "sql": "SELECT subject_uri, rdf__type FROM montoflow.participants WHERE dataset = 'PEDAP'",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "rdf__type",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "metadata": "Participant worksheet",
+          "expected_class": "https://www.w3id.org/PeDia#Participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/basal_participant_rows",
+      "view": "basal_participant_rows",
+      "sql": "SELECT subject_uri, participantId, sourceParticipantId FROM montoflow.basal_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBASALRATECHG')",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "participantId",
+          "predicate": "https://www.w3id.org/PeDia#participantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "sourceParticipantId",
+          "predicate": "https://www.w3id.org/PeDia#sourceParticipantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "canonical_table": "BasalRateChange",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandembasalratechg_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "canonical_table": "BasalRateChange",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandembasalratechg_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/basal_pump_specifications",
+      "view": "basal_pump_specifications",
+      "sql": "SELECT subject_uri, insulinPumpDeviceType FROM montoflow.basal_pump_specifications WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBASALRATECHG')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#InsulinPumpDeviceSpecification",
+      "properties": [
+        {
+          "column": "insulinPumpDeviceType",
+          "predicate": "https://www.w3id.org/PeDia#insulinPumpDeviceType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "canonical_table": "BasalRateChange",
+          "entity": "Insulin Pump Device Specification",
+          "reference_view": "pedia_v_e_pedap_pedaptandembasalratechg_insulin_pump_device_specification",
+          "reference_column": "p00",
+          "column": "insulinPumpDeviceType",
+          "rule_path": "Insulin Pump Device Specification.DeviceType"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/basal_rate_changes",
+      "view": "basal_rate_changes",
+      "sql": "SELECT subject_uri, basalRateChangeDateTime, basalRateValue FROM montoflow.basal_rate_changes WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBASALRATECHG')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#BasalRateChange",
+      "properties": [
+        {
+          "column": "basalRateChangeDateTime",
+          "predicate": "https://www.w3id.org/PeDia#basalRateChangeDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "basalRateValue",
+          "predicate": "https://www.w3id.org/PeDia#basalRateValue",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "canonical_table": "BasalRateChange",
+          "entity": "Basal Rate Change",
+          "reference_view": "pedia_v_e_pedap_pedaptandembasalratechg_basal_rate_change",
+          "reference_column": "p00",
+          "column": "basalRateChangeDateTime",
+          "rule_path": "Basal Rate Change.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "canonical_table": "BasalRateChange",
+          "entity": "Basal Rate Change",
+          "reference_view": "pedia_v_e_pedap_pedaptandembasalratechg_basal_rate_change",
+          "reference_column": "p01",
+          "column": "basalRateValue",
+          "rule_path": "Basal Rate Change.BasalRate"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/bolus_deliveries",
+      "view": "bolus_deliveries",
+      "sql": "SELECT subject_uri, hasInsulinBolusType, insulinBolusAmount, insulinBolusCarbAmount, insulinBolusDateTime, insulinBolusDeviceType, insulinBolusDuration, insulinBolusExtendedPortion, insulinBolusId FROM montoflow.bolus_deliveries WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBolusDelivered')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#InsulinBolusDelivery",
+      "properties": [
+        {
+          "column": "hasInsulinBolusType",
+          "predicate": "https://www.w3id.org/PeDia#hasInsulinBolusType",
+          "datatype": null,
+          "term_type": "IRI"
+        },
+        {
+          "column": "insulinBolusAmount",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusAmount",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusCarbAmount",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusCarbAmount",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusDateTime",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusDeviceType",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusDeviceType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusDuration",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusDuration",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusExtendedPortion",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusExtendedPortion",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "insulinBolusId",
+          "predicate": "https://www.w3id.org/PeDia#insulinBolusId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p00",
+          "column": "insulinBolusId",
+          "rule_path": "Insulin Bolus Delivery.BolusID"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p01",
+          "column": "insulinBolusDateTime",
+          "rule_path": "Insulin Bolus Delivery.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p02",
+          "column": "insulinBolusAmount",
+          "rule_path": "Insulin Bolus Delivery.BolusAmount"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p03",
+          "column": "insulinBolusCarbAmount",
+          "rule_path": "Insulin Bolus Delivery.CarbAmount"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p04",
+          "column": "hasInsulinBolusType",
+          "rule_path": "Insulin Bolus Delivery.BolusType"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p05",
+          "column": "insulinBolusDuration",
+          "rule_path": "Insulin Bolus Delivery.Duration"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p06",
+          "column": "insulinBolusExtendedPortion",
+          "rule_path": "Insulin Bolus Delivery.ExtendedBolusPortion"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Bolus Delivery",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "reference_column": "p07",
+          "column": "insulinBolusDeviceType",
+          "rule_path": "Insulin Bolus Delivery.DeviceType"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/bolus_participant_rows",
+      "view": "bolus_participant_rows",
+      "sql": "SELECT subject_uri, participantId, sourceParticipantId FROM montoflow.bolus_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBolusDelivered')",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "participantId",
+          "predicate": "https://www.w3id.org/PeDia#participantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "sourceParticipantId",
+          "predicate": "https://www.w3id.org/PeDia#sourceParticipantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/bolus_pump_specifications",
+      "view": "bolus_pump_specifications",
+      "sql": "SELECT subject_uri, insulinPumpDeviceType FROM montoflow.bolus_pump_specifications WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBolusDelivered')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#InsulinPumpDeviceSpecification",
+      "properties": [
+        {
+          "column": "insulinPumpDeviceType",
+          "predicate": "https://www.w3id.org/PeDia#insulinPumpDeviceType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "canonical_table": "BolusDelivery",
+          "entity": "Insulin Pump Device Specification",
+          "reference_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_pump_device_specification",
+          "reference_column": "p00",
+          "column": "insulinPumpDeviceType",
+          "rule_path": "Insulin Pump Device Specification.DeviceType"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_calibration_events",
+      "view": "cgm_calibration_events",
+      "sql": "SELECT subject_uri, cgmCalibrationDateTime, cgmCalibrationIsCalibration, cgmCalibrationValue FROM montoflow.cgm_calibration_events WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCalibration', 'PEDAPOtherCGM')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#CGMCalibrationEvent",
+      "properties": [
+        {
+          "column": "cgmCalibrationDateTime",
+          "predicate": "https://www.w3id.org/PeDia#cgmCalibrationDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmCalibrationIsCalibration",
+          "predicate": "https://www.w3id.org/PeDia#cgmCalibrationIsCalibration",
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmCalibrationValue",
+          "predicate": "https://www.w3id.org/PeDia#cgmCalibrationValue",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_cgm_calibration_event",
+          "reference_column": "p00",
+          "column": "cgmCalibrationDateTime",
+          "rule_path": "CGM Calibration Event.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_cgm_calibration_event",
+          "reference_column": "p01",
+          "column": "cgmCalibrationValue",
+          "rule_path": "CGM Calibration Event.CalibrationValue"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_calibration_event",
+          "reference_column": "p00",
+          "column": "cgmCalibrationIsCalibration",
+          "rule_path": "CGM Calibration Event.IsCalibration"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_calibration_event",
+          "reference_column": "p01",
+          "column": "cgmCalibrationDateTime",
+          "rule_path": "CGM Calibration Event.DeviceDtTm"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_measurements",
+      "view": "cgm_measurements",
+      "sql": "SELECT subject_uri, cgmDateTime, cgmEventSubType, cgmGlucoseComparator, cgmGlucoseThreshold, cgmGlucoseValue, cgmHighLowIndicator, cgmTransmitterTime FROM montoflow.cgm_measurements WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#CGMMeasurement",
+      "properties": [
+        {
+          "column": "cgmDateTime",
+          "predicate": "https://www.w3id.org/PeDia#cgmDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmEventSubType",
+          "predicate": "https://www.w3id.org/PeDia#cgmEventSubType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseComparator",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseComparator",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseThreshold",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseThreshold",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseValue",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseValue",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmHighLowIndicator",
+          "predicate": "https://www.w3id.org/PeDia#cgmHighLowIndicator",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmTransmitterTime",
+          "predicate": "https://www.w3id.org/PeDia#cgmTransmitterTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmEventSubType",
+          "rule_path": "CGM Glucose Value Reading.EventSubType"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p04",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "reference_column": "p05",
+          "column": "cgmTransmitterTime",
+          "rule_path": "CGM Glucose Value Reading.TransmitterTime"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmHighLowIndicator",
+          "rule_path": "CGM Glucose Value Reading.HighLowIndicator"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "reference_column": "p04",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_participant_rows",
+      "view": "cgm_participant_rows",
+      "sql": "SELECT subject_uri, participantId, sourceParticipantId FROM montoflow.cgm_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPDexcomClarityCalibration', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "participantId",
+          "predicate": "https://www.w3id.org/PeDia#participantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "sourceParticipantId",
+          "predicate": "https://www.w3id.org/PeDia#sourceParticipantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_source_systems",
+      "view": "cgm_source_systems",
+      "sql": "SELECT subject_uri, dataSourceDeviceId, dataSourceSystemName FROM montoflow.cgm_source_systems WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPDexcomClarityCalibration', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#DataSourceSystem",
+      "properties": [
+        {
+          "column": "dataSourceDeviceId",
+          "predicate": "https://www.w3id.org/PeDia#dataSourceDeviceId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "dataSourceSystemName",
+          "predicate": "https://www.w3id.org/PeDia#dataSourceSystemName",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_data_source_system",
+          "reference_column": "p01",
+          "column": "dataSourceDeviceId",
+          "rule_path": "Data Source System.SourceDeviceID"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        },
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_data_source_system",
+          "reference_column": "p01",
+          "column": "dataSourceDeviceId",
+          "rule_path": "Data Source System.SourceDeviceID"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedapothercgm_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/mode_changes",
+      "view": "mode_changes",
+      "sql": "SELECT subject_uri, hasPumpCurrentMode, hasPumpPreviousMode, pumpModeChangeDateTime FROM montoflow.mode_changes WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemUSERMODECHANGE')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#PumpModeChange",
+      "properties": [
+        {
+          "column": "hasPumpCurrentMode",
+          "predicate": "https://www.w3id.org/PeDia#hasPumpCurrentMode",
+          "datatype": null,
+          "term_type": "IRI"
+        },
+        {
+          "column": "hasPumpPreviousMode",
+          "predicate": "https://www.w3id.org/PeDia#hasPumpPreviousMode",
+          "datatype": null,
+          "term_type": "IRI"
+        },
+        {
+          "column": "pumpModeChangeDateTime",
+          "predicate": "https://www.w3id.org/PeDia#pumpModeChangeDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Pump Mode Change",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_pump_mode_change",
+          "reference_column": "p00",
+          "column": "pumpModeChangeDateTime",
+          "rule_path": "Pump Mode Change.DeviceDtTm"
+        },
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Pump Mode Change",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_pump_mode_change",
+          "reference_column": "p01",
+          "column": "hasPumpCurrentMode",
+          "rule_path": "Pump Mode Change.CurrentMode"
+        },
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Pump Mode Change",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_pump_mode_change",
+          "reference_column": "p02",
+          "column": "hasPumpPreviousMode",
+          "rule_path": "Pump Mode Change.PreviousMode"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/mode_participant_rows",
+      "view": "mode_participant_rows",
+      "sql": "SELECT subject_uri, participantId, sourceParticipantId FROM montoflow.mode_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemUSERMODECHANGE')",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "participantId",
+          "predicate": "https://www.w3id.org/PeDia#participantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "sourceParticipantId",
+          "predicate": "https://www.w3id.org/PeDia#sourceParticipantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/mode_pump_specifications",
+      "view": "mode_pump_specifications",
+      "sql": "SELECT subject_uri, insulinPumpDeviceType FROM montoflow.mode_pump_specifications WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemUSERMODECHANGE')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#InsulinPumpDeviceSpecification",
+      "properties": [
+        {
+          "column": "insulinPumpDeviceType",
+          "predicate": "https://www.w3id.org/PeDia#insulinPumpDeviceType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "canonical_table": "UserModeChange",
+          "entity": "Insulin Pump Device Specification",
+          "reference_view": "pedia_v_e_pedap_pedaptandemusermodechange_insulin_pump_device_specification",
+          "reference_column": "p00",
+          "column": "insulinPumpDeviceType",
+          "rule_path": "Insulin Pump Device Specification.DeviceType"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/basal_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "view": "basal_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.basal_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBASALRATECHG')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#describesUsageHistoryOfParticipantForInsulinPump",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "reference_view": "pedia_v_r_pedap_pedaptandembasalratechg_insulin_pump_device_specification_https_www_w3id_org__6f407938",
+          "source_entity": "Insulin Pump Device Specification",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandembasalratechg_insulin_pump_device_specification",
+          "target_view": "pedia_v_e_pedap_pedaptandembasalratechg_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/basal_rel_isadministeredtoparticipant_rate_changes_participant_rows",
+      "view": "basal_rel_isadministeredtoparticipant_rate_changes_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.basal_rel_isadministeredtoparticipant_rate_changes_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBASALRATECHG')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isAdministeredToParticipant",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBASALRATECHG",
+          "reference_view": "pedia_v_r_pedap_pedaptandembasalratechg_basal_rate_change_https_www_w3id_org_pedia_isadminist_3205b3aa",
+          "source_entity": "Basal Rate Change",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandembasalratechg_basal_rate_change",
+          "target_view": "pedia_v_e_pedap_pedaptandembasalratechg_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/bolus_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "view": "bolus_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.bolus_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBolusDelivered')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#describesUsageHistoryOfParticipantForInsulinPump",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "reference_view": "pedia_v_r_pedap_pedaptandembolusdelivered_insulin_pump_device_specification_https_www_w3id_or_3a110ebf",
+          "source_entity": "Insulin Pump Device Specification",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_pump_device_specification",
+          "target_view": "pedia_v_e_pedap_pedaptandembolusdelivered_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/bolus_rel_isadministeredtoparticipant_deliveries_participant_rows",
+      "view": "bolus_rel_isadministeredtoparticipant_deliveries_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.bolus_rel_isadministeredtoparticipant_deliveries_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemBolusDelivered')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isAdministeredToParticipant",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemBolusDelivered",
+          "reference_view": "pedia_v_r_pedap_pedaptandembolusdelivered_insulin_bolus_delivery_https_www_w3id_org_pedia_isa_82d50137",
+          "source_entity": "Insulin Bolus Delivery",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandembolusdelivered_insulin_bolus_delivery",
+          "target_view": "pedia_v_e_pedap_pedaptandembolusdelivered_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows",
+      "view": "cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "reference_view": "pedia_v_r_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isas_130dbd6d",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_participant"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "reference_view": "pedia_v_r_pedap_pedapothercgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isassociated_dce6ba19",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapothercgm_participant"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "reference_view": "pedia_v_r_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading_https_www_w3id_org_pedia_isas_6109c702",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows",
+      "view": "cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCalibration', 'PEDAPOtherCGM')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isCalibrationRecordedForParticipant",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCalibration",
+          "reference_view": "pedia_v_r_pedap_pedapdexcomclaritycalibration_cgm_calibration_event_https_www_w3id_org_pedia__89dd3081",
+          "source_entity": "CGM Calibration Event",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_cgm_calibration_event",
+          "target_view": "pedia_v_e_pedap_pedapdexcomclaritycalibration_participant"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "reference_view": "pedia_v_r_pedap_pedapothercgm_cgm_calibration_event_https_www_w3id_org_pedia_iscalibrationrec_2a13cf54",
+          "source_entity": "CGM Calibration Event",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapothercgm_cgm_calibration_event",
+          "target_view": "pedia_v_e_pedap_pedapothercgm_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows",
+      "view": "cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isObtainedFromParticipantForGlucose",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "reference_view": "pedia_v_r_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isob_5903dc89",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_participant"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "reference_view": "pedia_v_r_pedap_pedapothercgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isobtainedfr_33ef0a3d",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapothercgm_participant"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "reference_view": "pedia_v_r_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading_https_www_w3id_org_pedia_isob_b36525a0",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems",
+      "view": "cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "reference_view": "pedia_v_r_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_orig_ecf1a8e3",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_data_source_system"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "reference_view": "pedia_v_r_pedap_pedapothercgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_originatesfr_75baedb1",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedapothercgm_data_source_system"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "reference_view": "pedia_v_r_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading_https_www_w3id_org_pedia_orig_9f4c589f",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_data_source_system"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements",
+      "view": "cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPDexcomClarityCGM', 'PEDAPOtherCGM', 'PEDAPTandemCGMDATAGXB')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#undergoesClinicalMeasurement",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPDexcomClarityCGM",
+          "reference_view": "pedia_v_r_pedap_pedapdexcomclaritycgm_participant_https_www_w3id_org_pedia_undergoesclinicalm_5c375ce1",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_participant",
+          "target_view": "pedia_v_e_pedap_pedapdexcomclaritycgm_cgm_glucose_value_reading"
+        },
+        {
+          "source_table": "PEDAPOtherCGM",
+          "reference_view": "pedia_v_r_pedap_pedapothercgm_participant_https_www_w3id_org_pedia_undergoesclinicalmeasureme_1ce59b04",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_pedap_pedapothercgm_participant",
+          "target_view": "pedia_v_e_pedap_pedapothercgm_cgm_glucose_value_reading"
+        },
+        {
+          "source_table": "PEDAPTandemCGMDATAGXB",
+          "reference_view": "pedia_v_r_pedap_pedaptandemcgmdatagxb_participant_https_www_w3id_org_pedia_undergoesclinicalm_da171cae",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_participant",
+          "target_view": "pedia_v_e_pedap_pedaptandemcgmdatagxb_cgm_glucose_value_reading"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/mode_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "view": "mode_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.mode_rel_describesusagehistoryofparticipantforinsulinpump_pump_specifications_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemUSERMODECHANGE')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#describesUsageHistoryOfParticipantForInsulinPump",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "reference_view": "pedia_v_r_pedap_pedaptandemusermodechange_insulin_pump_device_specification_https_www_w3id_or_9dd2ceee",
+          "source_entity": "Insulin Pump Device Specification",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandemusermodechange_insulin_pump_device_specification",
+          "target_view": "pedia_v_e_pedap_pedaptandemusermodechange_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "PEDAP",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/PEDAP/mode_rel_performedbyparticipantforpumpmode_changes_participant_rows",
+      "view": "mode_rel_performedbyparticipantforpumpmode_changes_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.mode_rel_performedbyparticipantforpumpmode_changes_participant_rows WHERE dataset = 'PEDAP' AND source_table IN ('PEDAPTandemUSERMODECHANGE')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#performedByParticipantForPumpMode",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "PEDAPTandemUSERMODECHANGE",
+          "reference_view": "pedia_v_r_pedap_pedaptandemusermodechange_pump_mode_change_https_www_w3id_org_pedia_performed_66febfed",
+          "source_entity": "Pump Mode Change",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_pedap_pedaptandemusermodechange_pump_mode_change",
+          "target_view": "pedia_v_e_pedap_pedaptandemusermodechange_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/Participant_metadata",
+      "view": "participants",
+      "sql": "SELECT subject_uri, rdf__type FROM montoflow.participants WHERE dataset = 'SENCE'",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "rdf__type",
+          "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "metadata": "Participant worksheet",
+          "expected_class": "https://www.w3id.org/PeDia#Participant"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_calibration_events",
+      "view": "cgm_calibration_events",
+      "sql": "SELECT subject_uri, cgmCalibrationDateTime, cgmCalibrationRecordType FROM montoflow.cgm_calibration_events WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#CGMCalibrationEvent",
+      "properties": [
+        {
+          "column": "cgmCalibrationDateTime",
+          "predicate": "https://www.w3id.org/PeDia#cgmCalibrationDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmCalibrationRecordType",
+          "predicate": "https://www.w3id.org/PeDia#cgmCalibrationRecordType",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_calibration_event",
+          "reference_column": "p00",
+          "column": "cgmCalibrationRecordType",
+          "rule_path": "CGM Calibration Event.RecordType"
+        },
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Calibration Event",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_calibration_event",
+          "reference_column": "p01",
+          "column": "cgmCalibrationDateTime",
+          "rule_path": "CGM Calibration Event.DeviceDtTm"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_device_uploads",
+      "view": "cgm_device_uploads",
+      "sql": "SELECT subject_uri, deviceDataUploadId FROM montoflow.cgm_device_uploads WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#DeviceDataUpload",
+      "properties": [
+        {
+          "column": "deviceDataUploadId",
+          "predicate": "https://www.w3id.org/PeDia#deviceDataUploadId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Device Data Upload",
+          "reference_view": "pedia_v_e_sence_devicecgm_device_data_upload",
+          "reference_column": "p00",
+          "column": "deviceDataUploadId",
+          "rule_path": "Device Data Upload.ParentNDeviceUploadsID"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_measurements",
+      "view": "cgm_measurements",
+      "sql": "SELECT subject_uri, cgmDateTime, cgmGlucoseComparator, cgmGlucoseThreshold, cgmGlucoseValue, cgmNightFlag FROM montoflow.cgm_measurements WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#CGMMeasurement",
+      "properties": [
+        {
+          "column": "cgmDateTime",
+          "predicate": "https://www.w3id.org/PeDia#cgmDateTime",
+          "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseComparator",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseComparator",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseThreshold",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseThreshold",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmGlucoseValue",
+          "predicate": "https://www.w3id.org/PeDia#cgmGlucoseValue",
+          "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+          "term_type": "Literal"
+        },
+        {
+          "column": "cgmNightFlag",
+          "predicate": "https://www.w3id.org/PeDia#cgmNightFlag",
+          "datatype": "http://www.w3.org/2001/XMLSchema#boolean",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "reference_column": "p04",
+          "column": "cgmNightFlag",
+          "rule_path": "CGM Glucose Value Reading.nightFlg"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "reference_column": "p00",
+          "column": "cgmGlucoseValue",
+          "rule_path": "CGM Glucose Value Reading.GlucoseValue"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "reference_column": "p01",
+          "column": "cgmGlucoseThreshold",
+          "rule_path": "CGM Glucose Value Reading.GlucoseThreshold"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "reference_column": "p02",
+          "column": "cgmGlucoseComparator",
+          "rule_path": "CGM Glucose Value Reading.GlucoseComparator"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "reference_column": "p03",
+          "column": "cgmDateTime",
+          "rule_path": "CGM Glucose Value Reading.DeviceDtTm"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "CGM Glucose Value Reading",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "reference_column": "p04",
+          "column": "cgmNightFlag",
+          "rule_path": "CGM Glucose Value Reading.nightFlg"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_participant_rows",
+      "view": "cgm_participant_rows",
+      "sql": "SELECT subject_uri, participantId, sourceParticipantId FROM montoflow.cgm_participant_rows WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "participantId",
+          "predicate": "https://www.w3id.org/PeDia#participantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        },
+        {
+          "column": "sourceParticipantId",
+          "predicate": "https://www.w3id.org/PeDia#sourceParticipantId",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_devicecgm_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_devicecgm_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_participant",
+          "reference_column": "p00",
+          "column": "sourceParticipantId",
+          "rule_path": "Participant.PtID"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Participant",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_participant",
+          "reference_column": "p01",
+          "column": "participantId",
+          "rule_path": "Participant.IntegratedParticipantId"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_source_systems",
+      "view": "cgm_source_systems",
+      "sql": "SELECT subject_uri, dataSourceSystemName FROM montoflow.cgm_source_systems WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#DataSourceSystem",
+      "properties": [
+        {
+          "column": "dataSourceSystemName",
+          "predicate": "https://www.w3id.org/PeDia#dataSourceSystemName",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_sence_devicecgm_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Data Source System",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_data_source_system",
+          "reference_column": "p00",
+          "column": "dataSourceSystemName",
+          "rule_path": "Data Source System.Data_Source_System"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_study_periods",
+      "view": "cgm_study_periods",
+      "sql": "SELECT subject_uri, hasStudyPeriodCategory, studyPhase FROM montoflow.cgm_study_periods WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#StudyPeriod",
+      "properties": [
+        {
+          "column": "hasStudyPeriodCategory",
+          "predicate": "https://www.w3id.org/PeDia#hasStudyPeriodCategory",
+          "datatype": null,
+          "term_type": "IRI"
+        },
+        {
+          "column": "studyPhase",
+          "predicate": "https://www.w3id.org/PeDia#studyPhase",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Study Period",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_study_period",
+          "reference_column": "p00",
+          "column": "studyPhase",
+          "rule_path": "Study Period.Study_Phase"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Study Period",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_study_period",
+          "reference_column": "p00",
+          "column": "hasStudyPeriodCategory",
+          "rule_path": "Study Period.period"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Study Period",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_study_period",
+          "reference_column": "p01",
+          "column": "studyPhase",
+          "rule_path": "Study Period.Study_Phase"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_study_visits",
+      "view": "cgm_study_visits",
+      "sql": "SELECT subject_uri, studyVisitName FROM montoflow.cgm_study_visits WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#StudyVisit",
+      "properties": [
+        {
+          "column": "studyVisitName",
+          "predicate": "https://www.w3id.org/PeDia#studyVisitName",
+          "datatype": "http://www.w3.org/2001/XMLSchema#string",
+          "term_type": "Literal"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Study Visit",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_study_visit",
+          "reference_column": "p00",
+          "column": "studyVisitName",
+          "rule_path": "Study Visit.Visit"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Study Visit",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_study_visit",
+          "reference_column": "p00",
+          "column": "studyVisitName",
+          "rule_path": "Study Visit.Visit"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_treatment_arms",
+      "view": "cgm_treatment_arms",
+      "sql": "SELECT subject_uri, hasTreatmentArmCategory FROM montoflow.cgm_treatment_arms WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "subject_uri",
+      "class_iri": "https://www.w3id.org/PeDia#TreatmentArm",
+      "properties": [
+        {
+          "column": "hasTreatmentArmCategory",
+          "predicate": "https://www.w3id.org/PeDia#hasTreatmentArmCategory",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "canonical_table": "CGM_Readings",
+          "entity": "Treatment Arm",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_ext_treatment_arm",
+          "reference_column": "p00",
+          "column": "hasTreatmentArmCategory",
+          "rule_path": "Treatment Arm.TrtGroup"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "canonical_table": "CGM_Readings",
+          "entity": "Treatment Arm",
+          "reference_view": "pedia_v_e_sence_cgmanalysis_rct_treatment_arm",
+          "reference_column": "p00",
+          "column": "hasTreatmentArmCategory",
+          "rule_path": "Treatment Arm.TrtGroup"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_belongstotreatmentarmforcgm_measurements_treatment_arms",
+      "view": "cgm_rel_belongstotreatmentarmforcgm_measurements_treatment_arms",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_belongstotreatmentarmforcgm_measurements_treatment_arms WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#belongsToTreatmentArmForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_belongstot_918d886e",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Treatment Arm",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_treatment_arm"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_belongstot_1da0c4f8",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Treatment Arm",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_treatment_arm"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_definesanalysiscontextforcgmmeasurement_treatment_arms_measurements",
+      "view": "cgm_rel_definesanalysiscontextforcgmmeasurement_treatment_arms_measurements",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_definesanalysiscontextforcgmmeasurement_treatment_arms_measurements WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#definesAnalysisContextForCGMMeasurement",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_treatment_arm_https_www_w3id_org_pedia_definesanalysiscontext_fc9f0308",
+          "source_entity": "Treatment Arm",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_treatment_arm",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_treatment_arm_https_www_w3id_org_pedia_definesanalysiscontext_058aad05",
+          "source_entity": "Treatment Arm",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_treatment_arm",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows",
+      "view": "cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isassociatedwithparticipantforcgm_measurements_participant_rows WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isAssociatedWithParticipantForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isassociatedwith_47f7e4db",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_devicecgm_participant"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_isassociat_a556c62a",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_participant"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_isassociat_71534f0f",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_isassociatedwithtreatmentarm_study_periods_treatment_arms",
+      "view": "cgm_rel_isassociatedwithtreatmentarm_study_periods_treatment_arms",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isassociatedwithtreatmentarm_study_periods_treatment_arms WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isAssociatedWithTreatmentArm",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_study_period_https_www_w3id_org_pedia_isassociatedwithtreatme_91f86cdf",
+          "source_entity": "Study Period",
+          "target_entity": "Treatment Arm",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_study_period",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_treatment_arm"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_study_period_https_www_w3id_org_pedia_isassociatedwithtreatme_af41c31c",
+          "source_entity": "Study Period",
+          "target_entity": "Treatment Arm",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_study_period",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_treatment_arm"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows",
+      "view": "cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_iscalibrationrecordedforparticipant_calibration_events_participant_rows WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isCalibrationRecordedForParticipant",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_cgm_calibration_event_https_www_w3id_org_pedia_iscalibrationrecorde_9595a120",
+          "source_entity": "CGM Calibration Event",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_devicecgm_cgm_calibration_event",
+          "target_view": "pedia_v_e_sence_devicecgm_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows",
+      "view": "cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isobtainedfromparticipantforglucose_measurements_participant_rows WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isObtainedFromParticipantForGlucose",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_isobtainedfrompa_743ab25c",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_devicecgm_participant"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_isobtained_038a59a7",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_participant"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_isobtained_c697d35f",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Participant",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_participant"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_ispartofdevicedatauploadforcgm_measurements_device_uploads",
+      "view": "cgm_rel_ispartofdevicedatauploadforcgm_measurements_device_uploads",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_ispartofdevicedatauploadforcgm_measurements_device_uploads WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isPartOfDeviceDataUploadForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_ispartofdeviceda_a4bcb857",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Device Data Upload",
+          "source_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_devicecgm_device_data_upload"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_isrecordedinstudyperiodforcgm_measurements_study_periods",
+      "view": "cgm_rel_isrecordedinstudyperiodforcgm_measurements_study_periods",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_isrecordedinstudyperiodforcgm_measurements_study_periods WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#isRecordedInStudyPeriodForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_isrecorded_6fbb509a",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Study Period",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_study_period"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_isrecorded_869f6294",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Study Period",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_study_period"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_occursduringvisitforcgm_measurements_study_visits",
+      "view": "cgm_rel_occursduringvisitforcgm_measurements_study_visits",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_occursduringvisitforcgm_measurements_study_visits WHERE dataset = 'SENCE' AND source_table IN ('cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#occursDuringVisitForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_occursduri_a78385bd",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Study Visit",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_study_visit"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_occursduri_040eac64",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Study Visit",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_study_visit"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems",
+      "view": "cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_originatesfromdatasourcesystemforcgm_measurements_source_systems WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#originatesFromDataSourceSystemForCGM",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_cgm_glucose_value_reading_https_www_w3id_org_pedia_originatesfromda_e2369f1b",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_devicecgm_data_source_system"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_cgm_glucose_value_reading_https_www_w3id_org_pedia_originates_48a7c418",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_data_source_system"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_cgm_glucose_value_reading_https_www_w3id_org_pedia_originates_b0de3a15",
+          "source_entity": "CGM Glucose Value Reading",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_data_source_system"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_originatesfromsystem_device_uploads_source_systems",
+      "view": "cgm_rel_originatesfromsystem_device_uploads_source_systems",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_originatesfromsystem_device_uploads_source_systems WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#originatesFromSystem",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_device_data_upload_https_www_w3id_org_pedia_originatesfromsystem_da_5c128df2",
+          "source_entity": "Device Data Upload",
+          "target_entity": "Data Source System",
+          "source_view": "pedia_v_e_sence_devicecgm_device_data_upload",
+          "target_view": "pedia_v_e_sence_devicecgm_data_source_system"
+        }
+      ]
+    },
+    {
+      "dataset": "SENCE",
+      "mapping": "https://www.w3id.org/PeDia/mapping/montoflow/SENCE/cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements",
+      "view": "cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements",
+      "sql": "SELECT source_uri, target_uri FROM montoflow.cgm_rel_undergoesclinicalmeasurement_participant_rows_measurements WHERE dataset = 'SENCE' AND source_table IN ('DeviceCGM', 'cgmAnalysis Ext', 'cgmAnalysis RCT')",
+      "subject_column": "source_uri",
+      "class_iri": null,
+      "properties": [
+        {
+          "column": "target_uri",
+          "predicate": "https://www.w3id.org/PeDia#undergoesClinicalMeasurement",
+          "datatype": null,
+          "term_type": "IRI"
+        }
+      ],
+      "sources": [
+        {
+          "source_table": "DeviceCGM",
+          "reference_view": "pedia_v_r_sence_devicecgm_participant_https_www_w3id_org_pedia_undergoesclinicalmeasurement_c_2409bcb9",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_sence_devicecgm_participant",
+          "target_view": "pedia_v_e_sence_devicecgm_cgm_glucose_value_reading"
+        },
+        {
+          "source_table": "cgmAnalysis Ext",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_ext_participant_https_www_w3id_org_pedia_undergoesclinicalmeasure_d368a9be",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_sence_cgmanalysis_ext_participant",
+          "target_view": "pedia_v_e_sence_cgmanalysis_ext_cgm_glucose_value_reading"
+        },
+        {
+          "source_table": "cgmAnalysis RCT",
+          "reference_view": "pedia_v_r_sence_cgmanalysis_rct_participant_https_www_w3id_org_pedia_undergoesclinicalmeasure_f7ad0c95",
+          "source_entity": "Participant",
+          "target_entity": "CGM Glucose Value Reading",
+          "source_view": "pedia_v_e_sence_cgmanalysis_rct_participant",
+          "target_view": "pedia_v_e_sence_cgmanalysis_rct_cgm_glucose_value_reading"
+        }
+      ]
+    }
+  ]
+}

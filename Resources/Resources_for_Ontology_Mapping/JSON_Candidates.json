@@ -1,0 +1,5097 @@
+[
+  {
+    "entity_name": "Participant",
+    "entity_definition": "An individual enrolled in a clinical study, identified by unique identifiers and demographic characteristics.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Gender",
+        "attribute_definition": "Sex of the participant",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "Race",
+        "attribute_definition": "Race",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "Ethnicity",
+        "attribute_definition": "Ethnicity",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "PtID",
+        "attribute_definition": "Participant ID",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "AdverseEvent",
+          "BasalRateChange",
+          "BlindedSensorReplacement",
+          "BolusDelivery",
+          "CGM_Readings",
+          "CGM_RunIn_Performance",
+          "CGM_Summary_Indices",
+          "CGM_Training_Provision",
+          "CGM_Verification",
+          "DeviceIssue",
+          "DeviceUploads",
+          "DiabAEDeviceProblems",
+          "DiabeticKetoacidosisEvent",
+          "FamilyBehavioralIntervention",
+          "HbA1cTest",
+          "HypoglycemiaEvent",
+          "Insulin",
+          "KetoneMeasurement",
+          "MealExerciseLog",
+          "MedicalCondition",
+          "Medication",
+          "ParticipantFinalStatus",
+          "ParticipantRoster",
+          "PhysicalExam",
+          "STASampleResult",
+          "Screening",
+          "ScreeningAndRandomization",
+          "ScreeningCompletionStatus",
+          "SocioEconomicStatus",
+          "UserModeChange",
+          "VisitClinicalData",
+          "VisitCompletionStatus",
+          "VisitInfo"
+        ]
+      },
+      {
+        "attribute_name": "IntegratedParticipantId",
+        "attribute_definition": "Unique participant identifier derived from the original participant ID and the source dataset.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent",
+          "BasalRateChange",
+          "BlindedSensorReplacement",
+          "BolusDelivery",
+          "CGM_Readings",
+          "CGM_RunIn_Performance",
+          "CGM_Summary_Indices",
+          "CGM_Training_Provision",
+          "CGM_Verification",
+          "DeviceIssue",
+          "DeviceUploads",
+          "DiabAEDeviceProblems",
+          "DiabeticKetoacidosisEvent",
+          "FamilyBehavioralIntervention",
+          "HbA1cTest",
+          "HypoglycemiaEvent",
+          "Insulin",
+          "KetoneMeasurement",
+          "MealExerciseLog",
+          "MedicalCondition",
+          "Medication",
+          "ParticipantFinalStatus",
+          "ParticipantRoster",
+          "PhysicalExam",
+          "STASampleResult",
+          "Screening",
+          "ScreeningAndRandomization",
+          "ScreeningCompletionStatus",
+          "SocioEconomicStatus",
+          "UserModeChange",
+          "VisitClinicalData",
+          "VisitCompletionStatus",
+          "VisitInfo"
+        ],
+        "source_attributes": [
+          "PtID"
+        ]
+      },
+      {
+        "attribute_name": "AgeAsOfEnrollDt",
+        "attribute_definition": "The age of the participant at the time of enrollment or consent.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      },
+      {
+        "attribute_name": "PtCurrMed",
+        "attribute_definition": "Is subject currently taking any medication",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "PreExistMedCond",
+        "attribute_definition": "Does subject have any pre-existing medical conditions other than T1D",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Visit",
+    "entity_definition": "A scheduled interaction between a participant and the study team, occurring at specific times during the trial protocol.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Visit",
+        "attribute_definition": "The specific visit or time point in the study protocol during which the sample was collected or analyzed.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "BlindedSensorReplacement",
+          "CGM_RunIn_Performance",
+          "CGM_Training_Provision",
+          "CGM_Verification",
+          "DeviceUploads",
+          "DiabAEDeviceProblems",
+          "FamilyBehavioralIntervention",
+          "HbA1cTest",
+          "PhysicalExam",
+          "STASampleResult",
+          "VisitClinicalData",
+          "VisitCompletionStatus",
+          "VisitInfo",
+          "CGM_Readings",
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "Visit",
+          "visit"
+        ]
+      },
+      {
+        "attribute_name": "ParentLoginVisitID",
+        "attribute_definition": "Unique ID for the Visit",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "AdverseEvent",
+          "BlindedSensorReplacement",
+          "CGM_RunIn_Performance",
+          "CGM_Training_Provision",
+          "CGM_Verification",
+          "DeviceIssue",
+          "DiabAEDeviceProblems",
+          "DiabeticKetoacidosisEvent",
+          "FamilyBehavioralIntervention",
+          "HbA1cTest",
+          "HypoglycemiaEvent",
+          "Insulin",
+          "MealExerciseLog",
+          "MedicalCondition",
+          "Medication",
+          "ParticipantFinalStatus",
+          "PhysicalExam",
+          "Screening",
+          "ScreeningAndRandomization",
+          "ScreeningCompletionStatus",
+          "SocioEconomicStatus",
+          "VisitClinicalData",
+          "VisitCompletionStatus",
+          "VisitInfo"
+        ]
+      },
+      {
+        "attribute_name": "VisitType",
+        "attribute_definition": "The mode of interaction for the visit, such as in-person or telemedicine.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "VisitDt",
+        "attribute_definition": "The date on which the visit occurred.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "VisitInfo"
+        ]
+      },
+      {
+        "attribute_name": "VisitVirtual",
+        "attribute_definition": "A numeric indicator specifying whether the visit was conducted virtually, such as via phone or internet.",
+        "candidate_turtle_type": "xsd:float",
+        "source_entities": [
+          "VisitInfo"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Device",
+    "entity_definition": "Physical hardware used for monitoring or treating medical conditions, including sensors, pumps, and meters.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Continuous Glucose Monitor Sensor",
+    "entity_definition": "A wearable device that measures interstitial glucose levels continuously over a period of time.",
+    "broader_entity": "Medical Device",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Pump",
+    "entity_definition": "A medical device that delivers insulin to a patient with diabetes, capable of basal rate adjustments and bolus deliveries.",
+    "broader_entity": "Medical Device",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Blood Glucose Meter",
+    "entity_definition": "A handheld device used to measure blood glucose levels via fingerstick samples.",
+    "broader_entity": "Medical Device",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Ketone Meter",
+    "entity_definition": "A device used to measure ketone levels in blood or urine.",
+    "broader_entity": "Medical Device",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "KetoneDeviceType",
+        "attribute_definition": "The specific type or model of the device used for measurement, identified as 'Precision Xtra' in this context.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "KetoneMeasurement"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Clinical Measurement",
+    "entity_definition": "A quantitative observation of a physiological parameter or health indicator obtained from a participant.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Glucose Measurement",
+    "entity_definition": "A specific measurement of blood or interstitial glucose concentration at a point in time.",
+    "broader_entity": "Clinical Measurement",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Continuous Glucose Monitor Measurement",
+    "entity_definition": "A discrete data point representing glucose concentration derived from a continuous glucose monitoring sensor at a specific timestamp.",
+    "broader_entity": "Glucose Measurement",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Fingerstick Glucose Measurement",
+    "entity_definition": "A discrete blood glucose measurement obtained via blood sampling using a glucometer.",
+    "broader_entity": "Glucose Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "GlucMeterRes",
+        "attribute_definition": "Glucose result",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "PhysicalExam",
+          "VisitClinicalData",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "FingStkBG",
+          "GlucMeterRes",
+          "GlucLevel"
+        ]
+      },
+      {
+        "attribute_name": "GlucMeterResUnits",
+        "attribute_definition": "Glucose result units",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "PhysicalExam",
+          "VisitClinicalData",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "FingStkBGUnits",
+          "GlucMeterResUnits",
+          "GlucLevelUnits"
+        ]
+      },
+      {
+        "attribute_name": "GlucMeterResUnk",
+        "attribute_definition": "Unknown: Glucose result",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "PhysicalExam",
+          "VisitClinicalData",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "FingStkBGUnk",
+          "GlucMeterResUnk",
+          "GlucLevelUnk"
+        ]
+      },
+      {
+        "attribute_name": "CalibrationValue",
+        "attribute_definition": "Glucose value, in mg/dL, announced to the CGM for calibration, typically derived from a fingerstick blood glucose meter.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Ketone Measurement",
+    "entity_definition": "A specific measurement of ketone concentration in blood or urine.",
+    "broader_entity": "Clinical Measurement",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Blood Ketone Measurement",
+    "entity_definition": "A measurement of ketone bodies in blood.",
+    "broader_entity": "Ketone Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "Datetime of ketone measurement",
+        "candidate_turtle_type": "xsd:dateTime",
+        "source_entities": [
+          "KetoneMeasurement"
+        ]
+      },
+      {
+        "attribute_name": "Ketone",
+        "attribute_definition": "Blood ketone value, in mmol/L",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "KetoneMeasurement"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Serum Ketone Measurement",
+    "entity_definition": "A measurement of ketone bodies in serum.",
+    "broader_entity": "Ketone Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "KetoneSerum",
+        "attribute_definition": "Ketone result from serum/blood sample.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      },
+      {
+        "attribute_name": "KetoneSerumUnits",
+        "attribute_definition": "Units for the serum ketone result (e.g., mg/dL, mmol/L).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      },
+      {
+        "attribute_name": "KetoneResUnk",
+        "attribute_definition": "Indicates if the ketone result is unknown.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Urine Ketone Measurement",
+    "entity_definition": "A measurement of ketone bodies in urine.",
+    "broader_entity": "Ketone Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "KetoneUrine",
+        "attribute_definition": "Ketone result from urine sample (e.g., Negative, Small, Large).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "HbA1c Measurement",
+    "entity_definition": "A laboratory measurement indicating average blood glucose levels over the preceding 2-3 months.",
+    "broader_entity": "Laboratory Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "HbA1cTestDt",
+        "attribute_definition": "Date of HbA1c test.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "HbA1cTestDtApprox",
+        "attribute_definition": "Indicates if the HbA1c test date is approximate.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "HbA1cTestSource",
+        "attribute_definition": "Source of the HbA1c result.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "TestSourceContext",
+        "attribute_definition": "Laboratory context of the HbA1c measurement, derived from the source table when explicitly identified.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HbA1cTest"
+        ]
+      },
+      {
+        "attribute_name": "HbA1cTestMeth",
+        "attribute_definition": "The method used to perform the HbA1c testing, e.g., Afinion point of care, DCA point of care, or Lab.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HbA1cTest"
+        ]
+      },
+      {
+        "attribute_name": "HbA1cTestRes",
+        "attribute_definition": "HbA1c result percentage.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Laboratory Measurement",
+    "entity_definition": "The outcome of an analysis performed on a biological sample collected from a participant.",
+    "broader_entity": "Clinical Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DrawDt",
+        "attribute_definition": "The date on which the blood sample was drawn for laboratory analysis.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "HbA1cTest"
+        ]
+      },
+      {
+        "attribute_name": "AnalysisDt",
+        "attribute_definition": "The date on which the laboratory analysis was performed.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "ResultName",
+        "attribute_definition": "The name or identifier of the specific laboratory test result (e.g., GLYHB for HbA1c).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "STAResultStatus",
+        "attribute_definition": "The status of the laboratory result, indicating whether it is complete, canceled, or in another state.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "Units",
+        "attribute_definition": "The unit of measurement for the laboratory result value (e.g., %).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "Value",
+        "attribute_definition": "The numeric value of the laboratory test result.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "CollectionDt",
+        "attribute_definition": "The date on which the biological sample was collected from the participant.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      },
+      {
+        "attribute_name": "STASampleFastStatus",
+        "attribute_definition": "An indicator of the fasting status of the participant at the time of sample collection.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "STASampleResult"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Vital Sign",
+    "entity_definition": "Basic physiological measurements such as blood pressure, heart rate, or temperature.",
+    "broader_entity": "Clinical Measurement",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Anthropometric Measurement",
+    "entity_definition": "A physical body measurement, such as height, weight, or waist circumference.",
+    "broader_entity": "Clinical Measurement",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "CGM Summary Metric",
+    "entity_definition": "An aggregated statistical measure derived from continuous glucose monitoring data over a specific period, such as time in range or coefficient of variation.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "time",
+        "attribute_definition": "Time of day segment for which metrics are aggregated, e.g., 'Overall', 'Nighttime', 'Daytime'.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "gluMean",
+        "attribute_definition": "Mean glucose concentration in mg/dL.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "gluHours",
+        "attribute_definition": "Total hours of CGM data used to calculate the metrics.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "gluCV",
+        "attribute_definition": "Coefficient of variation of glucose levels, expressed as a percentage.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "gluInRangeChg",
+        "attribute_definition": "Change in percent time spent in range 70-180 mg/dL from baseline to follow-up.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "glucose_range_percentage",
+        "attribute_definition": "The percentage of time spent within a specific glucose concentration range or threshold.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluInRange",
+          "gluBelow70",
+          "gluBelow54",
+          "gluAbove180",
+          "gluAbove250",
+          "gluAbove300",
+          "gluBelow60"
+        ]
+      },
+      {
+        "attribute_name": "range_threshold_definition",
+        "attribute_definition": "The specific glucose concentration threshold or range definition associated with the percentage metric (e.g., '70-180 mg/dL' for in range, '<54 mg/dL').",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluInRange",
+          "gluBelow70",
+          "gluBelow54",
+          "gluAbove180",
+          "gluAbove250",
+          "gluAbove300",
+          "gluBelow60"
+        ]
+      },
+      {
+        "attribute_name": "glycemic_index_metric",
+        "attribute_definition": "A calculated index representing glycemic variability or risk, such as High Blood Glucose Index (HBGI) or Low Blood Glucose Index (LBGI).",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluHBGI",
+          "gluLBGI"
+        ]
+      },
+      {
+        "attribute_name": "index_type",
+        "attribute_definition": "The specific type of glycemic index metric (e.g., 'High Blood Glucose Index', 'Low Blood Glucose Index').",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluHBGI",
+          "gluLBGI"
+        ]
+      },
+      {
+        "attribute_name": "glycemic_event_rate",
+        "attribute_definition": "The frequency of specific glycemic events (hypoglycemic or hyperglycemic) per week.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluHypo54Rate",
+          "gluHyperRate"
+        ]
+      },
+      {
+        "attribute_name": "event_type",
+        "attribute_definition": "The classification of the glycemic event (e.g., 'Hypoglycemic', 'Hyperglycemic').",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluHypo54Rate",
+          "gluHyperRate"
+        ]
+      },
+      {
+        "attribute_name": "area_metric_value",
+        "attribute_definition": "The calculated area relative to a specific glucose threshold curve (Area Over Curve or Area Under Curve).",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluAOC70",
+          "gluAUC180"
+        ]
+      },
+      {
+        "attribute_name": "area_metric_type",
+        "attribute_definition": "The type of area calculation and its reference threshold (e.g., 'Area Over Curve relative to 70 mg/dL', 'Area Under Curve relative to 180 mg/dL').",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Summary_Indices"
+        ],
+        "source_attributes": [
+          "gluAOC70",
+          "gluAUC180"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Condition",
+    "entity_definition": "A diagnosed disease, disorder, or health state affecting a participant.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedicalCondition",
+        "attribute_definition": "The specific medical condition diagnosed or reported for the participant.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent",
+          "MedicalCondition",
+          "Medication"
+        ],
+        "source_attributes": [
+          "MedicalCondition",
+          "MedicalCondition1",
+          "MedicalCondition2"
+        ]
+      },
+      {
+        "attribute_name": "MedCondPreStart",
+        "attribute_definition": "Indicates whether the medical condition was present prior to study enrollment.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "MedCondPreStartCat",
+        "attribute_definition": "The approximate duration of the medical condition prior to enrollment, if it was present before the study started.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "MedCondStatus",
+        "attribute_definition": "The current status of the medical condition, such as complete recovery, ongoing, or recovered with sequelae.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "Pre-existing Condition Identifier",
+        "attribute_definition": "An identifier or flag for a pre-existing medical condition, distinguished by its sequence number.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "PreExist1",
+          "PreExist2"
+        ]
+      },
+      {
+        "attribute_name": "MedCondDiagDateValue",
+        "attribute_definition": "The specific temporal value of the diagnosis date, which may be a full date, year, or month depending on available precision.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ],
+        "source_attributes": [
+          "MedCondDiagDt",
+          "MedCondDiagMonth",
+          "MedCondDiagYear"
+        ]
+      },
+      {
+        "attribute_name": "MedCondDiagDateQualifier",
+        "attribute_definition": "A qualifier indicating the precision or certainty of the diagnosis date, such as whether it is approximate or unknown.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ],
+        "source_attributes": [
+          "MedCondDiagDtApprox",
+          "MedCondDiagDtUnk"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medication",
+    "entity_definition": "A substance used for the diagnosis, cure, mitigation, treatment, or prevention of disease.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DrugName",
+        "attribute_definition": "The name of the medication administered to the participant.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedInd",
+        "attribute_definition": "The indication for the medication use (e.g., New, Prevention, Prior to enrollment).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "ReportingNotRequiredType",
+        "attribute_definition": "The type of clinical reporting form on which the condition associated with the medication is not required to be reported.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+            "Medication"
+        ],
+        "source_attributes": [
+            "AdvEventNotReqd",
+            "MedCondNotReqd",
+            "PreExistCondNotReqd"
+        ]
+      },
+      {
+        "attribute_name": "ReportedAdverseEventName",
+        "attribute_definition": "The name of an adverse event referenced in a medication record; a textual reference does not independently establish the identity of the corresponding event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "AdvEvent1",
+          "AdvEvent2"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Diabetes",
+    "entity_definition": "A chronic metabolic disease characterized by high blood glucose levels.",
+    "broader_entity": "Medical Condition",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Therapy Regimen",
+    "entity_definition": "The specific plan and history of insulin administration for a participant, including types, frequencies, and dosages.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Adverse Event Device Context",
+    "entity_definition": "Information regarding device-related and non-device-related contributing factors and automated insulin delivery system status at the time of an adverse event.",
+    "broader_entity": "Adverse Event Instance Record",
+    "conceptual_attributes": [
+        {
+          "attribute_name": "AutoInsDelivMode",
+          "attribute_definition": "Operating mode of the automated insulin delivery system at the time of the event.",
+          "candidate_turtle_type": "xsd:string",
+          "source_entities": [
+            "HypoglycemiaEvent",
+            "DiabeticKetoacidosisEvent"
+          ]
+        },
+        {
+          "attribute_name": "AutoInsDelivWear",
+          "attribute_definition": "Indicates whether the participant was wearing an automated insulin delivery system at the time of the event.",
+          "candidate_turtle_type": "xsd:boolean",
+          "source_entities": [
+            "HypoglycemiaEvent",
+            "DiabeticKetoacidosisEvent"
+          ]
+        },
+        {
+          "attribute_name": "EventCauseFactorType",
+          "attribute_definition": "The category of the factor contributing to the event, distinguishing between study device-related and non-study factors.",
+          "candidate_turtle_type": "xsd:string",
+          "source_entities": [
+            "HypoglycemiaEvent",
+            "DiabeticKetoacidosisEvent"
+          ],
+          "source_attributes": [
+            "EventCauseNonStdy",
+            "EventCauseStdyDev"
+          ]
+        },
+        {
+        "attribute_name": "SensorWear",
+        "attribute_definition": "Indicates if the participant was wearing a CGM sensor at the time of the event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Adverse Event",
+    "entity_definition": "Any unfavorable and unintended sign, symptom, or disease associated with a participant's participation in the study or underlying condition.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ParentLoginIDAdvEvent",
+        "attribute_definition": "Adverse Event",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "DeviceIssue",
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "AdvEvent",
+        "attribute_definition": "The adverse event reported for the subject visit (e.g., Cellulitis, Pneumonia).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "AdverseEventType",
+        "attribute_definition": "Type of adverse event, specifically indicating if it is an ocular event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEIntensity",
+        "attribute_definition": "Maximum intensity or severity of the adverse event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEMedProd",
+        "attribute_definition": "Indicator if concomitant medical products and therapy were used, excluding treatment of the event itself.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AENotedStdyVisExam",
+        "attribute_definition": "Indicator if the adverse event was an abnormality identified during a study visit exam.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEOthRelHx",
+        "attribute_definition": "Indicator if there is other relevant history, including preexisting medical conditions.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEOutcome",
+        "attribute_definition": "The outcome of the adverse event, such as recovery or ongoing status.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEPrEnroll",
+        "attribute_definition": "Indicator if the adverse event is a worsening of a pre-existing condition present prior to study entry.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelLabData",
+        "attribute_definition": "Indicator if relevant tests or laboratory data are associated with the adverse event.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEMedsList",
+        "attribute_definition": "List of medications taken by the participant, if applicable.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AENCILevel",
+        "attribute_definition": "Level of severity based on National Cancer Institute criteria.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Hypoglycemic Event",
+    "entity_definition": "An episode of abnormally low blood glucose levels requiring intervention or causing symptoms.",
+    "broader_entity": "Adverse Event",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "HypoEventOutcome",
+        "attribute_definition": "Outcome",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HypoLossCons",
+        "attribute_definition": "Loss of consciousness",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HypoSeizure",
+        "attribute_definition": "Seizure",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Diabetic Ketoacidosis Event",
+    "entity_definition": "A serious complication of diabetes characterized by high blood sugar, ketones in the urine or blood, and acidic blood.",
+    "broader_entity": "Adverse Event",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DKAMetCriteria",
+        "attribute_definition": "Assessment of whether the event met study criteria for DKA (e.g., Definitely, Probably, No, Cant deter).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Diabetic Ketoacidosis Event History",
+    "entity_definition": "A record describing the historical occurrence, frequency and recency of diabetic ketoacidosis events over specified time periods.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DKASinceLastVis",
+        "attribute_definition": "Indicates whether a definite or probable Diabetic Ketoacidosis (DKA) reportable hyperglycemia or DKA event occurred since the last contact.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "DiabAEDeviceProblems"
+        ]
+      },
+      {
+        "attribute_name": "DKAEventCount",
+        "attribute_definition": "The estimated number of definite or probable Diabetic Ketoacidosis (DKA) events within a specified time period.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "DKANumEverB",
+          "DKANumLast12Months",
+          "DKALast12MonthsB"
+        ]
+      },
+      {
+        "attribute_name": "DKAEventTimeframe",
+        "attribute_definition": "The specific time period or temporal scope associated with the DKA event count or occurrence (e.g., 'ever', 'last 12 months').",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "DKANumEverB",
+          "DKANumLast12Months",
+          "DKALast12MonthsB"
+        ]
+      },
+      {
+        "attribute_name": "DKAMostRecentEventDate",
+        "attribute_definition": "The estimated date or time when the most recent definite or probable DKA event occurred.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "DKAMostRecent",
+          "DKAMostRecentB"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Issue",
+    "entity_definition": "A malfunction, deficiency, or problem related to a medical device used by the participant.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DevIssueEffect",
+        "attribute_definition": "Describes the effect of the device issue on study treatment or device usage, such as discontinuation or modification.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueFrequency",
+        "attribute_definition": "Describes the frequency of the device issue occurrence, such as continuous, intermittent, or single event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueLocation",
+        "attribute_definition": "Indicates the location where the device issue occurred, such as clinic or home.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueOnsetDt",
+        "attribute_definition": "The date when the device problem first occurred or was identified.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueReplacedDt",
+        "attribute_definition": "The date when a replaced or modified device was first used by the participant.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueType",
+        "attribute_definition": "Categorizes the type of device issue, such as malfunction, user error, or skin reaction.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "CRFFuncClass",
+        "attribute_definition": "Code for the CRF functional classification of the device issue, such as component failure or user error.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Behavioral Intervention",
+    "entity_definition": "An action taken by healthcare providers or participants to manage health, including training and behavioral therapy.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "CGM Training Session",
+    "entity_definition": "Educational instruction provided to a participant or caregiver on the use of continuous glucose monitoring technology.",
+    "broader_entity": "Behavioral Intervention",
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Device Data Upload",
+    "entity_definition": "The transfer of data from a medical device to a study system or computer for analysis.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ParentNDeviceUploadsID",
+        "attribute_definition": "RecID from NDeviceUploads",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "data_source_type",
+        "attribute_definition": "The type of source from which the data was derived, specifically indicating a CGM file download event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceUploads"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Delivery Event",
+    "entity_definition": "A specific instance of insulin administration, including bolus doses or basal rate adjustments.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Bolus Delivery",
+    "entity_definition": "A specific event where an insulin pump delivers a dose of rapid-acting insulin to cover meals or correct high blood sugar.",
+    "broader_entity": "Insulin Delivery Event",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "BolusID",
+        "attribute_definition": "Bolus event ID logged on pump",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "Datetime of completion of bolus insulin delivery by pump",
+        "candidate_turtle_type": "xsd:dateTime",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "BolusAmount",
+        "attribute_definition": "Size of completed bolus, in U of insulin",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "CarbAmount",
+        "attribute_definition": "Grams of carbohydrate announced to pump in association with bolus event",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "BolusType",
+        "attribute_definition": "Type of bolus",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "Duration",
+        "attribute_definition": "For Extended bolus events, requested bolus duration in minutes",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "ExtendedBolusPortion",
+        "attribute_definition": "For Extended bolus events, flag differentiating the immediate “Now” portion of the bolus (if any) from the extended portion (“Later”)",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      },
+      {
+        "attribute_name": "DeviceType",
+        "attribute_definition": "Type of device used for the delivery, e.g., Tandem t:slim X2 Insulin Pump with Control-IQ technology",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "BolusDelivery"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Basal Rate Change",
+    "entity_definition": "An adjustment in the continuous background insulin delivery rate programmed into an insulin pump.",
+    "broader_entity": "Insulin Delivery Event",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "Datetime of change in basal insulin delivery rate",
+        "candidate_turtle_type": "xsd:dateTime",
+        "source_entities": [
+          "BasalRateChange"
+        ]
+      },
+      {
+        "attribute_name": "BasalRate",
+        "attribute_definition": "Basal insulin delivery rate, in U/hr",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "BasalRateChange"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Pump Mode Change",
+    "entity_definition": "A switch between different operational modes on an insulin pump, such as active vs. inactive or specific therapy algorithms.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "Datetime of User mode change",
+        "candidate_turtle_type": "xsd:dateTime",
+        "source_entities": [
+          "UserModeChange"
+        ]
+      },
+      {
+        "attribute_name": "CurrentMode",
+        "attribute_definition": "User mode that the user is activating",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "UserModeChange"
+        ]
+      },
+      {
+        "attribute_name": "PreviousMode",
+        "attribute_definition": "User mode that was active prior to the user’s current mode change",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "UserModeChange"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Lifestyle Log",
+    "entity_definition": "A record of daily activities related to diet and physical activity.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "SessionType",
+        "attribute_definition": "The type of session logged, indicating whether it is a meal bolus, full meal with exercise, or exercise only.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MealExerciseLog"
+        ]
+      },
+      {
+        "attribute_name": "SessionDt",
+        "attribute_definition": "The date on which the meal or exercise session occurred.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "MealExerciseLog"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Meal Log Entry",
+    "entity_definition": "A record of a meal consumed by a participant, including timing and carbohydrate content.",
+    "broader_entity": "Lifestyle Log",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MealCarbs",
+        "attribute_definition": "The amount of carbohydrates in grams consumed during the meal.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "MealExerciseLog"
+        ]
+      },
+      {
+        "attribute_name": "MealCarbsUnknown",
+        "attribute_definition": "A boolean indicator specifying whether the carbohydrate content of the meal is unknown.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "MealExerciseLog"
+        ]
+      },
+      {
+        "attribute_name": "MealStartTime",
+        "attribute_definition": "The specific point in time when a meal began, represented by its hour, minute, and AM/PM indicator components.",
+        "candidate_turtle_type": "xsd:time",
+        "source_entities": [
+          "MealExerciseLog"
+        ],
+        "source_attributes": [
+          "MealStartHr",
+          "MealStartMin",
+          "MealStartAMPM"
+        ]
+      },
+      {
+        "attribute_name": "MealEndTime",
+        "attribute_definition": "The specific point in time when a meal concluded.",
+        "candidate_turtle_type": "xsd:time",
+        "source_entities": [
+          "MealExerciseLog"
+        ],
+        "source_attributes": [
+          "MealEndHr",
+          "MealEndMin",
+          "MealEndAMPM"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Exercise Log Entry",
+    "entity_definition": "A record of physical activity performed by a participant, including timing and duration.",
+    "broader_entity": "Lifestyle Log",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ExerciseStartTime",
+        "attribute_definition": "The specific clock time at which a physical exercise session began, represented as a composite value including hour, minute, and AM/PM components.",
+        "candidate_turtle_type": "xsd:time",
+        "source_entities": [
+          "MealExerciseLog"
+        ],
+        "source_attributes": [
+          "ExerciseStartHr",
+          "ExerciseStartMin",
+          "ExerciseStartAMPM"
+        ]
+      },
+      {
+        "attribute_name": "ExerciseEndTime",
+        "attribute_definition": "The specific clock time at which a physical exercise session ended.",
+        "candidate_turtle_type": "xsd:time",
+        "source_entities": [
+          "MealExerciseLog"
+        ],
+        "source_attributes": [
+          "ExerciseEndHr",
+          "ExerciseEndMin",
+          "ExerciseEndAMPM"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Screening Assessment",
+    "entity_definition": "The evaluation process to determine if a potential participant meets the eligibility criteria for study enrollment.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "EligCritMet",
+        "attribute_definition": "Eligibility criteria has been met by the participant",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Screening",
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "ExclCritAbsent",
+        "attribute_definition": "Exclusion criteria is absent for the participant",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "NoExclEventOccur",
+        "attribute_definition": "Indicates if exclusion criteria is absent for the participant.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "EnrollDt",
+        "attribute_definition": "The date of enrollment or consent, marking the successful completion of screening and entry into the study.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      },
+      {
+        "attribute_name": "StudyPhase",
+        "attribute_definition": "The phase of the study at which the final status was recorded (e.g., Pre-Randomization, Post-Randomization).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ]
+      },
+      {
+        "attribute_name": "ParticipantStatus",
+        "attribute_definition": "The current status of the participant in the protocol, indicating whether they are active, completed, or dropped out.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Randomization Event",
+    "entity_definition": "The assignment of an eligible participant to a specific treatment group or arm of the study.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "RandDt",
+        "attribute_definition": "The date on which the participant was randomized into a treatment group.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Withdrawal",
+    "entity_definition": "The termination of a participant's involvement in the study before its natural conclusion, including reasons and status.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeathDt",
+        "attribute_definition": "Date of death for the participant.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ]
+      },
+      {
+        "attribute_name": "NoOngoingAE",
+        "attribute_definition": "Affirmation that there are no ongoing adverse events at the time of final status determination.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ]
+      },
+      {
+        "attribute_name": "WithdrawDt",
+        "attribute_definition": "Date of withdrawal from the study.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Socioeconomic Status",
+    "entity_definition": "Information regarding a participant's income, education level, and insurance coverage.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AnnualIncome",
+        "attribute_definition": "The annual income bracket of the participant.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "SocioEconomicStatus"
+        ]
+      },
+      {
+        "attribute_name": "EducationLevel",
+        "attribute_definition": "The highest level of education completed by the participant.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "SocioEconomicStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Treatment Arm",
+    "entity_definition": "A specific group or condition within a clinical trial to which participants are assigned, such as control or experimental groups.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "TrtGroup",
+        "attribute_definition": "Treatment Group assignment, such as BGM or CGM + FBI.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings",
+          "CGM_Summary_Indices",
+          "ParticipantRoster"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Period",
+    "entity_definition": "A defined interval within the study protocol, such as baseline or follow-up, used to group measurements for comparison.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "period",
+        "attribute_definition": "Study period identifier, e.g., 'Baseline', 'Follow-up'.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings",
+          "CGM_Summary_Indices"
+        ]
+      },
+      {
+        "attribute_name": "Study_Phase",
+        "attribute_definition": "The phase of the study, e.g., 'RCT', 'Extension'.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings",
+          "CGM_Summary_Indices"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Login Session",
+    "entity_definition": "An administrative record representing a participant's login or session event within the study system, linking visits to participants and tracking data entry sessions.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ParentLoginID",
+        "attribute_definition": "RecID in tblLogin / RecID from tblLogIn",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "AdverseEvent",
+          "CGM_RunIn_Performance",
+          "CGM_Training_Provision",
+          "CGM_Verification",
+          "DeviceIssue",
+          "DiabAEDeviceProblems",
+          "DiabeticKetoacidosisEvent",
+          "HbA1cTest",
+          "HypoglycemiaEvent",
+          "Insulin",
+          "MealExerciseLog",
+          "MedicalCondition",
+          "Medication",
+          "ParticipantFinalStatus",
+          "PhysicalExam",
+          "Screening",
+          "ScreeningCompletionStatus",
+          "SocioEconomicStatus",
+          "VisitClinicalData",
+          "VisitInfo"
+      ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Instrument Completion",
+    "entity_definition": "A record indicating whether specific questionnaires or data collection instruments (e.g., cost assessment, caregiver surveys) were completed during a study visit.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Data Entry Provenance",
+    "entity_definition": "Metadata describing the source and method of data entry for a specific visit record, including whether data was transcribed from external sources like EMRs or charts.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DataTransSourceLocHbA1c",
+        "attribute_definition": "The categorical source type for local HbA1c data transmission, such as CRF worksheet, EMR, Test/Lab result, or Verbal report.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ScreeningCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "DataSourceType",
+        "attribute_definition": "Type of source record from which the data originated, as specified by source-table context.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "MealExerciseLog"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Data Source System",
+    "entity_definition": "The software platform, device interface, or file origin from which clinical data records are extracted or downloaded.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Data_Source_System",
+        "attribute_definition": "The system or device from which the data was downloaded, e.g., CGM file download, Dexcom G6 CGM device system.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "SourceDeviceID",
+        "attribute_definition": "Device/app that captured CGM reading from transmitter",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Monitor Review",
+    "entity_definition": "A record of assessments, decisions, and administrative actions taken by the Medical Monitor regarding adverse events or other study data.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MMHospDiscRptObtained",
+        "attribute_definition": "Indicator of whether hospital discharge reports were obtained by the Medical Monitor.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "MMInitialCmtsDt",
+        "attribute_definition": "Date when initial comments were entered by the Medical Monitor.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Clinical Coordinator Note",
+    "entity_definition": "A narrative description or annotation provided by the Clinical Coordinator regarding an adverse event or study occurrence.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AECCNarrative",
+        "attribute_definition": "Clinical Coordinator description of the site's event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AECCNarrativeDt",
+        "attribute_definition": "Date when the Clinical Coordinator description was last reviewed.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Protocol Assessment",
+    "entity_definition": "An evaluation or determination made during a study visit regarding participant compliance, eligibility for next phases, or protocol adherence.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Blood Glucose Monitoring Metrics",
+    "entity_definition": "Aggregated statistics and frequency indicators regarding blood glucose testing methods, including participant-reported tests and meter downloads.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "CGM Usage and Configuration",
+    "entity_definition": "Attributes describing the specific usage patterns, device insertion events, and configuration settings of Continuous Glucose Monitors (CGM) during the study.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMUseLast1MonthUnk",
+        "attribute_definition": "Indicates if number of days of CGM use in past month is unknown.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "BlindSensIns",
+        "attribute_definition": "A boolean indicator specifying whether a blinded sensor was inserted at the visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "BlindedSensorReplacement"
+        ]
+      },
+      {
+        "attribute_name": "CGMUsageMetric",
+        "attribute_definition": "A quantitative or qualitative measure of Continuous Glucose Monitor (CGM) usage, including frequency, duration, or status.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening",
+          "CGM_Training_Provision"
+        ],
+        "source_attributes": [
+          "SensUseDays",
+          "CGMUseStat",
+          "CGMUseDur",
+          "CGMUseLast1Month"
+        ]
+      },
+      {
+        "attribute_name": "UsageMetricType",
+        "attribute_definition": "The specific type of CGM usage metric being reported, such as average weekly days, last month status, duration of use, last month days count, or unknown indicator for last month days.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening",
+          "CGM_Training_Provision"
+        ],
+        "source_attributes": [
+          "SensUseDays",
+          "CGMUseStat",
+          "CGMUseDur",
+          "CGMUseLast1Month"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Serious Adverse Event Criteria",
+    "entity_definition": "A set of indicators and associated details defining whether an adverse event meets the regulatory criteria for being classified as a serious adverse event (SAE), including specific outcomes such as death, hospitalization, disability, or congenital anomaly.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AEDeathCause",
+        "attribute_definition": "The cause of death associated with the adverse event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEDeathDt",
+        "attribute_definition": "Date of death associated with the adverse event.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AESerious",
+        "attribute_definition": "Indicator if the event meets criteria for a serious adverse event.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "SAECriteriaType",
+        "attribute_definition": "The specific regulatory criterion that classifies the adverse event as serious (e.g., death, hospitalization, disability, congenital anomaly, life-threatening, other significant medical event).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "AEConAnomaly",
+          "AEDeath",
+          "AEDisability",
+          "AEHosp",
+          "AELifeThreat",
+          "AEOther",
+          "AEMedEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Causality Assessment",
+    "entity_definition": "The evaluation of the relationship between the adverse event and the study intervention, including the study drug, device, procedure, or treatment, indicating whether the event is related to these factors.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AERelStdyDrugDevice",
+        "attribute_definition": "Assessment of the relationship between the event and the study drug or device.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyDrugDeviceHighLvl",
+        "attribute_definition": "Specific category of relationship to study drug/device if possibly, probably, or definitely related.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyDrugDeviceUncertain",
+        "attribute_definition": "Indicator if it is uncertain which study drug/device is related to the event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyDrugDeviceWhich",
+        "attribute_definition": "Identification of which specific study drug or device is related to the event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyProc",
+        "attribute_definition": "Indicator if there is a reasonable possibility that the event was caused by a study procedure.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyTrt",
+        "attribute_definition": "Indicator if there is a reasonable possibility that the event was caused by a study treatment or device.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyTrtHighLvl",
+        "attribute_definition": "Specific category of relationship to study treatment if related.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyTrtUncertain",
+        "attribute_definition": "Indicator if it is uncertain which treatment or study device caused the event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AERelStdyTrtWhich",
+        "attribute_definition": "Identification of which specific study treatment or device is related to the event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Adverse Event Timeline",
+    "entity_definition": "The chronological data points associated with an adverse event, including the date of onset, notification, recovery, and any related surgical procedures.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AEOnsetDt",
+        "attribute_definition": "Date of onset or worsening of a pre-existing condition for the adverse event.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AENotifiedDt",
+        "attribute_definition": "Date when the adverse event was notified or identified.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEResDt",
+        "attribute_definition": "Date of recovery from the adverse event.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AESurgDt",
+        "attribute_definition": "Date of surgery or procedure related to the adverse event.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "OccurrenceDate",
+        "attribute_definition": "The recorded date on which the adverse event occurred.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "HypoOccurDt",
+          "DKAOccurDt"
+        ]
+      },
+      {
+        "attribute_name": "OccurrenceDateApproximate",
+        "attribute_definition": "Indicates whether the recorded occurrence date is approximate.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "HypoOccurDtApprox",
+          "DKAOccurDtApprox"
+        ]
+      },
+      {
+        "attribute_name": "OccurrenceDateUnknown",
+        "attribute_definition": "Indicates whether the occurrence date is recorded as unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "HypoglycemiaEvent",
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "HypoOccurDtUnk",
+          "DKAOccurDtUnk"
+        ]
+      },
+      {
+        "attribute_name": "ApproximateTimeOfDay",
+        "attribute_definition": "The reported approximate time of day or time interval during which the adverse event occurred.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ],
+        "source_attributes": [
+          "HypoApproxTm"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Adverse Event Management",
+    "entity_definition": "Attributes describing the clinical management of the adverse event, including treatments administered, surgeries performed, effect on study participation, and the final outcome.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "AETrt",
+        "attribute_definition": "Indicator if the patient received treatment for the adverse event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEOthTrt",
+        "attribute_definition": "Indicator if other treatment was administered for the adverse event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AESurg",
+        "attribute_definition": "Indicator if surgery or procedure was performed in relation to the adverse event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      },
+      {
+        "attribute_name": "AEEffectTrt",
+        "attribute_definition": "Effect of the adverse event on study treatment or device usage.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Height Measurement",
+    "entity_definition": "A conceptual unit representing the specific physical measurement of a person's vertical dimension, including its value, units, and availability status.",
+    "broader_entity": "Anthropometric Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Height",
+        "attribute_definition": "Height",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "HeightUnits",
+        "attribute_definition": "Height units",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "HeightUnk",
+        "attribute_definition": "Height not measured",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "HeightNotDone",
+        "attribute_definition": "Indicator that height measurement was not done.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Weight Measurement",
+    "entity_definition": "A conceptual unit representing the specific physical measurement of a person's mass, including its value, units, and availability status.",
+    "broader_entity": "Anthropometric Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Weight",
+        "attribute_definition": "Weight",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "AdverseEvent",
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "WeightUnit",
+        "attribute_definition": "The unit of measurement for the weight (e.g., kg, lbs).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent",
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "WeightUnits",
+          "WeightMeas"
+        ]
+      },
+      {
+        "attribute_name": "WeightAvailabilityStatus",
+        "attribute_definition": "An indicator representing the availability or completion status of the weight measurement (e.g., not measured, not available, not done).",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "AdverseEvent",
+          "CGM_Verification",
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "WeightUnk",
+          "WeightNotAvail",
+          "WeightNotDone"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Waist Circumference Measurement",
+    "entity_definition": "A conceptual unit representing the specific physical measurement of a person's waist circumference, including its value, units, and availability status.",
+    "broader_entity": "Anthropometric Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "WaistCirc",
+        "attribute_definition": "Waist circumference measurement.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "WaistCircNotDone",
+        "attribute_definition": "Indicator that waist circumference was not measured.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "WaistCircUnits",
+        "attribute_definition": "Units for the waist circumference measurement.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Basal Rate Schedule",
+    "entity_definition": "A structured set of insulin delivery rates defined for specific 30-minute intervals throughout a 24-hour period, representing the programmed basal profile.",
+    "broader_entity": "Insulin Pump Configuration",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "basal_rate_value",
+        "attribute_definition": "The insulin basal delivery rate value for a specific time interval.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsBasal0000",
+          "InsBasal0030",
+          "InsBasal0100",
+          "InsBasal0130",
+          "InsBasal0200",
+          "InsBasal0230",
+          "InsBasal0300",
+          "InsBasal0330",
+          "InsBasal0400",
+          "InsBasal0430",
+          "InsBasal0500",
+          "InsBasal0530",
+          "InsBasal0600",
+          "InsBasal0630",
+          "InsBasal0700",
+          "InsBasal0730",
+          "InsBasal0800",
+          "InsBasal0830",
+          "InsBasal0900",
+          "InsBasal0930",
+          "InsBasal1000",
+          "InsBasal1030",
+          "InsBasal1100",
+          "InsBasal1130",
+          "InsBasal1200",
+          "InsBasal1230",
+          "InsBasal1300",
+          "InsBasal1330",
+          "InsBasal1400",
+          "InsBasal1430",
+          "InsBasal1500",
+          "InsBasal1530",
+          "InsBasal1600",
+          "InsBasal1630",
+          "InsBasal1700",
+          "InsBasal1730",
+          "InsBasal1800",
+          "InsBasal1830",
+          "InsBasal1900",
+          "InsBasal1930",
+          "InsBasal2000",
+          "InsBasal2030",
+          "InsBasal2100",
+          "InsBasal2130",
+          "InsBasal2200",
+          "InsBasal2230",
+          "InsBasal2300",
+          "InsBasal2330"
+        ]
+      },
+      {
+        "attribute_name": "time_interval_start",
+        "attribute_definition": "The start time of the 30-minute interval for which the basal rate is defined, represented in HH:MM format.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsBasal0000",
+          "InsBasal0030",
+          "InsBasal0100",
+          "InsBasal0130",
+          "InsBasal0200",
+          "InsBasal0230",
+          "InsBasal0300",
+          "InsBasal0330",
+          "InsBasal0400",
+          "InsBasal0430",
+          "InsBasal0500",
+          "InsBasal0530",
+          "InsBasal0600",
+          "InsBasal0630",
+          "InsBasal0700",
+          "InsBasal0730",
+          "InsBasal0800",
+          "InsBasal0830",
+          "InsBasal0900",
+          "InsBasal0930",
+          "InsBasal1000",
+          "InsBasal1030",
+          "InsBasal1100",
+          "InsBasal1130",
+          "InsBasal1200",
+          "InsBasal1230",
+          "InsBasal1300",
+          "InsBasal1330",
+          "InsBasal1400",
+          "InsBasal1430",
+          "InsBasal1500",
+          "InsBasal1530",
+          "InsBasal1600",
+          "InsBasal1630",
+          "InsBasal1700",
+          "InsBasal1730",
+          "InsBasal1800",
+          "InsBasal1830",
+          "InsBasal1900",
+          "InsBasal1930",
+          "InsBasal2000",
+          "InsBasal2030",
+          "InsBasal2100",
+          "InsBasal2130",
+          "InsBasal2200",
+          "InsBasal2230",
+          "InsBasal2300",
+          "InsBasal2330"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Participant-Reported Blood Glucose Testing Metrics",
+    "entity_definition": "Statistics and indicators regarding blood glucose testing frequency and averages as self-reported by the participant, including availability flags.",
+    "broader_entity": "Blood Glucose Monitoring Metrics",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Fingerstick7DayAvgPt",
+        "attribute_definition": "Average number of fingerstick readings the participant reports having done each day over the last 7 days.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "FingerstickPtUnk",
+        "attribute_definition": "Indicator that reported average number of fingerstick readings is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "BGTestAvgNumPtRep",
+        "attribute_definition": "Average number of BG tests from participant",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "BGTestPtRepNotAvail",
+        "attribute_definition": "Average number of BG tests from participant not available",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "BGTestPtRepFreq",
+        "attribute_definition": "Frequency of participant reported blood glucose tests",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Meter-Downloaded Blood Glucose Testing Metrics",
+    "entity_definition": "Statistics and indicators regarding blood glucose testing frequency and averages derived from device downloads, including availability flags.",
+    "broader_entity": "Blood Glucose Monitoring Metrics",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "BGMAvgCksPerDay",
+        "attribute_definition": "The quantitative measure of blood glucose testing frequency derived from meter downloads, representing averages or specific counts.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "Fingerstick7DayAvg",
+        "attribute_definition": "The quantitative measure of blood glucose testing frequency derived from meter downloads, representing averages or specific counts.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "BGTestAvgNumMeter",
+        "attribute_definition": "The quantitative measure of blood glucose testing frequency derived from meter downloads, representing averages or specific counts.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "BGTestMeterFreq",
+        "attribute_definition": "The quantitative measure of blood glucose testing frequency derived from meter downloads, representing averages or specific counts.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "BGMReviewed",
+        "attribute_definition": "Indicates if BGM download was reviewed to determine average checks.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "FingerstickUnk",
+        "attribute_definition": "Indicator that average number of fingerstick readings is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "BGTestMetDatNotAvail",
+        "attribute_definition": "Average number of BG tests from meter not available",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Data Quality and Review Status",
+    "entity_definition": "Attributes describing the administrative status, completeness, and review history of the continuous glucose monitoring data file, rather than the clinical glucose metrics themselves.",
+    "broader_entity": "Data Quality Indicator",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMDataReviewed",
+        "attribute_definition": "Indicates if CGM file was downloaded and hours of data reviewed.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "CGMNumHrsData",
+        "attribute_definition": "Number of hours of CGM data available.",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Skin Reaction Details",
+    "entity_definition": "Attributes describing specific types of skin reactions (bruising, pain, redness, swelling) experienced at the CGM sensor insertion site.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "SkinReaction",
+        "attribute_definition": "Indicates whether the participant experienced a skin reaction in the area where the CGM sensor was worn.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_RunIn_Performance"
+        ]
+      },
+      {
+        "attribute_name": "SkinReactionType",
+        "attribute_definition": "The specific type of skin reaction experienced at the CGM sensor insertion site (e.g., bruising, pain, redness, swelling).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_RunIn_Performance"
+        ],
+        "source_attributes": [
+          "SkinReactionBruising",
+          "SkinReactionPain",
+          "SkinReactionRedness",
+          "SkinReactionSwelling"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Non-Study CGM Usage",
+    "entity_definition": "Attributes describing the initiation, duration, and frequency of using a non-study real-time Continuous Glucose Monitor.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InitNonStudyCGM",
+        "attribute_definition": "Indicator of whether the participant initiated using a non-study real-time CGM since randomization to the BGM group.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "NonStudyCGMNumDaysPerWk",
+        "attribute_definition": "Number of days per week the participant currently uses a non-study real-time CGM.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "NonStudyCGMStartDt",
+        "attribute_definition": "Start date of non-study real-time CGM usage.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Data Review Practices",
+    "entity_definition": "Attributes describing the frequency and context of reviewing CGM data reports, either retrospectively or during clinical visits.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMRevDurVis",
+        "attribute_definition": "Indicates whether CGM data were reviewed with the participant during the visit.",
+        "candidate_turtle_types":"xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      },
+      {
+        "attribute_name": "CGMRevFreq",
+        "attribute_definition": "The frequency with which the participant has been downloading their CGM data on the Clarity system.",
+        "candidate_turtle_types":"xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      },
+      {
+        "attribute_name": "CGMRevFreqRetro",
+        "attribute_definition": "The frequency with which the participant has been reviewing their retrospective CGM data reports (on Clarity website or phone application).",
+        "candidate_turtle_types":"xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Insulin Dosing Without Fingerstick",
+    "entity_definition": "Attributes describing the practice and frequency of using CGM data for insulin dosing decisions without confirming with blood glucose meter fingersticks.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMDoseInsNoFing",
+        "attribute_definition": "Indicates whether the participant/caregiver used the CGM for dosing insulin without BGM fingerstick confirmation in the past 30 days.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      },
+      {
+        "attribute_name": "CGMDoseInsNoFingFreq",
+        "attribute_definition": "The frequency with which the participant/caregiver used CGM for dosing insulin without BGM fingerstick confirmation in the past 7 days.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Reasons for Reduced CGM Usage",
+    "entity_definition": "Attributes indicating specific reasons why a participant used the CGM sensor less than 6 days per week on average.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "cgm_reduced_usage_reason",
+        "attribute_definition": "The specific reason cited for using the CGM sensor less than 6 days per week on average.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ],
+        "source_attributes": [
+          "SensUseAlarms",
+          "SensUseDiffOperate",
+          "SensUseForget",
+          "SensUseNoHelp",
+          "SensUseNotAccurate",
+          "SensUseOth",
+          "SensUseSecCareHes",
+          "SensUseSkinIrrit",
+          "SensUseTooBig",
+          "SensUseTooBusy",
+          "SensUseUncomf"
+        ]
+      }
+    ]
+  },
+  {
+      "entity_name": "Adverse Event Occurrence Assessment",
+      "entity_definition": "A record indicating whether another reportable adverse event or adverse device effect occurred since the last contact.",
+      "broader_entity": null,
+      "conceptual_attributes": [
+        {
+          "attribute_name": "OthAESinceLastVis",
+          "attribute_definition": "Indicates whether any other reportable adverse event or adverse device effect (ADE) occurred since the last contact.",
+          "candidate_turtle_type": "xsd:boolean",
+          "source_entities": [
+            "DiabAEDeviceProblems"
+          ]
+        }
+      ]
+    },
+    {
+      "entity_name": "Medical Condition Occurrence Assessment",
+      "entity_definition": "A record indicating whether a previously unreported medical condition not meeting the definition of a reportable adverse event was reported since the last contact.",
+      "broader_entity": null,
+      "conceptual_attributes": [
+        {
+          "attribute_name": "MedCondSinceLastVis",
+          "attribute_definition": "Indicates whether the participant reported a new medical condition that does not meet the definition of a reportable adverse event and has not previously been recorded on the Medical Conditions Form.",
+          "candidate_turtle_type": "xsd:boolean",
+          "source_entities": [
+            "DiabAEDeviceProblems"
+          ]
+        }
+      ]
+    },
+  {
+    "entity_name": "CGM Calibration Event",
+    "entity_definition": "A specific type of continuous glucose monitor record that represents a calibration event rather than a standard glucose measurement, identified by flags and record types indicating its nature as a calibration.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "RecordType",
+        "attribute_definition": "Type of data record, distinguishing between CGM readings and Calibration events.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "IsCalibration",
+        "attribute_definition": "Boolean flag indicating if the record represents a calibration event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "The device date and time recorded for a confirmed CGM calibration event.",
+        "candidate_turtle_types": "xsd:dateTime",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+
+        "attribute_name": "CalibrationValue",
+        "attribute_definition": "The glucose value, in mg/dL, announced to the continuous glucose monitor for calibration. The value alone does not establish how the reference glucose was measured.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medication Change Assessment",
+    "entity_definition": "A record indicating whether new medications or changes to existing medications were reported within the relevant reporting period.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedSinceLastVis",
+        "attribute_definition": "Indicates whether the participant reported any changes or new medications since the last contact.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "DiabAEDeviceProblems"
+        ]
+      },
+      {
+        "attribute_name": "MedChanges",
+        "attribute_definition": "Indication of whether there have been changes in medications not previously recorded on the Medications Form.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Issue Occurrence Assessment",
+    "entity_definition": "A record indicating whether reportable problems associated with study devices occurred since the last contact.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DevProbSinceLastVis",
+        "attribute_definition": "Indicates whether the participant reported having any reportable device problems while using a study device since the last contact.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "DiabAEDeviceProblems"
+        ]
+      }
+    ]
+  },
+  {
+      "entity_name": "Device Data Upload Assessment",
+      "entity_definition": "A record describing device data transmission, upload or download status, the last reported upload date, or related transmission metrics.",
+      "broader_entity": null,
+      "conceptual_attributes": [
+        {
+          "attribute_name": "DataTrans",
+          "attribute_definition": "Indicates whether data transmission from devices occurred.",
+          "candidate_turtle_type": "xsd:boolean",
+          "source_entities": [
+            "ScreeningCompletionStatus",
+            "VisitCompletionStatus"
+          ]
+        },
+        {
+          "attribute_name": "CGMUploaded",
+          "attribute_definition": "Indicates if the participant’s CGM data was uploaded by the participant at home for clinician review.",
+          "candidate_turtle_type": "xsd:boolean",
+          "source_entities": [
+            "CGM_Verification",
+            "VisitClinicalData"
+          ]
+        },
+        {
+          "attribute_name": "CGMUploadedDt",
+          "attribute_definition": "The date the participant last uploaded data, if applicable.",
+          "candidate_turtle_type": "xsd:date",
+          "source_entities": [
+            "CGM_Verification",
+            "VisitClinicalData"
+          ]
+        },
+        {
+          "attribute_name": "DLExpectedNotObtained",
+          "attribute_definition": "Details provided if an expected download was not obtained.",
+          "candidate_turtle_type": "xsd:string",
+          "source_entities": [
+            "CGM_Verification",
+            "VisitClinicalData"
+          ]
+        },
+        {
+          "attribute_name": "data_transmission_metric",
+          "attribute_definition": "A numeric measurement related to data transmission, varying by specific context or summary type.",
+          "candidate_turtle_type": "xsd:decimal",
+          "source_entities": [
+            "ScreeningCompletionStatus",
+            "VisitCompletionStatus"
+          ],
+          "source_attributes": [
+            "DataTransDisSum",
+            "DataTransLocHbA1c"
+          ]
+        },
+        {
+          "attribute_name": "data_transmission_metric_type",
+          "attribute_definition": "The specific type or context of the data transmission metric (e.g., discrete summary, local HbA1c).",
+          "candidate_turtle_type": "xsd:string",
+          "source_entities": [
+            "ScreeningCompletionStatus",
+            "VisitCompletionStatus"
+          ],
+          "source_attributes": [
+            "DataTransDisSum",
+            "DataTransLocHbA1c"
+          ]
+        }
+      ]
+    },
+  {
+    "entity_name": "CGM Glucose Value Reading",
+    "entity_definition": "The core quantitative data representing the glucose concentration measured by the sensor, including the numeric value, units, and indicators for unknown or out-of-range states.",
+    "broader_entity": "Continuous Glucose Monitor Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "SensorGlucUnits",
+        "attribute_definition": "CGM sensor glucose units",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "SensorGlucUnk",
+        "attribute_definition": "Unknown: CGM sensor glucose reading",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HighLowIndicator",
+        "attribute_definition": "Flag indicating presence of an in-range reading (0), below-range reading (2), or above-range reading (1).",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "EventSubType",
+        "attribute_definition": "Flag to indicate if CGM reading is outside of the 40-400 mg/dL range, with values such as HIGH or LOW.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "GlucoseValue",
+        "attribute_definition": "The numeric glucose concentration measured by the CGM sensor.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent",
+          "CGM_Readings"
+        ],
+        "source_attributes": [
+          "SensorGluc",
+          "CGM_Value"
+        ]
+      },
+      {
+        "attribute_name": "GlucoseThreshold",
+        "attribute_definition": "The numeric threshold encoded in an out-of-range CGM sensor glucose reading.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent",
+          "CGM_Readings"
+        ],
+        "source_attributes": [
+          "SensorGluc",
+          "CGM_Value"
+        ]
+      },
+      {
+        "attribute_name": "GlucoseComparator",
+        "attribute_definition": "The comparison operator encoded in an out-of-range CGM sensor glucose reading.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent",
+          "HypoglycemiaEvent",
+          "CGM_Readings"
+        ],
+        "source_attributes": [
+          "SensorGluc",
+          "CGM_Value"
+        ]
+      },
+      {
+        "attribute_name": "DeviceDtTm",
+        "attribute_definition": "Datetime of CGM reading as recorded by the device.",
+        "candidate_turtle_types": "xsd:dateTime",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "TransmitterTime",
+        "attribute_definition": "Timestamp of CGM reading, in seconds, with respect to activation of transmitter.",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      },
+      {
+        "attribute_name": "nightFlg",
+        "attribute_definition": "Flag for if the device time was between 12 am and 6am.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Readings"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Device Usage Status",
+    "entity_definition": "A conceptual unit representing the specific status and type of Continuous Glucose Monitor device currently utilized by a participant, including brand-specific usage indicators.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMUseDevice",
+        "attribute_definition": "Which CGM device is being used",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Screening",
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ],
+        "source_attributes": [
+          "CurrentDexcomG6User",
+          "CurrentDexcomUser",
+          "CGMUseDevice"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Transcription Source Indicators",
+    "entity_definition": "Boolean or numeric indicators specifying whether data for a visit record was transcribed from specific source types, such as CRFs, EMRs, patient charts, test results, verbal reports, or other unspecified sources.",
+    "broader_entity": "Data Entry Provenance",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "TranscriptionSourceType",
+        "attribute_definition": "The specific type of source used for transcription, such as CRF worksheet, electronic medical record (EMR), written patient chart, test/lab result, verbal information from the participant, or other unspecified sources.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ],
+        "source_attributes": [
+          "DataTransCRF",
+          "DataTransEMR",
+          "DataTransOth",
+          "DataTransPtChart",
+          "DataTransTestResult",
+          "DataTransVerbalPt"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Transmission Source Counts",
+    "entity_definition": "Numeric indicators or counts representing the volume or frequency of data transmission sourced from specific origins, including CRFs, EMRs, patient charts, test results, verbal reports, and other sources.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "TransmissionSourceType",
+        "attribute_definition": "The specific origin category of the data transmission, such as Case Report Form, Electronic Medical Record, Patient Chart, Test Result, Verbal Participant Report, or Other.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ScreeningCompletionStatus"
+        ],
+        "source_attributes": [
+          "DataTransSourceCRF",
+          "DataTransSourceEMR",
+          "DataTransSourceOth",
+          "DataTransSourcePtChart",
+          "DataTransSourceTestResult",
+          "DataTransSourceVerbalPt"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Upload Verification",
+    "entity_definition": "Attributes describing the verification status and reasons regarding the date and time settings of a Continuous Glucose Monitor (CGM) prior to data upload.",
+    "broader_entity": "Device Data Transfer Detail",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMDtTmNotVerReas",
+        "attribute_definition": "The reason why the date and time on the CGM was not verified prior to uploading the CGM receiver to Clarity.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      },
+      {
+        "attribute_name": "CGMDtTmVer",
+        "attribute_definition": "Indicates whether the date and time on the CGM were verified prior to uploading the CGM receiver to Clarity.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Download Status",
+    "entity_definition": "Attributes indicating whether specific medical devices (such as blood glucose meters, CGM receivers, ketone meters, and insulin pumps) were downloaded during a clinical visit or event.",
+    "broader_entity": "Device Data Transfer Detail",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "BGMDload",
+        "attribute_definition": "Indicator of whether the participant's home blood glucose meter was downloaded at the visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLBGMeter",
+        "attribute_definition": "Indicates if the Study blood glucose meter was downloaded.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLCGMReceiver",
+        "attribute_definition": "Indicates if the Study CGM receiver was downloaded.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLKetoneMeter",
+        "attribute_definition": "Indicates if the Study blood ketone meter was downloaded.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLNoDeviceData",
+        "attribute_definition": "Indicates if no device data was downloaded in clinic.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLPersonalPump",
+        "attribute_definition": "Indicates if the Personal pump was downloaded.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "DLStudyPump",
+        "attribute_definition": "Indicates if the Study Insulin Pump was downloaded.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "File Receipt Metadata",
+    "entity_definition": "Attributes describing the temporal and structural characteristics of the data file received, including receipt date, duration of data contained, and expectation status.",
+    "broader_entity": "Device Data Transfer Detail",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "FileDataHrs",
+        "attribute_definition": "The exact hours of data contained in the file.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "CGM_Verification"
+        ]
+      },
+      {
+        "attribute_name": "FileNotExp",
+        "attribute_definition": "Indicates if the CGM file was not expected.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification"
+        ]
+      },
+      {
+        "attribute_name": "FileRecdDt",
+        "attribute_definition": "The date the file was received.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "CGM_Verification"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Issue Adverse Event Assessment",
+    "entity_definition": "The evaluation of whether a device issue is related to, or likely to cause, an adverse event, including specific assessments for hyperglycemia, hypoglycemia, other adverse events, and classification as an Unanticipated Adverse Device Effect.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DevIssueAE",
+        "attribute_definition": "Indicates whether the device issue is related to an adverse event.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueAELikely",
+        "attribute_definition": "Describes the likelihood that the device issue could have led to an adverse event, if not directly related.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueUADE",
+        "attribute_definition": "Indicates whether the device deficiency or issue can be classified as an Unanticipated Adverse Device Effect (UADE).",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueAELikelihoodByType",
+        "attribute_definition": "The likelihood that the device issue could have led to a specific type of adverse event (hyperglycemia, hypoglycemia, or other).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ],
+        "source_attributes": [
+          "DevIssueAELikelyHyper",
+          "DevIssueAELikelyHypo",
+          "DevIssueAELikelyOth"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Issue Clinical Narrative",
+    "entity_definition": "The qualitative description and review timeline of the device issue as documented by the Clinical Coordinator.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DevIssueCCNarrative",
+        "attribute_definition": "Clinical Coordinator's description of the site's issue.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevIssueCCNarrativeDt",
+        "attribute_definition": "The date when the Clinical Coordinator's description was last reviewed.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Diabetes Diagnosis Event",
+    "entity_definition": "The specific event or instance of diagnosing diabetes, characterized by the temporal details (date and age) and their associated certainty levels.",
+    "broader_entity": "Medical Event",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DiagDt",
+        "attribute_definition": "Date of Diagnosis",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "DiagAge",
+        "attribute_definition": "Age at diagnosis",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "DiagnosisDateQualifier",
+        "attribute_definition": "A qualifier indicating the certainty or precision of the diagnosis date (e.g., approximate, unknown).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "DiagDtApprox",
+          "DiagDtUnk"
+        ]
+      },
+      {
+        "attribute_name": "DiagnosisAgeQualifier",
+        "attribute_definition": "A qualifier indicating the certainty or precision of the diagnosis age (e.g., approximate, unknown).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "DiagAgeApprox",
+          "DiagAgeUnk"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "DKA Event Clinical Consequences",
+    "entity_definition": "Attributes describing the clinical outcome, specific complications (such as cerebral edema) acassociated with a Diabetic Ketoacidosis event.",
+    "broader_entity": "Adverse Event Instance Record",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DKAOutcome",
+        "attribute_definition": "The outcome of the diabetic ketoacidosis event, such as fully recovered or other.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      },
+      {
+        "attribute_name": "CerebEdema",
+        "attribute_definition": "Indication of symptomatic cerebral edema associated with the event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Investigator Safety Assessment",
+    "entity_definition": "The investigator's professional judgment regarding the safety of continuing the assigned therapy following the Diabetic Ketoacidosis event.",
+    "broader_entity": "Adverse Event Instance Record",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Adverse Event Instance Record",
+        "attribute_definition": "Does the investigator believe that the event is unlikely to recur, and that it is safe for the participant to continue to use the assigned therapy",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+        "DiabeticKetoacidosisEvent",
+        "HypoglycemiaEvent"
+      ]
+      }
+    ]
+  },
+  {
+    "entity_name": "HbA1c Test Execution Status",
+    "entity_definition": "The administrative and procedural status of an HbA1c test, indicating whether the sample was drawn, if the test was performed or skipped, and whether results are pending or unavailable.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "HbA1cExecutionStatus",
+        "attribute_definition": "The procedural status of the HbA1c test, indicating whether the sample was drawn, if the test was performed or skipped, and whether results are pending or unavailable.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HbA1cTest",
+          "ScreeningCompletionStatus"
+        ],
+        "source_attributes": [
+          "HbA1cDrawn",
+          "HbA1cNotDone",
+          "HbA1cNotAvailable",
+          "HbA1cTestResPending"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Hypoglycemia Severity and Frequency History",
+    "entity_definition": "A record of the historical occurrence, frequency, and severity levels of hypoglycemic events, including counts of severe events, seizures, or coma episodes over specific timeframes.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "SHSinceLastVis",
+        "attribute_definition": "Indicates whether a reportable hypoglycemic event occurred since the last contact.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DiabAEDeviceProblems"
+        ]
+      },
+      {
+        "attribute_name": "SHNumEverB",
+        "attribute_definition": "Estimated number of severe hypoglycemic events ever.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "SevereHypoglycemiaEventCountLast12Months",
+        "attribute_definition": "Estimated number of severe hypoglycemic events occurring during the last 12 months.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "SHNumLast12Months",
+          "SHLast12MonthsB"
+        ]
+      },
+      {
+        "attribute_name": "SeizureComaHypoglycemiaEventCountEver",
+        "attribute_definition": "Estimated number of severe hypoglycemic events involving seizure, coma, or loss of consciousness ever.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "SHSeizComa",
+          "SHSeizComaNumB"
+        ]
+      },
+      {
+        "attribute_name": "SeizureComaHypoglycemiaEventCountLast12Months",
+        "attribute_definition": "Number of severe hypoglycemic events involving seizure, coma, or loss of consciousness occurring during the last 12 months.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "SHSeizComaLast12Months",
+          "SHSeizComaLast12MonthsB"
+        ]
+      },
+      {
+        "attribute_name": "SHMostRecent",
+        "attribute_definition": "Estimate of when most recent severe hypoglycemic event occurred.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "SHMostRecentB",
+        "attribute_definition": "Estimate of when most severe hypoglycemic event occurred.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Hypoglycemia Event Clinical Management",
+    "entity_definition": "Details regarding the clinical response to a specific hypoglycemic event, including treatment location, interventions administered, assistance required, and hospitalization duration.",
+    "broader_entity": "Adverse Event Instance Record",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "HospERTreatLoc",
+        "attribute_definition": "Where was the participant treated",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HospNumDays",
+        "attribute_definition": "If hospitalized, duration (days)",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HospNumDaysUnk",
+        "attribute_definition": "Unknown: Number of days participant was hospitalized",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "HospOrER",
+        "attribute_definition": "Was the participant hospitalized or treated in the Emergency Room",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ]
+      },
+      {
+        "attribute_name": "AssistanceType",
+        "attribute_definition": "The type of external assistance or medical intervention required during the hypoglycemic event.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ],
+        "source_attributes": [
+          "HypoAmbulance",
+          "HypoEMT",
+          "HypoReqAssist",
+          "HypoHthCareProv"
+        ]
+      },
+      {
+        "attribute_name": "ClinicalActionType",
+        "attribute_definition": "The specific clinical action or assessment performed during the event management.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "HypoglycemiaEvent"
+        ],
+        "source_attributes": [
+          "GlucGiven",
+          "GlucMeterCk"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Bolus Pump CHO Ratio",
+    "entity_definition": "The set of therapeutic parameters and time-based rules configured on an insulin pump that determine carbohydrate-to-insulin ratios (1:x gCHO).",
+    "broader_entity": "Insulin Bolus Pump Configuration",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CHO_Ratio_Index",
+        "attribute_definition": "The sequential index (1-10) identifying the specific line or time-based rule within the insulin pump configuration.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "CHORatio1",
+          "CHORatio2",
+          "CHORatio3",
+          "CHORatio4",
+          "CHORatio5",
+          "CHORatio6",
+          "CHORatio7",
+          "CHORatio8",
+          "CHORatio9",
+          "CHORatio10"
+        ]
+      },
+      {
+        "attribute_name": "CHO_Ratio_Value",
+        "attribute_definition": "The Carbohydrate-to-Insulin Ratio (1:x gCHO) value associated with the specific CHO_Ratio_Index.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "CHORatio1",
+          "CHORatio2",
+          "CHORatio3",
+          "CHORatio4",
+          "CHORatio5",
+          "CHORatio6",
+          "CHORatio7",
+          "CHORatio8",
+          "CHORatio9",
+          "CHORatio10"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Bolus Pump Correction Factor",
+    "entity_definition": "The set of therapeutic parameters and time-based rules configured on an insulin pump that determine correction factors (1:x mg/dl).",
+    "broader_entity": "Insulin Bolus Pump Configuration",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "correction_factor_line_index",
+        "attribute_definition": "The index of the line (1-10) for which the correction factor is defined.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "CorrFactor1",
+          "CorrFactor2",
+          "CorrFactor3",
+          "CorrFactor4",
+          "CorrFactor5",
+          "CorrFactor6",
+          "CorrFactor7",
+          "CorrFactor8",
+          "CorrFactor9",
+          "CorrFactor10"
+        ]
+      },
+      {
+        "attribute_name": "correction_factor_value",
+        "attribute_definition": "The correction factor value (1:x mg/dl) associated with the specific line index.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "CorrFactor1",
+          "CorrFactor2",
+          "CorrFactor3",
+          "CorrFactor4",
+          "CorrFactor5",
+          "CorrFactor6",
+          "CorrFactor7",
+          "CorrFactor8",
+          "CorrFactor9",
+          "CorrFactor10"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Bolus Pump Configuration",
+    "entity_definition": "The set of therapeutic parameters and time-based rules configured on an insulin pump that determine the specific time ranges to which settings apply.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+          "attribute_name": "bolus_time_range_start_hour",
+          "attribute_definition": "The hour component of the start time for a specific insulin bolus configuration line.",
+          "candidate_turtle_type": "xsd:integer",
+          "source_entities": [
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "InsBolusStart1Hr",
+            "InsBolusStart2Hr",
+            "InsBolusStart3Hr",
+            "InsBolusStart4Hr",
+            "InsBolusStart5Hr",
+            "InsBolusStart6Hr",
+            "InsBolusStart7Hr",
+            "InsBolusStart8Hr",
+            "InsBolusStart9Hr",
+            "InsBolusStart10Hr"
+          ]
+        },
+        {
+          "attribute_name": "bolus_time_range_start_minute",
+          "attribute_definition": "The minute component of the start time for a specific insulin bolus configuration line.",
+          "candidate_turtle_type": "xsd:integer",
+          "source_entities": [
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "InsBolusStart1Min",
+            "InsBolusStart2Min",
+            "InsBolusStart3Min",
+            "InsBolusStart4Min",
+            "InsBolusStart5Min",
+            "InsBolusStart6Min",
+            "InsBolusStart7Min",
+            "InsBolusStart8Min",
+            "InsBolusStart9Min",
+            "InsBolusStart10Min"
+          ]
+        },
+        {
+          "attribute_name": "bolus_time_range_end_hour",
+          "attribute_definition": "The hour component of the end time for a specific insulin bolus configuration line.",
+          "candidate_turtle_type": "xsd:integer",
+          "source_entities": [
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "InsBolusEnd1Hr",
+            "InsBolusEnd2Hr",
+            "InsBolusEnd3Hr",
+            "InsBolusEnd4Hr",
+            "InsBolusEnd5Hr",
+            "InsBolusEnd6Hr",
+            "InsBolusEnd7Hr",
+            "InsBolusEnd8Hr",
+            "InsBolusEnd9Hr",
+            "InsBolusEnd10Hr"
+          ]
+        },
+        {
+          "attribute_name": "bolus_time_range_end_minute",
+          "attribute_definition": "The minute component of the end time for a specific insulin bolus configuration line.",
+          "candidate_turtle_type": "xsd:integer",
+          "source_entities": [
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "InsBolusEnd1Min",
+            "InsBolusEnd2Min",
+            "InsBolusEnd3Min",
+            "InsBolusEnd4Min",
+            "InsBolusEnd5Min",
+            "InsBolusEnd6Min",
+            "InsBolusEnd7Min",
+            "InsBolusEnd8Min",
+            "InsBolusEnd9Min",
+            "InsBolusEnd10Min"
+          ]
+        },
+      {
+        "attribute_name": "bolus_line_index",
+        "attribute_definition": "The sequential identifier (1-10) distinguishing the specific bolus configuration line to which the time range applies.",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsBolusStart1Hr",
+          "InsBolusStart1Min",
+          "InsBolusEnd1Hr",
+          "InsBolusEnd1Min",
+          "InsBolusStart2Hr",
+          "InsBolusStart2Min",
+          "InsBolusEnd2Hr",
+          "InsBolusEnd2Min",
+          "InsBolusStart3Hr",
+          "InsBolusStart3Min",
+          "InsBolusEnd3Hr",
+          "InsBolusEnd3Min",
+          "InsBolusStart4Hr",
+          "InsBolusStart4Min",
+          "InsBolusEnd4Hr",
+          "InsBolusEnd4Min",
+          "InsBolusStart5Hr",
+          "InsBolusStart5Min",
+          "InsBolusEnd5Hr",
+          "InsBolusEnd5Min",
+          "InsBolusStart6Hr",
+          "InsBolusStart6Min",
+          "InsBolusEnd6Hr",
+          "InsBolusEnd6Min",
+          "InsBolusStart7Hr",
+          "InsBolusStart7Min",
+          "InsBolusEnd7Hr",
+          "InsBolusEnd7Min",
+          "InsBolusStart8Hr",
+          "InsBolusStart8Min",
+          "InsBolusEnd8Hr",
+          "InsBolusEnd8Min",
+          "InsBolusStart9Hr",
+          "InsBolusStart9Min",
+          "InsBolusEnd9Hr",
+          "InsBolusEnd9Min",
+          "InsBolusStart10Hr",
+          "InsBolusStart10Min",
+          "InsBolusEnd10Hr",
+          "InsBolusEnd10Min"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Pump Dosage Metrics",
+    "entity_definition": "Quantitative measurements and availability indicators regarding the basal, bolus, and total insulin doses delivered by or recorded on an insulin pump over specific time periods.",
+    "broader_entity": "Insulin Dosage Metric",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsPumpBasalUnits",
+        "attribute_definition": "Total daily basal insulin in units for pump users.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsPumpBasalUnitsUnk",
+        "attribute_definition": "Indicator that total daily basal insulin units are unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsPumpBolusNum",
+        "attribute_definition": "Number of boluses per day for pump users.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsPumpBolusNumUnk",
+        "attribute_definition": "Indicator that number of boluses per day is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpTotBasalPreced7Days",
+        "attribute_definition": "Average daily basal dose recorded on pump from the preceding 7 days.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpTotBasalPreced7DaysNA",
+        "attribute_definition": "Indicator that average daily basal dose is not available.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpTotInsDaily",
+        "attribute_definition": "Average Total Daily Insulin dose recorded on pump from the preceding 7 days (IU/Day).",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpTotInsDailyNA",
+        "attribute_definition": "Indicator that average total daily insulin is not available.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsPumpTotUnits",
+        "attribute_definition": "Total daily insulin in units for pump users.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsPumpTotUnitsUnk",
+        "attribute_definition": "Indicator that total daily insulin units are unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Pump Device Specification",
+    "entity_definition": "Attributes describing the physical identity, manufacturer, model type, and usage history of the insulin pump hardware itself.",
+    "broader_entity": "Device Specification",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeviceType",
+        "attribute_definition": "The specific model or type of insulin pump device, e.g., Tandem t:slim X2 Insulin Pump with Control-IQ technology",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "BasalRateChange",
+          "BolusDelivery",
+          "UserModeChange"
+        ]
+      },
+      {
+        "attribute_name": "PumpType",
+        "attribute_definition": "Manufacturer of pump",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "PumpTypeUnk",
+        "attribute_definition": "Manufacturer of pump Unknown",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "PumpUse",
+        "attribute_definition": "How long has participant been using an insulin pump",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Pump Settings Record Status",
+    "entity_definition": "Metadata attributes indicating the temporal validity, availability, and change status of the recorded insulin pump configuration settings.",
+    "broader_entity": "Data Quality Indicator",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "PumpInsTherapyDt",
+        "attribute_definition": "Effective date of the insulin pump settings recorded.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpInsTherapyDtApprox",
+        "attribute_definition": "Indicator that the effective date of pump settings is approximate.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpSettingsNotDone",
+        "attribute_definition": "Indicator that pump settings were not obtained.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PumpSettingsUnchanged",
+        "attribute_definition": "Indicator that pump settings are unchanged from prior form submission.",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Pump Training Status",
+    "entity_definition": "Attributes recording whether the user has completed required training for the insulin pump and reasons for non-completion.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "PumpTrained",
+        "attribute_definition": "Indicates whether study pump training and the corresponding checklist were completed at this visit.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      },
+      {
+        "attribute_name": "PumpTrainedNoReason",
+        "attribute_definition": "The reason why study pump training was not completed, if applicable.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Product Usage History",
+    "entity_definition": "The specific details regarding the initiation and discontinuation of a particular insulin product, including its name, start/stop dates, and the certainty of those temporal events.",
+    "broader_entity": "Insulin Therapy Regimen Details",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsulinName",
+        "attribute_definition": "The name and formulation of the specific insulin product used (e.g., Basaglar, Humalog).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Insulin"
+        ]
+      },
+      {
+        "attribute_name": "TemporalEventDimension",
+        "attribute_definition": "The specific temporal aspect of the insulin usage event (e.g., start or stop).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Insulin"
+        ],
+        "source_attributes": [
+          "InsTypeStart",
+          "InsTypeStartDt",
+          "InsTypeStartEstimate",
+          "InsTypeStartUnknown",
+          "InsTypeStopDt",
+          "InsTypeStopEstimate",
+          "InsTypeStopUnknown"
+        ]
+      },
+      {
+        "attribute_name": "TemporalEventDate",
+        "attribute_definition": "The specific date when the insulin type event occurred, if it began or ended after study enrollment.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "Insulin"
+        ],
+        "source_attributes": [
+          "InsTypeStartDt",
+          "InsTypeStopDt"
+        ]
+      },
+      {
+        "attribute_name": "TemporalEventDateIsEstimated",
+        "attribute_definition": "A flag indicating whether the date of the insulin type event is an estimate.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Insulin"
+        ],
+        "source_attributes": [
+          "InsTypeStartEstimate",
+          "InsTypeStopEstimate"
+        ]
+      },
+      {
+        "attribute_name": "TemporalEventDateIsUnknown",
+        "attribute_definition": "A flag indicating whether the date of the insulin type event is unknown.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Insulin"
+        ],
+        "source_attributes": [
+          "InsTypeStartUnknown",
+          "InsTypeStopUnknown"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insulin Delivery Modality Profile",
+    "entity_definition": "The characterization of the methods and devices used to administer insulin, including specific modalities (injection, pump, inhaled), routes, frequencies, and changes in delivery method over time.",
+    "broader_entity": "Insulin Therapy Regimen Details",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsInjectionFreq",
+        "attribute_definition": "The usual frequency of insulin injections or inhalations per day.",
+        "candidate_turtle_types": "xsd:integer",
+        "source_entities": [
+          "Insulin"
+        ]
+      },
+      {
+        "attribute_name": "InsInjectionFreqUnknown",
+        "attribute_definition": "Indicates that the usual frequency of insulin injections or inhalations per day is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Insulin"
+        ],
+        "source_attributes": [
+          "InsInjectionFreq"
+        ]
+      },
+      {
+        "attribute_name": "InsMethChanged",
+        "attribute_definition": "Indicator of whether the insulin delivery method has changed since the last study visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsMethChangeDt",
+        "attribute_definition": "Date when the insulin delivery method was changed.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsulinDeliveryModality",
+        "attribute_definition": "The specific method or device used for insulin administration (e.g., Injections, Pump, Inhaled, None).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "Screening"
+        ],
+        "source_attributes": [
+          "InsModInhaled",
+          "InsModInjections",
+          "InsModNone",
+          "InsModPump"
+        ]
+      },
+      {
+        "attribute_name": "InsDeliveryMethod",
+        "attribute_definition": "Current method of insulin administration (e.g., Injections, Pump).",
+        "candidate_turtle_types": [
+          "xsd:string"
+        ],
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsRoute",
+        "attribute_definition": "The route of insulin administration, such as injection or pump.",
+        "candidate_turtle_types": [
+          "xsd:string"
+        ],
+        "source_entities": [
+          "Insulin"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Long-Acting Insulin Dosage Metrics",
+    "entity_definition": "Quantitative measures and uncertainty indicators specifically related to the administration of basal or long-acting insulin, including average daily units and injection frequency.",
+    "broader_entity": "Insulin Dosage Metric",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsLongActInjectNum",
+        "attribute_definition": "Average number of injections per day for long-acting or intermediate-acting insulin over the past 7 days.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "UnitsInsBasilOrLongAct",
+        "attribute_definition": "Total daily basal or long acting insulin units",
+        "candidate_turtle_type": "xsd:float",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "InsLongActAvgUnits",
+        "attribute_definition": "Average units of long-acting or intermediate-acting insulin per day over the past 7 days.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "UnitsInsBasilOrLongActUnk",
+        "attribute_definition": "Total daily basal or long acting insulin units Unknown",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "InsLongActAvgUnitsStatus",
+        "attribute_definition": "The semantic status of the long-acting insulin dosage value, indicating whether the value is unknown or not applicable.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsLongActAvgUnitsNA",
+          "InsLongActAvgUnitsUnk"
+        ]
+      },
+      {
+        "attribute_name": "LongActInsulinInjectionFrequencyStatus",
+        "attribute_definition": "The semantic status of the long-acting insulin injection frequency value, indicating whether the value is unknown or not applicable.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsLongActInjectNumNA",
+          "InsLongActInjectNumUnk"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Short-Acting Insulin Dosage Metrics",
+    "entity_definition": "Quantitative measures and uncertainty indicators specifically related to the administration of short-acting or rapid-acting insulin, including average daily units, injection frequency, and bolus counts.",
+    "broader_entity": "Insulin Dosage Metric",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsShortActInjectStatus",
+        "attribute_definition": "Indicator that number of short-acting injections is not applicable (do not use).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsShortActInjectNumNA",
+          "InsShortActInjectNumUnk"
+        ]
+      },
+      {
+        "attribute_name": "InsShortActAvgUnitsStatus",
+        "attribute_definition": "Indicator that average units of short-acting insulin are not applicable (do not use).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitClinicalData"
+        ],
+        "source_attributes": [
+          "InsShortActAvgUnitsNA",
+          "InsShortActAvgUnitsUnk"
+        ]
+      },
+      {
+        "attribute_name": "NumPumpBolusOrShortActUnk",
+        "attribute_definition": "Number of boluses, injections, or inhaled doses per day Unknown",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "NumPumpBolusOrShortAct",
+        "attribute_definition": "Number of boluses, injections, or inhaled doses per day",
+        "candidate_turtle_type": "xsd:integer",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "InsShortActAvgUnits",
+        "attribute_definition": "Average units of short-acting or rapid-acting insulin per day over the past 7 days.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "InsShortActInjectNum",
+        "attribute_definition": "Average number of injections per day for short-acting or rapid-acting insulin over the past 7 days.",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Total Insulin Dosage Summary",
+    "entity_definition": "Aggregate quantitative measures of the total daily insulin dosage, including uncertainty indicators.",
+    "broader_entity": "Insulin Dosage Metric",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "UnitsInsTotal",
+        "attribute_definition": "Total daily insulin in units",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "Screening"
+        ]
+      },
+      {
+        "attribute_name": "UnitsInsUnk",
+        "attribute_definition": "Total daily insulin in units Unknown",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Screening"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Regimen Change Indicators",
+    "entity_definition": "Flags and indicators denoting whether changes to the insulin therapy regimen (type or method) have occurred since the last study contact.",
+    "broader_entity": "Insulin Therapy Regimen Details",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InsulinChanges",
+        "attribute_definition": "Indication of whether there have been changes in insulin type since the last visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "InsulinSinceLastVis",
+        "attribute_definition": "Indicates whether the participant reported any changes in insulin type or insulin delivery method since the last contact.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DiabAEDeviceProblems"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Blood Gas and Electrolyte Panel",
+    "entity_definition": "A specific set of laboratory measurements related to blood chemistry, including urea nitrogen, bicarbonate, and pH levels, along with their associated sample types and validity indicators.",
+    "broader_entity": "Laboratory Measurement",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "pHSample",
+        "attribute_definition": "Type of sample used for pH measurement (e.g., Venous).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ]
+      },
+      {
+        "attribute_name": "lab_result_value",
+        "attribute_definition": "The measured numerical value of a specific blood gas or electrolyte component (e.g., BUN, HCO3, pH).",
+        "candidate_turtle_type": "xsd:decimal",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "BUN",
+          "HCO3",
+          "pH"
+        ]
+      },
+      {
+        "attribute_name": "lab_result_unknown_flag",
+        "attribute_definition": "A boolean indicator specifying whether the corresponding lab result value is unknown or missing.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "BUNUnk",
+          "HCO3Unk",
+          "pHUnk"
+        ]
+      },
+      {
+        "attribute_name": "lab_result_type",
+        "attribute_definition": "The specific type of laboratory measurement being reported (e.g., BUN, HCO3, pH). This dimension distinguishes the repeated values.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "DiabeticKetoacidosisEvent"
+        ],
+        "source_attributes": [
+          "BUN",
+          "HCO3",
+          "pH"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Condition Recovery Temporal Data",
+    "entity_definition": "A conceptual unit comprising the specific temporal details regarding when a medical condition resolved or recovered, including date and uncertainty flags.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedCondResDt",
+        "attribute_definition": "The date of recovery from the medical condition.",
+        "candidate_turtle_types": "xsd:date",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "MedCondResDtApprox",
+        "attribute_definition": "Indicates whether the recovery date of the medical condition is approximate.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Condition Treatment History",
+    "entity_definition": "A conceptual unit describing the therapeutic interventions applied to a medical condition, including current status, prior treatment history, and specific treatment types.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedCondCurrTreatMed",
+        "attribute_definition": "Indicates if the participant is currently being treated with medications for this medical condition.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "MedCondPreStartTreat",
+        "attribute_definition": "Indicates whether the medical condition was treated with medication prior to enrollment, categorized as Current, Never, or Past.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      },
+      {
+        "attribute_name": "MedCondTrt",
+        "attribute_definition": "The type of treatment administered for the medical condition if it started after enrollment, such as dietary management, medication, surgery, or other.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "MedicalCondition"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Device Identification",
+    "entity_definition": "The specific identifiers and classification details that uniquely distinguish a physical medical device instance, including its serial number, model, manufacturer, and type.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "InvDevice",
+        "attribute_definition": "Identifies the specific investigated device associated with the issue, such as a sensor, transmitter, or pump model.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevSerialNumber",
+        "attribute_definition": "The serial number of the medical device involved in the issue.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DevSerialNumberNone",
+        "attribute_definition": "Indicates whether no serial number information is available for the device.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "DeviceIssue"
+        ]
+      },
+      {
+        "attribute_name": "DeviceManufact",
+        "attribute_definition": "The manufacturer of the medical device associated with the upload event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceUploads"
+        ]
+      },
+      {
+        "attribute_name": "DeviceModel",
+        "attribute_definition": "The specific model identifier of the medical device associated with the upload event.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceUploads"
+        ]
+      },
+      {
+        "attribute_name": "DeviceType",
+        "attribute_definition": "The classification or type of the medical device (e.g., CGM, BGM).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "DeviceUploads"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medical Monitor Clinical Assessment",
+    "entity_definition": "The set of clinical judgments made by the Medical Monitor regarding the nature, severity, causality, and unexpectedness of an adverse event.",
+    "broader_entity": "Medical Monitor Review",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedicalMonitorAssessmentType",
+        "attribute_definition": "The specific dimension of the Medical Monitor's clinical assessment (e.g., condition, seriousness, unexpectedness, or treatment relationship).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "MedicalConditionMM",
+          "MMAERelStdyTrt",
+          "MMAESerious",
+          "MMUnexpected"
+        ]
+      },
+      {
+        "attribute_name": "MedicalMonitorAssessmentValue",
+        "attribute_definition": "The value or determination made by the Medical Monitor for the specified assessment type. For boolean assessments, this represents the true/false determination; for condition assessments, this represents the identified medical condition.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "MedicalConditionMM",
+          "MMAERelStdyTrt",
+          "MMAESerious",
+          "MMUnexpected"
+        ]
+      },
+      {
+        "attribute_name": "TreatmentRelationshipSpecificity",
+        "attribute_definition": "The level of specificity regarding the study treatment/device relationship assessment (e.g., general possibility vs. specific device identification).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "MMAERelStdyTrt",
+          "MMAERelStdyTrtHighLvl"
+        ]
+      },
+      {
+        "attribute_name": "TreatmentRelationshipAssessment",
+        "attribute_definition": "The Medical Monitor's assessment regarding the relationship between the adverse event and the study treatment/device, either as a boolean possibility or a specific device identifier.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "AdverseEvent"
+        ],
+        "source_attributes": [
+          "MMAERelStdyTrt",
+          "MMAERelStdyTrtHighLvl"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medication Administration Regimen",
+    "entity_definition": "The specific protocol for how a medication is administered, including dosage amount and unit, frequency of administration, route of entry into the body, and target location or side.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedDose",
+        "attribute_definition": "The numerical value of the dose per administration.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedUnit",
+        "attribute_definition": "The unit of measurement for the dose per administration (e.g., mg, mL, tablet).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedDoseUnk",
+        "attribute_definition": "A boolean indicator specifying whether the dose per administration is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedFreqNum",
+        "attribute_definition": "The numerical frequency of medication administration.",
+        "candidate_turtle_types": "xsd:decimal",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedFreqPer",
+        "attribute_definition": "The time period associated with the medication frequency (e.g., Day, Week).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedFreqType",
+        "attribute_definition": "The type of frequency regimen (e.g., As Needed, Fixed Regimen, One Time Treatment).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedFreqUnk",
+        "attribute_definition": "A boolean indicator specifying whether the medication frequency is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedRoute",
+        "attribute_definition": "The route of administration for the medication (e.g., Oral, IV, Topical).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedLocSide",
+        "attribute_definition": "The specific location or side treated with the medication, if applicable (e.g., Right, Both).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Medication Treatment Timeline",
+    "entity_definition": "The temporal record of a medication treatment episode, including start and stop dates (with components and uncertainty flags), relative timing to enrollment, and ongoing status.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedOngoing",
+        "attribute_definition": "An indicator specifying whether the medication treatment is ongoing.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStartDtApprox",
+        "attribute_definition": "A boolean indicator specifying whether the medication start date is approximate.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStartDtUnk",
+        "attribute_definition": "A boolean indicator specifying whether the medication start date is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStartPreEnrRange",
+        "attribute_definition": "The time range indicating when treatment started prior to enrollment (e.g., <=30 days, 1 year to < 5 years).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStopDtApprox",
+        "attribute_definition": "A boolean indicator specifying whether the medication stop date is approximate.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStopDtUnk",
+        "attribute_definition": "A boolean indicator specifying whether the medication stop date is unknown.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedStartTrtCat",
+        "attribute_definition": "The category of the treatment start date relative to enrollment (e.g., On treatment at time of enrollment, Treatment started after enrollment).",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "Medication"
+        ]
+      },
+      {
+        "attribute_name": "MedicationStartDateTime",
+        "attribute_definition": "The temporal record of when the medication treatment started, including the specific date (or year/month components), uncertainty flags (approximate/unknown), and relative timing context to enrollment.",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "MedStartDt"
+        ]
+      },
+      {
+        "attribute_name": "MedicationStartYearMonth",
+        "attribute_definition": "The medication treatment start year and month when the exact day is unavailable.",
+        "candidate_turtle_type": "xsd:gYearMonth",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "MedStartMonth",
+          "MedStartYear"
+        ]
+      },
+      {
+        "attribute_name": "MedicationStopDateTime",
+        "attribute_definition": "The temporal record of when the medication treatment stopped, including the specific date (or year/month components) and uncertainty flags (approximate/unknown).",
+        "candidate_turtle_type": "xsd:date",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "MedStopDt"
+        ]
+      },
+      {
+        "attribute_name": "MedicationStopYearMonth",
+        "attribute_definition": "The medication treatment stop year and month when the exact day is unavailable.",
+        "candidate_turtle_type": "xsd:gYearMonth",
+        "source_entities": [
+          "Medication"
+        ],
+        "source_attributes": [
+          "MedStopMonth",
+          "MedStopYear"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Caregiver",
+    "entity_definition": "An individual who provides care or support to a participant, characterized by their specific role (primary or secondary) in the caregiving relationship.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "NPrimCareRole",
+        "attribute_definition": "The role of the primary caregiver associated with the participant.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      },
+      {
+        "attribute_name": "NSecCareRole",
+        "attribute_definition": "The role of the secondary caregiver associated with the participant.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "ParticipantRoster"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Screening Completion Tasks",
+    "entity_definition": "The set of administrative, consent-related, and procedural tasks that must be completed during the screening phase to validate the participant's entry process.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "screening_task_completion_status",
+        "attribute_definition": "Indicates whether a specific screening task or component was completed.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "ScreeningAndRandomization",
+          "ScreeningCompletionStatus"
+        ],
+        "source_attributes": [
+          "ConfBaseCostAssessPaper",
+          "ConfBasePrimCareRedCap",
+          "BlindSensorComp",
+          "InsSheetVisSchedComp",
+          "ITAComp"
+        ]
+      },
+      {
+        "attribute_name": "screening_task_type",
+        "attribute_definition": "Identifies the specific type of screening task or component (e.g., Baseline Cost Assessment, Primary Caregiver Questionnaire, Blind Sensor, Instruction Sheet/Visit Schedule, Informed Technical Agreement).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ScreeningAndRandomization",
+          "ScreeningCompletionStatus"
+        ],
+        "source_attributes": [
+          "ConfBaseCostAssessPaper",
+          "ConfBasePrimCareRedCap",
+          "BlindSensorComp",
+          "InsSheetVisSchedComp",
+          "ITAComp"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Clinical Data Entry Status",
+    "entity_definition": "The status of the entry of clinical baseline data, specifically regarding medical conditions and medications.",
+    "broader_entity": "Data Quality Indicator",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "MedicalCondsEntered",
+        "attribute_definition": "Status of medical conditions entry.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      },
+      {
+        "attribute_name": "MedicationEntered",
+        "attribute_definition": "Status of medications entry.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "ScreeningAndRandomization"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Insurance Coverage",
+    "entity_definition": "Information regarding the specific types of health insurance plans or coverage status held by a participant.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "insurance_coverage_type",
+        "attribute_definition": "The specific type of health insurance plan or coverage status held by the participant, including government-sponsored, private, military, or lack thereof.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "SocioEconomicStatus"
+        ],
+        "source_attributes": [
+          "InsIndian",
+          "InsMedicaid",
+          "InsMedicare",
+          "InsMediGap",
+          "InsMilitary",
+          "InsNoAns",
+          "InsNoCoverage",
+          "InsOtherGov",
+          "InsPrivate",
+          "InsSCHIP",
+          "InsSingleService",
+          "InsState",
+          "InsUnk"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Cost Assessment Instrument Completion",
+    "entity_definition": "A record indicating whether specific cost assessment paper questionnaires were completed during a study visit.",
+    "broader_entity": "Study Instrument Completion",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ConfCostAssesPaper",
+        "attribute_definition": "Confirmation of completion of cost assessment paper questionnaires.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "CostAssesPaperComp",
+        "attribute_definition": "Whether the cost assessment paper questionnaires were completed.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Primary Caregiver REDCap Instrument Completion",
+    "entity_definition": "A record indicating whether specific primary caregiver REDCap questionnaires were completed during a study visit.",
+    "broader_entity": "Study Instrument Completion",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ConfPrimcareRedCap",
+        "attribute_definition": "Confirmation of completion of primary caregiver redcap questionnaires.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      },
+      {
+        "attribute_name": "PrimcareRedCapComp",
+        "attribute_definition": "Whether the primary caregiver redcap questionnaires were completed.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "VisitCompletionStatus"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "CGM Run-in Compliance Assessment",
+    "entity_definition": "An evaluation of whether a participant has met the minimum Continuous Glucose Monitor (CGM) usage requirements during the run-in period, determining if additional run-in time is needed.",
+    "broader_entity": "Study Protocol Assessment",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "CGMUsed11Days",
+        "attribute_definition": "Indicates whether the minimum required 11 days of sensor use out of 14 days of home use was obtained, based on CGM data download and review.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_RunIn_Performance"
+        ]
+      },
+      {
+        "attribute_name": "NeedMoreRunIn",
+        "attribute_definition": "Indicates whether the participant requires another two-week Run-in period.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_RunIn_Performance"
+        ]
+      },
+      {
+        "attribute_name": "NeedMoreRunInCGM",
+        "attribute_definition": "Indicator for insufficient study CGM use.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "CGM_RunIn_Performance"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Visit Execution Status",
+    "entity_definition": "Attributes describing whether a scheduled study visit occurred as planned, including indicators for missed visits, out-of-window completions, and the reasons for such deviations.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "VisitDeviationType",
+        "attribute_definition": "The category of deviation from the scheduled visit plan, such as being missed or completed outside the protocol window.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitInfo"
+        ],
+        "source_attributes": [
+          "OutOfWin",
+          "VisitMiss"
+        ]
+      },
+      {
+        "attribute_name": "VisitDeviationReason",
+        "attribute_definition": "The reason provided for the specific type of visit deviation.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "VisitInfo"
+        ],
+        "source_attributes": [
+          "OutOfWinReason",
+          "VisitMissReason"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Physical Examination Findings",
+    "entity_definition": "Attributes recording the performance and clinical outcomes of physical examinations conducted during the study visit.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "PhysExamNotDone",
+        "attribute_definition": "Indicator that no physical exam was performed during the visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PhysExamPerf",
+        "attribute_definition": "Indicator of whether a physical exam was performed.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PEAbnormal",
+        "attribute_definition": "Indicator of whether clinically significant abnormalities were found during the physical exam.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Device Provisioning",
+    "entity_definition": "Attributes indicating whether specific study devices, such as receivers and transmitters, were provided to the participant or if their provision was not applicable.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "DeviceType",
+        "attribute_definition": "The type of study device being provisioned (e.g., Receiver, Transmitter).",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ],
+        "source_attributes": [
+          "NewRecProv",
+          "NewRecProvNA",
+          "NewTransProv",
+          "NewTransProvNA"
+        ]
+      },
+      {
+        "attribute_name": "ProvisionStatus",
+        "attribute_definition": "Indicates whether the device was provided to the participant or if provision was not applicable.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "CGM_Training_Provision"
+        ],
+        "source_attributes": [
+          "NewRecProv",
+          "NewRecProvNA",
+          "NewTransProv",
+          "NewTransProvNA"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Study Supply Management",
+    "entity_definition": "Attributes tracking the assignment and return of study supplies, including CGMs, meters, pumps, and insulin delivery methods.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "SuppliesAssigned",
+        "attribute_definition": "Indicates whether study supplies (CGM, Blood Glucose Meter, Ketone Meter, and/or Pump) were assigned to the participant during this visit.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "HbA1cTest",
+          "ScreeningCompletionStatus",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "SuppliesReturned",
+        "attribute_definition": "Indicator of whether study supplies and insulin pump were returned and participant was placed back on pre-study insulin delivery method.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Participant Engagement and Continuity",
+    "entity_definition": "Attributes describing participant interactions regarding study devices, continuation into extension phases, and final visit status.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "ContinuingToExtension",
+        "attribute_definition": "Indicator of whether the participant will continue to the Extension Phase of the study.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "CGMContinue",
+        "attribute_definition": "Indicates whether the family plans to continue continuous glucose monitoring use outside of the study.",
+        "candidate_turtle_type": "xsd:boolean",
+        "source_entities": [
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "VisitIsFinalVisit",
+        "attribute_definition": "Indicator of whether the current visit is the Final Visit of the Extended Use Period.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "QuestionsAboutStudyDevices",
+        "attribute_definition": "Indicator of whether the participant had questions or concerns about using study devices.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "CGM_Verification",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Participant Withdrawal Reasons",
+    "entity_definition": "The specific categorical reasons and indicators explaining why a participant withdrew from or ended their participation in the study, including adverse events, logistical issues, health status, and other factors.",
+    "broader_entity": null,
+    "conceptual_attributes": [
+      {
+        "attribute_name": "WithdrawalReasonType",
+        "attribute_definition": "The categorical reason indicated for participant withdrawal, derived from boolean reason flags.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ],
+        "source_attributes": [
+          "PtWithdrawAE",
+          "PtWithdrawChgDr",
+          "PtWithdrawChgIns",
+          "PtWithdrawFin",
+          "PtWithdrawMoved",
+          "PtWithdrawNoStdyTrt",
+          "PtWithdrawOth",
+          "PtWithdrawOthTrtReq",
+          "PtWithdrawPoorHealth",
+          "PtWithdrawPoorOut",
+          "PtWithdrawSched",
+          "PtWithdrawTravDiff",
+          "PtWithdrawUnk",
+          "PtWithdrawVisLen"
+        ]
+      },
+      {
+        "attribute_name": "WithdrawalReasonCategory",
+        "attribute_definition": "The specific categorical reason or indicator explaining why a participant withdrew from or ended their participation in the study, such as adverse events, logistical issues, health status, or other factors.",
+        "candidate_turtle_type": "xsd:string",
+        "source_entities": [
+          "ParticipantFinalStatus"
+        ],
+        "source_attributes": [
+          "PtWithdrawReas",
+          "PostRandFinalStatReas",
+          "PreRandFinalStatReas",
+          "PtFinalStatusReason"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Blood Pressure Measurement",
+    "entity_definition": "A physiological measurement representing the pressure of circulating blood against the walls of the body's arteries, including systolic and diastolic values or an indicator that it was not measured.",
+    "broader_entity": "Vital Sign",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "BldPrUnk",
+        "attribute_definition": "Blood pressure not measured",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "Screening",
+          "VisitClinicalData"
+        ]
+      },
+      {
+          "attribute_name": "SystolicBloodPressureValue",
+          "attribute_definition": "The measured systolic blood pressure value.",
+          "candidate_turtle_type": "xsd:float",
+          "source_entities": [
+            "PhysicalExam",
+            "Screening",
+            "ScreeningAndRandomization",
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "BldPrSys"
+          ]
+        },
+      {
+          "attribute_name": "DiastolicBloodPressureValue",
+          "attribute_definition": "The measured diastolic blood pressure value.",
+          "candidate_turtle_type": "xsd:float",
+          "source_entities": [
+            "PhysicalExam",
+            "Screening",
+            "ScreeningAndRandomization",
+            "VisitClinicalData"
+          ],
+          "source_attributes": [
+            "BldPrDia"
+          ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Heart Rate Measurement",
+    "entity_definition": "A physiological measurement representing the number of heartbeats per minute, or an indicator that it was not measured.",
+    "broader_entity": "Vital Sign",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "PEHeartRt",
+        "attribute_definition": "Heart rate in beats per minute.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "PEHeartRtUnk",
+        "attribute_definition": "Indicator that heart rate was not measured.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Body Temperature Measurement",
+    "entity_definition": "A physiological measurement representing the body's internal temperature, including the value, units, or an indicator that it was not measured.",
+    "broader_entity": "Vital Sign",
+    "conceptual_attributes": [
+      {
+        "attribute_name": "Temp",
+        "attribute_definition": "Body temperature measurement.",
+        "candidate_turtle_types": "xsd:float",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "TempUnits",
+        "attribute_definition": "Units for the temperature measurement, such as Celsius or Fahrenheit.",
+        "candidate_turtle_types": "xsd:string",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      },
+      {
+        "attribute_name": "TempUnk",
+        "attribute_definition": "Indicator that temperature was not measured.",
+        "candidate_turtle_types": "xsd:boolean",
+        "source_entities": [
+          "PhysicalExam",
+          "VisitClinicalData"
+        ]
+      }
+    ]
+  },
+  {
+    "entity_name": "Adverse Event Instance Record",
+    "entity_definition": "A specific occurrence or instance of an adverse event, capturing detailed attributes such as timing, severity, clinical management, and investigator assessments for a single episode.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Data Quality Indicator",
+    "entity_definition": "Metadata attributes that describe the completeness, validity, review status, or provenance of clinical data records to ensure data integrity.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Device Data Transfer Detail",
+    "entity_definition": "Attributes describing the technical process, status, and metadata associated with transferring data from a medical device to a study system.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Device Specification",
+    "entity_definition": "Attributes defining the physical identity, manufacturer, model type, and hardware characteristics of a specific medical device instance.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Dosage Metric",
+    "entity_definition": "Quantitative measurements or aggregated statistics regarding insulin administration, including basal, bolus, or total daily doses.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Pump Configuration",
+    "entity_definition": "The set of therapeutic parameters, schedules, and rules programmed into an insulin pump to control insulin delivery.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Insulin Therapy Regimen Details",
+    "entity_definition": "Specific attributes describing the history, modality, product usage, and changes related to a participant's insulin treatment plan.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  },
+  {
+    "entity_name": "Medical Event",
+    "entity_definition": "A significant health-related occurrence or milestone in a participant's medical history, such as diagnosis or recovery.",
+    "broader_entity": null,
+    "conceptual_attributes": []
+  }
+]

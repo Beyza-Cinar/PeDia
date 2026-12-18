@@ -1,0 +1,160 @@
+#curie_map:
+#  LOINC: http://loinc.org/rdf/
+#  NCIT: http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#
+#  PeDia: https://www.w3id.org/PeDia#
+#  SNOMEDCT: http://snomed.info/id/
+#  dcterms: http://purl.org/dc/terms/
+#  semapv: https://w3id.org/semapv/vocab/
+#  skos: http://www.w3.org/2004/02/skos/core#
+#mapping_set_id: https://www.w3id.org/PeDia#AllTerminologyMappings
+#mapping_set_description: Manual alignment of PeDia OWL entities to NCIT, SNOMED CT
+#  and LOINC. dcterms:references predicates denote contextual terminology references,
+#  not equivalence. LOINC was searched with en-US language settings; the LOINC release
+#  version was not recorded. Manually curated alignments of newly added PeDia named
+#  individuals to NCIT and SNOMED CT. Terminology version dates are provided by the
+#  curator (SNOMED CT International Edition 2026-12-01; NCIT 26.11e).
+subject_id	subject_label	predicate_id	object_id	mapping_justification	object_source_version
+PeDia:AdverseEvent	Adverse Event	skos:closeMatch	NCIT:C41331	semapv:ManualMappingCuration	26.10d
+PeDia:AnthropometricMeasurement	Anthropometric Measurement	skos:closeMatch	SNOMEDCT:248326004	semapv:ManualMappingCuration	2026-11-01
+PeDia:AnthropometricMeasurement	Anthropometric Measurement	skos:exactMatch	NCIT:C219071	semapv:ManualMappingCuration	26.10d
+PeDia:BloodGlucoseMeter	Blood Glucose Meter	dcterms:references	LOINC:LP35919-7	semapv:ManualMappingCuration	
+PeDia:BloodGlucoseMeter	Blood Glucose Meter	skos:exactMatch	SNOMEDCT:337414009	semapv:ManualMappingCuration	2026-11-01
+PeDia:BloodKetoneMeasurement	Blood Ketone Measurement	skos:closeMatch	SNOMEDCT:391465009	semapv:ManualMappingCuration	2026-11-01
+PeDia:BloodPressureMeasurement	Blood Pressure Measurement	skos:closeMatch	LOINC:85354-9	semapv:ManualMappingCuration	
+PeDia:BloodPressureMeasurement	Blood Pressure Measurement	skos:closeMatch	NCIT:C167233	semapv:ManualMappingCuration	26.10d
+PeDia:BloodPressureMeasurement	Blood Pressure Measurement	skos:closeMatch	SNOMEDCT:46973005	semapv:ManualMappingCuration	2026-11-01
+PeDia:BodyTemperatureMeasurement	Body Temperature Measurement	dcterms:references	LOINC:LP29701-7	semapv:ManualMappingCuration	
+PeDia:BodyTemperatureMeasurement	Body Temperature Measurement	skos:closeMatch	NCIT:C174446	semapv:ManualMappingCuration	26.10d
+PeDia:BodyTemperatureMeasurement	Body Temperature Measurement	skos:closeMatch	SNOMEDCT:56342008	semapv:ManualMappingCuration	2026-11-01
+PeDia:Caregiver	Caregiver	skos:exactMatch	NCIT:C17445	semapv:ManualMappingCuration	26.10d
+PeDia:Caregiver	Caregiver	skos:exactMatch	SNOMEDCT:133932002	semapv:ManualMappingCuration	2026-11-01
+PeDia:CausalityAssessment	Causality Assessment	skos:exactMatch	NCIT:C142413	semapv:ManualMappingCuration	26.10d
+PeDia:ContinuousGlucoseMonitorMeasurement	Continuous Glucose Monitor Measurement	skos:closeMatch	LOINC:99504-3	semapv:ManualMappingCuration	
+PeDia:ContinuousGlucoseMonitorMeasurement	Continuous Glucose Monitor Measurement	skos:closeMatch	SNOMEDCT:434910001	semapv:ManualMappingCuration	2026-11-01
+PeDia:ContinuousGlucoseMonitorSensor	Continuous Glucose Monitor Sensor	dcterms:references	LOINC:LP438464-2	semapv:ManualMappingCuration	
+PeDia:ContinuousGlucoseMonitorSensor	Continuous Glucose Monitor Sensor	dcterms:references	NCIT:C159776	semapv:ManualMappingCuration	26.10d
+PeDia:ContinuousGlucoseMonitorSensor	Continuous Glucose Monitor Sensor	skos:exactMatch	SNOMEDCT:701750003	semapv:ManualMappingCuration	2026-11-01
+PeDia:DeviceIssue	Device Issue	dcterms:references	LOINC:74701-4	semapv:ManualMappingCuration	
+PeDia:DeviceIssue	Device Issue	skos:closeMatch	NCIT:C122711	semapv:ManualMappingCuration	26.10d
+PeDia:DeviceIssue	Device Issue	skos:closeMatch	NCIT:C54026	semapv:ManualMappingCuration	26.10d
+PeDia:DeviceIssue	Device Issue	skos:closeMatch	SNOMEDCT:1156074004	semapv:ManualMappingCuration	2026-11-01
+PeDia:Diabetes	Diabetes	skos:exactMatch	NCIT:C2985	semapv:ManualMappingCuration	26.10d
+PeDia:Diabetes	Diabetes	skos:exactMatch	SNOMEDCT:73211009	semapv:ManualMappingCuration	2026-11-01
+PeDia:DiabeticKetoacidosisEvent	Diabetic Ketoacidosis Event	skos:closeMatch	NCIT:C50530	semapv:ManualMappingCuration	26.10d
+PeDia:DiabeticKetoacidosisEvent	Diabetic Ketoacidosis Event	skos:closeMatch	SNOMEDCT:420422005	semapv:ManualMappingCuration	2026-11-01
+PeDia:ExerciseLogEntry	Exercise Log Entry	dcterms:references	SNOMEDCT:266930008	semapv:ManualMappingCuration	2026-11-01
+PeDia:ExerciseLogEntry	Exercise Log Entry	skos:closeMatch	NCIT:C156898	semapv:ManualMappingCuration	26.10d
+PeDia:FingerstickGlucoseMeasurement	Fingerstick Glucose Measurement	skos:closeMatch	SNOMEDCT:166900001	semapv:ManualMappingCuration	2026-11-01
+PeDia:GlucoseMeasurement	Glucose Measurement	skos:closeMatch	NCIT:C105585	semapv:ManualMappingCuration	26.10d
+PeDia:GlucoseMeasurement	Glucose Measurement	skos:closeMatch	SNOMEDCT:36048009	semapv:ManualMappingCuration	2026-11-01
+PeDia:HbA1cMeasurement	HbA1c Measurement	skos:closeMatch	SNOMEDCT:43396009	semapv:ManualMappingCuration	2026-11-01
+PeDia:HeightMeasurement	Height Measurement	skos:closeMatch	SNOMEDCT:14456009	semapv:ManualMappingCuration	2026-11-01
+PeDia:HypoglycemicEvent	Hypoglycemic Event	skos:closeMatch	NCIT:C3126	semapv:ManualMappingCuration	26.10d
+PeDia:HypoglycemicEvent	Hypoglycemic Event	skos:closeMatch	SNOMEDCT:302866003	semapv:ManualMappingCuration	2026-11-01
+PeDia:HypoglycemicEvent	Hypoglycemic Event	skos:exactMatch	SNOMEDCT:237632004	semapv:ManualMappingCuration	2026-11-01
+PeDia:InsulinBolusPumpCHORatio	Insulin Bolus Pump CHO Ratio	dcterms:references	NCIT:C163418	semapv:ManualMappingCuration	26.10d
+PeDia:InsulinBolusPumpCHORatio	Insulin Bolus Pump CHO Ratio	dcterms:references	SNOMEDCT:789496005	semapv:ManualMappingCuration	2026-11-01
+PeDia:InsulinBolusPumpCorrectionFactor	Insulin Bolus Pump Correction Factor	dcterms:references	SNOMEDCT:789483009	semapv:ManualMappingCuration	2026-11-01
+PeDia:InsulinPump	Insulin Pump	skos:exactMatch	SNOMEDCT:69805005	semapv:ManualMappingCuration	2026-11-01
+PeDia:KetoneMeasurement	Ketone Measurement	dcterms:references	SNOMEDCT:10187009	semapv:ManualMappingCuration	2026-11-01
+PeDia:KetoneMeasurement	Ketone Measurement	dcterms:references	SNOMEDCT:25164004	semapv:ManualMappingCuration	2026-11-01
+PeDia:KetoneMeasurement	Ketone Measurement	skos:closeMatch	NCIT:C64854	semapv:ManualMappingCuration	26.10d
+PeDia:LaboratoryMeasurement	Laboratory Measurement	skos:closeMatch	SNOMEDCT:15220000	semapv:ManualMappingCuration	2026-11-01
+PeDia:MedicalDevice	Medical Device	skos:exactMatch	NCIT:C16830	semapv:ManualMappingCuration	26.10d
+PeDia:Medication	Medication	dcterms:references	NCIT:C1909	semapv:ManualMappingCuration	26.10d
+PeDia:Medication	Medication	skos:closeMatch	NCIT:C459	semapv:ManualMappingCuration	26.10d
+PeDia:Participant	Participant	skos:closeMatch	NCIT:C41189	semapv:ManualMappingCuration	26.10d
+PeDia:Participant	Participant	skos:closeMatch	SNOMEDCT:428024001	semapv:ManualMappingCuration	2026-11-01
+PeDia:ParticipantWithdrawalReasons	Participant Withdrawal Reasons	skos:closeMatch	NCIT:C185959	semapv:ManualMappingCuration	26.10d
+PeDia:ParticipantWithdrawalReasons	Participant Withdrawal Reasons	skos:closeMatch	NCIT:C49627	semapv:ManualMappingCuration	26.10d
+PeDia:PhysicalExaminationFindings	Physical Examination Findings	dcterms:references	NCIT:C20989	semapv:ManualMappingCuration	26.10d
+PeDia:RandomizationEvent	Randomization Event	skos:closeMatch	NCIT:C25196	semapv:ManualMappingCuration	26.10d
+PeDia:ScreeningAssessment	Screening Assessment	skos:closeMatch	NCIT:C48262	semapv:ManualMappingCuration	26.10d
+PeDia:SerumKetoneMeasurement	Serum Ketone Measurement	skos:closeMatch	SNOMEDCT:401260000	semapv:ManualMappingCuration	2026-11-01
+PeDia:StudyPeriod	Study Period	skos:closeMatch	NCIT:C71738	semapv:ManualMappingCuration	26.10d
+PeDia:StudyPeriod	Study Period	skos:exactMatch	NCIT:C217161	semapv:ManualMappingCuration	26.10d
+PeDia:StudyVisit	Study Visit	skos:exactMatch	NCIT:C191214	semapv:ManualMappingCuration	26.10d
+PeDia:StudyWithdrawal	Study Withdrawal	skos:closeMatch	NCIT:C142444	semapv:ManualMappingCuration	26.10d
+PeDia:TreatmentArm	Treatment Arm	skos:closeMatch	NCIT:C15538	semapv:ManualMappingCuration	26.10d
+PeDia:Type1Diabetes	Type 1 Diabetes	skos:exactMatch	NCIT:C2986	semapv:ManualMappingCuration	26.10d
+PeDia:Type1Diabetes	Type 1 Diabetes	skos:exactMatch	SNOMEDCT:46635009	semapv:ManualMappingCuration	2026-11-01
+PeDia:WaistCircumferenceMeasurement	Waist Circumference Measurement	skos:closeMatch	SNOMEDCT:445396007	semapv:ManualMappingCuration	2026-11-01
+PeDia:WeightMeasurement	Weight Measurement	skos:closeMatch	NCIT:C92648	semapv:ManualMappingCuration	26.10d
+PeDia:WeightMeasurement	Weight Measurement	skos:closeMatch	SNOMEDCT:39857003	semapv:ManualMappingCuration	2026-11-01
+PeDia:AdverseEventIntensity	Adverse Event Intensity	dcterms:references	NCIT:C53253	semapv:ManualMappingCuration	26.10d
+PeDia:adverseEventNCILevel	Adverse Event NCI Level	skos:closeMatch	NCIT:C166200	semapv:ManualMappingCuration	26.10d
+PeDia:AdverseEventOutcome	Adverse Event Outcome	dcterms:references	NCIT:C49489	semapv:ManualMappingCuration	26.10d
+PeDia:AdverseEventOutcome	Adverse Event Outcome	dcterms:references	SNOMEDCT:405533003	semapv:ManualMappingCuration	2026-11-01
+PeDia:basalRateScheduleValue	Basal Rate Schedule Value	skos:closeMatch	SNOMEDCT:870499003	semapv:ManualMappingCuration	2026-11-01
+PeDia:basalRateValue	Basal Rate Value	skos:closeMatch	LOINC:41941-6	semapv:ManualMappingCuration	
+PeDia:basalRateValue	Basal Rate Value	skos:closeMatch	SNOMEDCT:870499003	semapv:ManualMappingCuration	2026-11-01
+PeDia:bloodKetoneValue	Blood Ketone Value	skos:closeMatch	LOINC:53061-8	semapv:ManualMappingCuration	
+PeDia:bodyTemperatureValue	Body Temperature Value	skos:closeMatch	LOINC:8310-5	semapv:ManualMappingCuration	
+PeDia:bodyTemperatureValue	Body Temperature Value	skos:closeMatch	SNOMEDCT:386725007	semapv:ManualMappingCuration	2026-11-01
+PeDia:cgmSummaryMeanGlucose	Continuous Glucose Monitor Summary Mean Glucose	skos:closeMatch	LOINC:97507-8	semapv:ManualMappingCuration	
+PeDia:diabeticKetoacidosisEventCerebralEdema	Diabetic Ketoacidosis Event Cerebral Edema	dcterms:references	NCIT:C4909	semapv:ManualMappingCuration	26.10d
+PeDia:diabeticKetoacidosisEventCerebralEdema	Diabetic Ketoacidosis Event Cerebral Edema	dcterms:references	SNOMEDCT:2032001	semapv:ManualMappingCuration	2026-11-01
+PeDia:diastolicBloodPressureValue	Diastolic Blood Pressure Value	skos:closeMatch	LOINC:8462-4	semapv:ManualMappingCuration	
+PeDia:diastolicBloodPressureValue	Diastolic Blood Pressure Value	skos:closeMatch	SNOMEDCT:271650006	semapv:ManualMappingCuration	2026-11-01
+PeDia:fingerstickCalibrationValue	Fingerstick Calibration Value	skos:closeMatch	LOINC:41653-7	semapv:ManualMappingCuration	
+PeDia:fingerstickGlucoseResult	Fingerstick Glucose Result	skos:closeMatch	LOINC:41653-7	semapv:ManualMappingCuration	
+PeDia:hba1cResult	HbA1c Result	skos:closeMatch	LOINC:4548-4	semapv:ManualMappingCuration	
+PeDia:hba1cResult	HbA1c Result	skos:closeMatch	NCIT:C111207	semapv:ManualMappingCuration	26.10d
+PeDia:heartRateValue	Heart Rate Value	skos:closeMatch	LOINC:8867-4	semapv:ManualMappingCuration	
+PeDia:heartRateValue	Heart Rate Value	skos:closeMatch	SNOMEDCT:364075005	semapv:ManualMappingCuration	2026-11-01
+PeDia:heightValue	Height Value	skos:closeMatch	LOINC:8302-2	semapv:ManualMappingCuration	
+PeDia:heightValue	Height Value	skos:closeMatch	SNOMEDCT:1153637007	semapv:ManualMappingCuration	2026-11-01
+PeDia:hypoglycemiaHospitalizationDays	Hypoglycemia Hospitalization Days	skos:closeMatch	LOINC:78033-8	semapv:ManualMappingCuration	
+PeDia:hypoglycemicEventLossOfConsciousness	Hypoglycemic Event Loss Of Consciousness	dcterms:references	SNOMEDCT:419045004	semapv:ManualMappingCuration	2026-11-01
+PeDia:hypoglycemicEventSeizure	Hypoglycemic Event Seizure	dcterms:references	SNOMEDCT:91175000	semapv:ManualMappingCuration	2026-11-01
+PeDia:insulinBolusAmount	Insulin Bolus Amount	skos:closeMatch	LOINC:41939-0	semapv:ManualMappingCuration	
+PeDia:insulinBolusCHOValue	Insulin Bolus CHO Value	dcterms:references	SNOMEDCT:789496005	semapv:ManualMappingCuration	2026-11-01
+PeDia:insulinBolusDeviceType	Insulin Bolus Device Type	skos:closeMatch	LOINC:41936-6	semapv:ManualMappingCuration	
+PeDia:InsulinBolusType	Insulin Bolus Type	dcterms:references	LOINC:41940-8	semapv:ManualMappingCuration	
+PeDia:insulinCorrectionFactorValue	Insulin Correction Factor Value	skos:closeMatch	SNOMEDCT:789495009	semapv:ManualMappingCuration	2026-11-01
+PeDia:insulinPumpBasalUnits	Insulin Pump Basal Units	skos:closeMatch	LOINC:41944-0	semapv:ManualMappingCuration	
+PeDia:insulinPumpDeviceType	Insulin Pump Device Type	skos:closeMatch	LOINC:41936-6	semapv:ManualMappingCuration	
+PeDia:insulinPumpTotalInsulinDaily	Insulin Pump Total Insulin Daily	skos:closeMatch	SNOMEDCT:789481006	semapv:ManualMappingCuration	2026-11-01
+PeDia:laboratoryFastingStatus	Laboratory Fasting Status	dcterms:references	LOINC:49541-6	semapv:ManualMappingCuration	
+PeDia:laboratoryFastingStatus	Laboratory Fasting Status	dcterms:references	LOINC:LP64577-7	semapv:ManualMappingCuration	
+PeDia:laboratoryFastingStatus	Laboratory Fasting Status	skos:closeMatch	NCIT:C83309	semapv:ManualMappingCuration	26.10d
+PeDia:mealLogCarbs	Meal Log Carbs	dcterms:references	LOINC:9059-7	semapv:ManualMappingCuration	
+PeDia:mealLogCarbs	Meal Log Carbs	skos:closeMatch	SNOMEDCT:1179047002	semapv:ManualMappingCuration	2026-11-01
+PeDia:MedicationRoute	Medication Route	dcterms:references	LOINC:71468-3	semapv:ManualMappingCuration	
+PeDia:MedicationRoute	Medication Route	dcterms:references	NCIT:C38114	semapv:ManualMappingCuration	26.10d
+PeDia:participantAgeAtEnrollment	Participant Age At Enrollment	skos:closeMatch	NCIT:C25150	semapv:ManualMappingCuration	26.10d
+PeDia:ParticipantEthnicity	Participant Ethnicity	dcterms:references	NCIT:C16564	semapv:ManualMappingCuration	26.10d
+PeDia:ParticipantGender	Participant Gender	dcterms:references	NCIT:C17357	semapv:ManualMappingCuration	26.10d
+PeDia:ParticipantRace	Participant Race	dcterms:references	NCIT:C17049	semapv:ManualMappingCuration	26.10d
+PeDia:serumKetoneValue	Serum Ketone Value	dcterms:references	LOINC:32547-2	semapv:ManualMappingCuration	
+PeDia:serumKetoneValue	Serum Ketone Value	dcterms:references	LOINC:33058-9	semapv:ManualMappingCuration	
+PeDia:systolicBloodPressureValue	Systolic Blood Pressure Value	skos:closeMatch	LOINC:8480-6	semapv:ManualMappingCuration	
+PeDia:systolicBloodPressureValue	Systolic Blood Pressure Value	skos:closeMatch	SNOMEDCT:271649006	semapv:ManualMappingCuration	2026-11-01
+PeDia:urineKetoneResult	Urine Ketone Result	dcterms:references	LOINC:33903-6	semapv:ManualMappingCuration	
+PeDia:waistCircumferenceValue	Waist Circumference Value	skos:closeMatch	SNOMEDCT:276361009	semapv:ManualMappingCuration	2026-11-01
+PeDia:weightValue	Weight Value	skos:closeMatch	LOINC:29463-7	semapv:ManualMappingCuration	
+PeDia:weightValue	Weight Value	skos:closeMatch	SNOMEDCT:27113001	semapv:ManualMappingCuration	2026-11-01
+PeDia:AdverseEventIntensityMild	Mild	skos:exactMatch	NCIT:C41338	semapv:ManualMappingCuration	26.11e
+PeDia:AdverseEventIntensityModerate	Moderate	skos:exactMatch	NCIT:C41339	semapv:ManualMappingCuration	26.11e
+PeDia:AdverseEventIntensitySevere	Severe	skos:exactMatch	NCIT:C41340	semapv:ManualMappingCuration	26.11e
+PeDia:AdverseEventOutcomeCompleteRecovery	Complete Recovery	skos:exactMatch	SNOMEDCT:1352007006	semapv:ManualMappingCuration	2026-12-01
+PeDia:MedicalConditionTreatmentTypeDietaryManagement	Dietary Management	dcterms:references	NCIT:C15447	semapv:ManualMappingCuration	26.11e
+PeDia:MedicalConditionTreatmentTypeMedication	Medication	dcterms:references	NCIT:C15986	semapv:ManualMappingCuration	26.11e
+PeDia:MedicalConditionTreatmentTypeSurgery	Surgery	skos:closeMatch	NCIT:C15329	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteIM	IM	skos:closeMatch	NCIT:C28161	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteIV	IV	skos:closeMatch	NCIT:C38276	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteNasal	Nasal	skos:closeMatch	NCIT:C38284	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRoutePO	PO	skos:closeMatch	NCIT:C38288	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteSC	SC	skos:closeMatch	NCIT:C38299	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteTopicalOcular	Topical - Ocular	skos:closeMatch	NCIT:C38287	semapv:ManualMappingCuration	26.11e
+PeDia:MedicationRouteTopicalSkin	Topical - Skin	dcterms:references	NCIT:C38675	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantEthnicityHispanicOrLatino	Hispanic Or Latino	skos:exactMatch	NCIT:C17459	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantEthnicityNotHispanicOrLatino	Not Hispanic Or Latino	skos:exactMatch	NCIT:C41222	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantRaceAsian	Asian	skos:exactMatch	SNOMEDCT:413582008	semapv:ManualMappingCuration	2026-12-01
+PeDia:ParticipantRaceAsian	Asian	skos:exactMatch	NCIT:C41260	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantRaceBlackAfricanAmerican	Black/African American	skos:exactMatch	NCIT:C16352	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantRaceMoreThanOneRace	More Than One Race	skos:closeMatch	SNOMEDCT:414752008	semapv:ManualMappingCuration	2026-12-01
+PeDia:ParticipantRaceNativeHawaiianOtherPacificIslander	Native Hawaiian/Other Pacific Islander	skos:exactMatch	NCIT:C41219	semapv:ManualMappingCuration	26.11e
+PeDia:ParticipantRaceWhite	White	skos:exactMatch	NCIT:C41261	semapv:ManualMappingCuration	26.11e
+PeDia:StudyVisitTypeInPersonVisit	In Person Visit	dcterms:references	NCIT:C175574	semapv:ManualMappingCuration	26.11e26.11e
+PeDia:StudyVisitTypeTelemedicine	Telemedicine	dcterms:references	NCIT:C15380	semapv:ManualMappingCuration	26.11e

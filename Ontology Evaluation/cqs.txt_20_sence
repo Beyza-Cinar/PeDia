@@ -1,0 +1,29 @@
+Module: Participant Demographics and Enrollment Status
+1. What is the age of each participant at the time of enrollment?
+2. Which participants were randomized into the study, and what was their randomization date?
+3. What is the treatment group assignment for each enrolled participant?
+4. Who are the primary and secondary caregivers associated with each participant?
+5. What is the final status reason for participants who withdrew from the study prior to randomization?
+
+Module: Adverse Events and Safety Monitoring
+6. List all adverse events reported for each participant, including the date of onset and severity intensity.
+7. Which adverse events were classified as serious, and what specific criteria defined them as serious (e.g., hospitalization, life-threatening)?
+8. For each adverse event, was there a reasonable possibility that it was caused by the study treatment or device?
+9. What treatments were administered for each reported adverse event, and what was the final outcome of the event?
+10. Which participants experienced an adverse event related to a device issue, and what type of device issue was identified?
+
+Module: Glycemic Control and Continuous Glucose Monitoring (CGM) Data
+11. What is the mean glucose level for each participant during the randomized controlled trial period?
+12. What percentage of time did each participant spend in the target glucose range (70-180 mg/dL) during the extension phase?
+13. How many hours of CGM data were available for analysis for each participant in the RCT period?
+14. What is the coefficient of variation for glucose levels for each participant during the randomized controlled trial?
+15. Which participants had CGM files received, and how many exact hours of data did those files contain?
+
+Module: Hypoglycemic and Diabetic Ketoacidosis (DKA) Events
+16. For each reported hypoglycemic event, was the participant wearing a CGM sensor at the time of the event, and what was the sensor glucose reading?
+17. What were the ketone results (serum and urine) for each participant who experienced a diabetic ketoacidosis (DKA) event?
+18. Did any hypoglycemic events require hospitalization or emergency room treatment, and if so, how many days was the participant hospitalized?
+19. Was an automated insulin delivery system worn by the participant during any reported DKA or hypoglycemic event, and if yes, what mode was it in?
+
+Module: Medical History, Medications, and Insulin Therapy
+20. What medications is each participant currently taking, including the dose, route, and frequency of administration?

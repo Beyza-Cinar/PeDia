@@ -1,0 +1,29 @@
+Module: Participant Demographics and Enrollment Status
+1. What is the age of each participant at the time of enrollment?
+2. Which treatment group was each participant assigned to upon randomization?
+3. What is the current status of each participant in the study?
+4. On what date was each participant enrolled in the study?
+5. What is the sex and ethnicity of each participant?
+
+Module: Adverse Events and Safety Monitoring
+6. What medical condition was recorded for each adverse event?
+7. Was each adverse event determined to be serious by the investigator?
+8. What was the outcome of each reported adverse event?
+9. Is there a reasonable possibility that each adverse event was caused by the study treatment or device?
+10. Did the participant receive any specific treatment for each recorded adverse event?
+
+Module: Continuous Glucose Monitoring and Device Data
+11. What is the glucose value recorded by the continuous glucose monitor at each timestamp?
+12. Was the continuous glucose monitor reading flagged as being outside the normal range (below 40 or above 400 mg/dL)?
+13. What was the basal insulin delivery rate set on the pump at each recorded time point?
+
+Module: Hypoglycemia and Diabetic Ketoacidosis Events
+14. What was the glucose level measured by a home blood glucose meter during each hypoglycemic event?
+15. Did the participant require assistance or emergency medical services during each hypoglycemic event?
+16. What were the serum ketone levels and pH values recorded for each diabetic ketoacidosis (DKA) event?
+17. Was the participant wearing a continuous glucose monitor sensor at the time of each DKA event?
+
+Module: Insulin Therapy and Medication Management
+18. What is the average total daily insulin dose recorded on the pump for each participant over the preceding seven days?
+19. What are the carbohydrate-to-insulin ratios and correction factors set for each time range in the insulin pump settings?
+20. What medications was each participant taking, including the dose, route, and frequency of administration?
